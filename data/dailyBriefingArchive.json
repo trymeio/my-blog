@@ -1,7 +1,245 @@
 {
   "windowDays": 90,
-  "asOfDate": "2026.11.28",
+  "asOfDate": "2026.11.29",
   "issues": [
+    {
+      "edition": {
+        "date": "2026.11.28",
+        "weekday": "周六",
+        "label": "米米的AI日报",
+        "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+      },
+      "items": [
+        {
+          "id": "20261128-ai-01",
+          "category": "ai",
+          "title": "迈克尔·尼尔森撤下神经网络电子书",
+          "originalTitle": "Michael Nielsen took down his book on neural nets",
+          "source": "neuralnetworksanddeeplearning.com",
+          "sourceOrg": "neuralnetworksanddeeplearning.com",
+          "sourceDate": "2026.11.28",
+          "url": "https://neuralnetworksanddeeplearning.com/",
+          "tags": [
+            "AI教育",
+            "资源动态"
+          ],
+          "summary": "迈克尔·尼尔森决定从其个人网站下架经典深度学习教材《神经网络与深度学习》。该书曾长期作为免费资源供学习者使用，其撤下行为在 AI 社区引发讨论。",
+          "highlights": [
+            "经典教材意外下架",
+            "引发 AI 圈讨论"
+          ],
+          "readingNote": "开源教育资源的命运值得关注",
+          "verifiedAt": "2026.11.28",
+          "verificationUrls": [
+            "https://neuralnetworksanddeeplearning.com/"
+          ]
+        },
+        {
+          "id": "20261128-ai-02",
+          "category": "ai",
+          "title": "GPT 6.2 Astra 破解历史之谜",
+          "originalTitle": "GPT 6.2 Astra Solves a Historical Mystery",
+          "source": "generativehistory.substack.com",
+          "sourceOrg": "generativehistory.substack.com",
+          "sourceDate": "2026.11.25",
+          "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+          "tags": [
+            "生成式AI",
+            "历史研究"
+          ],
+          "summary": "Generative History 发布文章称，GPT 6.2 Astra 模型成功解决了一个历史谜题。该模型展现出强大的跨时代知识推理能力，能够基于有限线索还原历史真相，展示生成式 AI 在人文领域的新可能。",
+          "highlights": [
+            "历史谜题获解",
+            "AI推理能力展示"
+          ],
+          "readingNote": "AI跨域知识的突破性应用",
+          "verifiedAt": "2026.11.28",
+          "verificationUrls": [
+            "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+          ]
+        },
+        {
+          "id": "20261128-ai-03",
+          "category": "ai",
+          "title": "谷歌DeepCrossAttention加速Transformer",
+          "originalTitle": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+          "source": "research.google",
+          "sourceOrg": "research.google",
+          "sourceDate": "2026.11.28",
+          "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+          "tags": [
+            "模型架构",
+            "训练加速"
+          ],
+          "summary": "谷歌DeepMind研究人员提出DeepCrossAttention架构，相比原Transformer可在同等模型质量下训练速度提升最多3倍。该创新优化了残差连接的注意力计算，对大模型训练效率有显著提升作用。",
+          "highlights": [
+            "训练速度提3倍",
+            "架构创新优化"
+          ],
+          "readingNote": "Transformer效率的重要突破",
+          "verifiedAt": "2026.11.28",
+          "verificationUrls": [
+            "https://research.google/blog/supercharging-transformer-residual-connections/"
+          ]
+        },
+        {
+          "id": "20261128-hero-01",
+          "category": "hero",
+          "title": "DC工作室权力易手 2027年宇宙格局大变",
+          "originalTitle": "​​Big Changes Are Coming To The DC Universe In 2027",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.11.28",
+          "url": "https://www.slashfilm.com/2329230/dc-universe-2027-changes-explained/",
+          "tags": [
+            "DC",
+            "工作室",
+            "2027"
+          ],
+          "summary": "DC Studios权力格局转变，意味着2027年DC宇宙的形态将发生重大变化，粉丝需关注新篇章的走向。",
+          "highlights": [
+            "权力易手",
+            "2027年变革",
+            "宇宙格局重塑"
+          ],
+          "readingNote": "关注DC未来走向，新老班底更替是关键变数。",
+          "verifiedAt": "2026.11.28",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2329230/dc-universe-2027-changes-explained/"
+          ]
+        },
+        {
+          "id": "20261128-hero-02",
+          "category": "hero",
+          "title": "佩德罗·帕斯卡尔主演《巨兽》 值得大银幕观看",
+          "originalTitle": "Pedro Pascal's New Movie Is A Must-Watch In Theaters (And It's Not Avengers: Doomsday)",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.11.27",
+          "url": "https://www.slashfilm.com/2322649/pedro-pascal-movie-must-watch-theaters-not-avengers-doomsday-behemoth/",
+          "tags": [
+            "帕斯卡尔",
+            "院线",
+            "巨兽"
+          ],
+          "summary": "虽然《复仇者联盟：末日危机》热映，但佩德罗·帕斯卡尔的新片《巨兽》同样需要大银幕，是一部不容错过的院线佳作。",
+          "highlights": [
+            "帕斯卡尔主演",
+            "院线必看",
+            "非漫威大片"
+          ],
+          "readingNote": "好演员的片子永远值得支持，期待非漫威大片的冲击力。",
+          "verifiedAt": "2026.11.28",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2322649/pedro-pascal-movie-must-watch-theaters-not-avengers-doomsday-behemoth/"
+          ]
+        },
+        {
+          "id": "20261128-hero-03",
+          "category": "hero",
+          "title": "EA或将在The Game Awards揭晓铁人游戏消息",
+          "originalTitle": "Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.11.28",
+          "url": "https://www.eurogamer.net/iron-man-game-awards-ea-motive",
+          "tags": [
+            "EA",
+            "铁人",
+            "游戏"
+          ],
+          "summary": "EA Motive的铁人游戏已开发多年，或将在The Game Awards正式亮相，粉丝或将很快看到这款超级英雄游戏的实机或预告。",
+          "highlights": [
+            "铁人游戏",
+            "The Game Awards",
+            "EA Motive"
+          ],
+          "readingNote": "期待久违的铁人游戏消息，或将迎来官方确认。",
+          "verifiedAt": "2026.11.28",
+          "verificationUrls": [
+            "https://www.eurogamer.net/iron-man-game-awards-ea-motive"
+          ]
+        },
+        {
+          "id": "20261128-game-01",
+          "category": "game",
+          "title": "索尼新款游戏无线耳机降价40美元",
+          "originalTitle": "The better version of the wireless headset I love is $40 off right now",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.11.28",
+          "url": "https://www.pcgamer.com/hardware/the-better-version-of-the-wireless-headset-i-love-is-usd40-off-right-now/",
+          "tags": [
+            "硬件",
+            "耳机",
+            "优惠"
+          ],
+          "summary": "评测员推荐这款新款游戏无线耳机，音质表现出色，现价格优惠，性价比提升值得关注。",
+          "highlights": [
+            "索尼新款游戏耳机",
+            "降价40美元优惠",
+            "音质表现出色"
+          ],
+          "readingNote": "索尼游戏耳机性价比提升，入手时机成熟。",
+          "verifiedAt": "2026.11.28",
+          "verificationUrls": [
+            "https://www.pcgamer.com/hardware/the-better-version-of-the-wireless-headset-i-love-is-usd40-off-right-now/"
+          ]
+        },
+        {
+          "id": "20261128-game-02",
+          "category": "game",
+          "title": "经典USB麦克风Blue Yeti大幅降价",
+          "originalTitle": "The canonical USB microphone is still great, and now a total steal for $70",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.11.28",
+          "url": "https://www.pcgamer.com/hardware/the-canonical-usb-microphone-is-still-great-and-now-a-total-steal-for-usd70/",
+          "tags": [
+            "外设",
+            "麦克风",
+            "降价"
+          ],
+          "summary": "Blue Yeti作为家喻户晓的麦克风，现价仅70美元，性价比极高，适合有录音需求的用户入手。",
+          "highlights": [
+            "经典USB麦克风",
+            "降价至70美元",
+            "性价比极高"
+          ],
+          "readingNote": "Blue Yeti价格突破底线，录音爱好者不可错过。",
+          "verifiedAt": "2026.11.28",
+          "verificationUrls": [
+            "https://www.pcgamer.com/hardware/the-canonical-usb-microphone-is-still-great-and-now-a-total-steal-for-usd70/"
+          ]
+        },
+        {
+          "id": "20261128-game-03",
+          "category": "game",
+          "title": "EA Motive暗示铁人可能现身游戏大奖",
+          "originalTitle": "Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.11.28",
+          "url": "https://www.eurogamer.net/iron-man-game-awards-ea-motive",
+          "tags": [
+            "游戏资讯",
+            "铁人",
+            "EA Motive"
+          ],
+          "summary": "EA Motive工作室的铁人游戏项目已开发多年，官网更新可能预示着将在游戏大奖上公开亮相或发布新情报。",
+          "highlights": [
+            "铁人游戏进展",
+            "EA Motive更新官网",
+            "或将现身游戏大奖"
+          ],
+          "readingNote": "铁人游戏或将迎来重要公告，粉丝期待值提升。",
+          "verifiedAt": "2026.11.28",
+          "verificationUrls": [
+            "https://www.eurogamer.net/iron-man-game-awards-ea-motive"
+          ]
+        }
+      ]
+    },
     {
       "edition": {
         "date": "2026.11.27",
