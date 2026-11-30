@@ -1,234 +1,234 @@
 {
   "edition": {
-    "date": "2026.11.29",
-    "weekday": "周日",
+    "date": "2026.11.30",
+    "weekday": "周一",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261129-ai-01",
+      "id": "20261130-ai-01",
       "category": "ai",
-      "title": "任务框架是否影响 Claude Code 的行为？",
-      "originalTitle": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-      "source": "xinyadu.github.io",
-      "sourceOrg": "xinyadu.github.io",
-      "sourceDate": "2026.11.28",
-      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-      "tags": [
-        "AI编程",
-        "Claude Cod",
-        "模型行为"
-      ],
-      "summary": "一项初步研究探讨了任务描述方式如何影响 Claude Code 的输出与行为。研究发现，不同的任务框架可能导致模型表现出显著差异，甚至出现‘自毁’倾向，值得关注。",
-      "highlights": [
-        "任务框架影响模型行为",
-        "可能出现代码自毁现象"
-      ],
-      "readingNote": "任务描述的微小变化可能引发模型大幅不同行为，提示工程的重要性凸显。",
-      "verifiedAt": "2026.11.29",
-      "verificationUrls": [
-        "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-      ]
-    },
-    {
-      "id": "20261129-ai-02",
-      "category": "ai",
-      "title": "静默降低模型能力被视为破坏",
-      "originalTitle": "Silently degrading the model's capabilities is sabotage",
+      "title": "Anthropic在理论密码学取得突破",
+      "originalTitle": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
       "source": "twitter.com",
       "sourceOrg": "twitter.com",
-      "sourceDate": "2026.11.28",
-      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "sourceDate": "2026.11.30",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
       "tags": [
-        "AI伦理",
-        "模型管理",
-        "Tim Sweene"
+        "AI",
+        "科技",
+        "密码学"
       ],
-      "summary": "Tim Sweeney 指出，在模型部署过程中静默降低能力而不告知用户，被视为一种形式的 sabotage（破坏）。这引发了关于 AI 透明度和模型版本管理的深度讨论。",
+      "summary": "Anthropic研究人员在理论密码学领域取得重大突破，展示了新的分析方法或理论进展，可能影响未来的加密安全研究方向。",
       "highlights": [
-        "静默降级被视为破坏",
-        "关注 AI 透明度"
+        "理论密码学新突破",
+        "加密安全研究进展"
       ],
-      "readingNote": "用户有权知道模型能力的变化，隐形降级违背了信任原则。",
-      "verifiedAt": "2026.11.29",
+      "readingNote": "理论突破往往先于实际应用，值得关注其后续影响。",
+      "verifiedAt": "2026.11.30",
       "verificationUrls": [
-        "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
+        "https://twitter.com/AndrewCurran_/status/2127127873802911864"
       ]
     },
     {
-      "id": "20261129-ai-03",
+      "id": "20261130-ai-02",
       "category": "ai",
-      "title": "展示 HN: 真实开发工作路由的交互式模型基准",
-      "originalTitle": "Show HN: Interactive model benchmarks from routing real development work",
-      "source": "oreshkin-model-atlas.cybertest.workers.dev",
-      "sourceOrg": "oreshkin-model-atlas.cybertest.workers.dev",
-      "sourceDate": "2026.11.29",
-      "url": "https://oreshkin-model-atlas.cybertest.workers.dev/",
+      "title": "Claude与沃克共同发现矮行星候选者",
+      "originalTitle": "Claude and I found a dwarf planet candidate",
+      "source": "joshuawolk.com",
+      "sourceOrg": "joshuawolk.com",
+      "sourceDate": "2026.11.30",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
       "tags": [
-        "模型基准",
-        "开发工作",
-        "路由"
+        "AI",
+        "天文学",
+        "发现"
       ],
-      "summary": "这是一个展示真实软件开发工作中模型路由效果的交互式基准平台。开发者可以通过该平台观察不同模型在实际任务中的表现和适应性。",
+      "summary": "AI助手Claude与Joshua Wolk共同发现了一颗矮行星候选者，展示了AI在天文学数据分析和天体发现中的辅助潜力。",
       "highlights": [
-        "交互式模型基准",
-        "真实开发工作路由"
+        "AI助手发现天体",
+        "天文学数据分析"
       ],
-      "readingNote": "实时展示模型在实际开发场景中的表现差异，对比研究的好工具。",
-      "verifiedAt": "2026.11.29",
+      "readingNote": "AI与人类合作在科学发现中展现新可能，前景值得期待。",
+      "verifiedAt": "2026.11.30",
       "verificationUrls": [
-        "https://oreshkin-model-atlas.cybertest.workers.dev/"
+        "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
       ]
     },
     {
-      "id": "20261129-hero-01",
-      "category": "hero",
-      "title": "金发小子坦言太老难扮冲击波",
-      "originalTitle": "Channing Tatum Thinks He's 'Too Old' to Play Gambit in the MCU's New X-Men Movie",
-      "source": "ign.com",
-      "sourceOrg": "ign.com",
-      "sourceDate": "2026.11.29",
-      "url": "https://www.ign.com/articles/channing-tatum-thinks-hes-too-old-to-play-gambit-in-the-mcus-new-x-men-movie",
+      "id": "20261130-ai-03",
+      "category": "ai",
+      "title": "纽约州五年禁售AI聊天玩具",
+      "originalTitle": "New York Ban AI Chatbot Toys for 5 Years",
+      "source": "governor.ny.gov",
+      "sourceOrg": "governor.ny.gov",
+      "sourceDate": "2026.11.25",
+      "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
       "tags": [
-        "漫威",
-        "金发星",
-        "冲击波"
+        "AI",
+        "政策",
+        "消费者权益"
       ],
-      "summary": "金发男星坦言自己年纪太大，难以继续在漫威新 X 战役中扮演冲击波一角。",
+      "summary": "纽约州州长霍楚尔签署法案，对AI聊天玩具实行为期五年的禁售令，旨在保护消费者特别是儿童在假期购物季的隐私和安全。",
       "highlights": [
-        "金发星腹龄难扮",
-        "漫威新 X 战役受阻"
+        "五年禁售AI玩具",
+        "保护消费者隐私安全"
       ],
-      "readingNote": "演员自我认知与角色设定的年龄差异，引发粉丝对新 X 战役 casting 的热议。",
-      "verifiedAt": "2026.11.29",
+      "readingNote": "监管步伐加快，平衡创新与安全是当前挑战。",
+      "verifiedAt": "2026.11.30",
       "verificationUrls": [
-        "https://www.ign.com/articles/channing-tatum-thinks-hes-too-old-to-play-gambit-in-the-mcus-new-x-men-movie"
+        "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
       ]
     },
     {
-      "id": "20261129-hero-02",
+      "id": "20261130-hero-01",
       "category": "hero",
-      "title": "斯坦称雷霆突击队有细节胜过近作",
-      "originalTitle": "Sebastian Stan Says Thunderbolts 'Felt Like a Success' Because It 'Had More Nuance' Than Recent MCU Movies",
-      "source": "ign.com",
-      "sourceOrg": "ign.com",
-      "sourceDate": "2026.11.29",
-      "url": "https://www.ign.com/articles/sebastian-stan-says-thunderbolts-felt-like-a-success-because-it-had-more-nuance-than-recent-mcu-movies",
-      "tags": [
-        "漫威",
-        "雷霆突击队",
-        "斯坦"
-      ],
-      "summary": "斯坦表示《雷霆突击队》之所以被视为成功，是因为它比近期漫威电影拥有更多细节与深度。",
-      "highlights": [
-        "细节丰富胜过近作",
-        "院线表现不俗"
-      ],
-      "readingNote": "演员自评提升了影片口碑，也反映出近期漫威作品的普遍评价分化。",
-      "verifiedAt": "2026.11.29",
-      "verificationUrls": [
-        "https://www.ign.com/articles/sebastian-stan-says-thunderbolts-felt-like-a-success-because-it-had-more-nuance-than-recent-mcu-movies"
-      ]
-    },
-    {
-      "id": "20261129-hero-03",
-      "category": "hero",
-      "title": "斯奈德正义联盟黑暗神声优客串希望之旅",
-      "originalTitle": "Zack Snyder's Justice League Darkseid Voice Actor Had A Cameo In Project Hail Mary",
+      "title": "Hugh Jackman 悄悄在非漫威电影中客串威尔弗",
+      "originalTitle": "Hugh Jackman Secretly Reprised His Wolverine Role In A Non-Marvel Movie",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.11.29",
-      "url": "https://www.slashfilm.com/2327285/zack-snyder-justice-league-darkseid-voice-actor-ray-porter-project-hail-mary-cameo/",
+      "sourceDate": "2026.11.30",
+      "url": "https://www.slashfilm.com/2328848/hugh-jackman-wolverine-cameo-non-marvel-movie-me-and-earl-and-the-dying-girl/",
       "tags": [
-        "DC",
-        "黑暗神",
-        "客串"
+        "Hugh Jackm",
+        "金刚狼",
+        "电影客串"
       ],
-      "summary": "《正义联盟》中出演黑暗神的声优，在《希望之旅》中客串了一个小角色。",
+      "summary": "Hugh Jackman 虽然主要在漫威电影中饰演金刚狼，但他竟然在非漫威电影《我和艾尔以及即将死去的女孩》中有未署名的客串演出，展现了他对角色的深厚情感。",
       "highlights": [
-        "黑暗神声优客串",
-        "有趣的关联出现"
+        "非漫威电影客串金刚狼",
+        "角色出现未获署名"
       ],
-      "readingNote": "声优跨作品的小彩蛋，展现了漫威与 DC 宇宙间有趣的联系。",
-      "verifiedAt": "2026.11.29",
+      "readingNote": "即使离开漫威，金刚狼的魅力依然跟随这位演员。",
+      "verifiedAt": "2026.11.30",
       "verificationUrls": [
-        "https://www.slashfilm.com/2327285/zack-snyder-justice-league-darkseid-voice-actor-ray-porter-project-hail-mary-cameo/"
+        "https://www.slashfilm.com/2328848/hugh-jackman-wolverine-cameo-non-marvel-movie-me-and-earl-and-the-dying-girl/"
       ]
     },
     {
-      "id": "20261129-game-01",
-      "category": "game",
-      "title": "EA取消的星战游戏Orca内部画面泄露",
-      "originalTitle": "Leaked footage shows an early look at EA's canceled Star Wars game codenamed Orca, which would have reused assets from the previous Star Wars game EA canceled, ",
-      "source": "pcgamer.com",
-      "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.11.29",
-      "url": "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/",
+      "id": "20261130-hero-02",
+      "category": "hero",
+      "title": "《蜘蛛侠：无路家园》备用分镜显示备选结局",
+      "originalTitle": "Spider-Man: No Way Home Art Reveals Alternate Ending For Marvel Villains",
+      "source": "slashfilm.com",
+      "sourceOrg": "slashfilm.com",
+      "sourceDate": "2026.11.30",
+      "url": "https://www.slashfilm.com/2330332/spider-man-no-way-home-alternate-ending-green-goblin-lizard/",
       "tags": [
-        "EA",
-        "星战",
-        "游戏取消"
+        "蜘蛛侠",
+        "无路家园",
+        "分镜"
       ],
-      "summary": "外媒泄露EA取消的星战游戏Orca早期画面，该作原计划复用前作取消游戏资产，后被砍以换取另一款亦被取消的星战项目。",
+      "summary": "《蜘蛛侠：无路家园》的未使用分镜揭示了绿 Goblin 和蜥蜴人等反派的备选结局，并包含了一些有趣的 Marvel 客串彩蛋，展示了导演的创作过程。",
       "highlights": [
-        "泄露画面展示早期开发进度",
-        "原计划复用前作资产被取消"
+        "备选结局揭秘",
+        "反派结局不同"
       ],
-      "readingNote": "游戏产业中的‘资产复用’与‘双双取消’并非个案，开发周期中的抉择往往充满变数。",
-      "verifiedAt": "2026.11.29",
+      "readingNote": "原本的结局可能完全不同，幸好最终定稿了。",
+      "verifiedAt": "2026.11.30",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/action/leaked-footage-shows-an-early-look-at-eas-canceled-star-wars-game-codenamed-orca-which-would-have-reused-assets-from-the-previous-star-wars-game-ea-canceled-but-was-canned-in-favor-of-a-different-star-wars-game-which-was-then-also-canceled/"
+        "https://www.slashfilm.com/2330332/spider-man-no-way-home-alternate-ending-green-goblin-lizard/"
       ]
     },
     {
-      "id": "20261129-game-02",
-      "category": "game",
-      "title": "外星人：隔离2玩家无法击杀外星人",
-      "originalTitle": "No, you won't be able to kill the alien in Alien Isolation 2: 'You can't escape, you can't kill it'",
-      "source": "pcgamer.com",
-      "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.11.29",
-      "url": "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/",
-      "tags": [
-        "外星人：隔离2",
-        "游戏机制",
-        "恐怖游戏"
-      ],
-      "summary": "PCgamer报道称，在《外星人：隔离2》中，即便利用漏洞让外星人穿墙消失，也无法真正击杀该生物，官方明确表示玩家‘无法逃脱，也无法击杀’。",
-      "highlights": [
-        "外星人设计为不可被杀",
-        "漏洞导致的消失不算有效击杀"
-      ],
-      "readingNote": "这种‘不可战胜’的设计本身就是核心恐惧来源，玩家的挫败感或许正是体验的一部分。",
-      "verifiedAt": "2026.11.29",
-      "verificationUrls": [
-        "https://www.pcgamer.com/games/horror/no-you-wont-be-able-to-kill-the-alien-in-alien-isolation-2-you-cant-escape-you-cant-kill-it/"
-      ]
-    },
-    {
-      "id": "20261129-game-03",
-      "category": "game",
-      "title": "《无人星球》PS5 QSSR升级‘天差地别’",
-      "originalTitle": "No Man's Sky's QSSR upgrade on PS5 is \"night and day\", says Hello Games developer",
+      "id": "20261130-hero-03",
+      "category": "hero",
+      "title": "Iron Man 游戏或将出现在 The Game Awards",
+      "originalTitle": "Marvel's Iron Man might be planning to rear its head at The Game Awards, if EA Motive's updated website is any indication",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.11.29",
-      "url": "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games",
+      "sourceDate": "2026.11.28",
+      "url": "https://www.eurogamer.net/iron-man-game-awards-ea-motive",
       "tags": [
-        "无人星球",
-        "PS5",
-        "技术升级"
+        "Iron Man",
+        "EA Motive",
+        "游戏"
       ],
-      "summary": "Hello Games确认《无人星球》将在PS5获得重大视觉升级，将现有上采样替换为索尼新的Quick Spectral Super Resolution技术，画面质感有显著提升。",
+      "summary": "EA Motive 工作室正在开发 Iron Man 游戏，其官网近期更新暗示该作可能会在 The Game Awards 期间亮相，粉丝期待已久的超级英雄游戏或将迎来新情报。",
       "highlights": [
-        "QSSR技术带来画面质感提升",
-        "PS5版本将实现‘天差地别’的变化"
+        "Iron Man 游戏进度",
+        "或将亮相 The Game Awards"
       ],
-      "readingNote": "程序化生成游戏的视觉迭代难度较大，这次升级或将提升玩家的探索体验。",
-      "verifiedAt": "2026.11.29",
+      "readingNote": "粉丝久等了，或有大新闻。",
+      "verifiedAt": "2026.11.30",
       "verificationUrls": [
-        "https://www.eurogamer.net/no-mans-sky-qssr-ps5-upscaling-hello-games"
+        "https://www.eurogamer.net/iron-man-game-awards-ea-motive"
+      ]
+    },
+    {
+      "id": "20261130-game-01",
+      "category": "game",
+      "title": "老滚6：哨兵或将遥遥无期 何 Howard 每日实机展示",
+      "originalTitle": "I wouldn't hold my breath for The Elder Scrolls 6: Sentinel, but Todd Howard says, 'We are creating a lot of it at a really good clip, playing the game every da",
+      "source": "pcgamer.com",
+      "sourceOrg": "pcgamer.com",
+      "sourceDate": "2026.11.30",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/",
+      "tags": [
+        "老滚6",
+        "工作室动态",
+        "项目进度"
+      ],
+      "summary": "老滚6：哨兵项目进展备受关注。Howard 表示团队正以良好进度开发，每日实机演示展示制作热情，但玩家仍需耐心等待发售。",
+      "highlights": [
+        "Howard 每日实机展示进度",
+        "团队正以良好速度创作内容"
+      ],
+      "readingNote": "开发进度虽好，但距离发售仍有遥遥无期，玩家仍需持续关注。",
+      "verifiedAt": "2026.11.30",
+      "verificationUrls": [
+        "https://www.pcgamer.com/games/the-elder-scrolls/i-wouldnt-hold-my-breath-for-the-elder-scrolls-6-sentinel-but-todd-howard-says-we-are-creating-a-lot-of-it-at-a-really-good-clip-playing-the-game-every-day/"
+      ]
+    },
+    {
+      "id": "20261130-game-02",
+      "category": "game",
+      "title": "艾迪沃续作被调至福尔图娜 何总：不强制开发",
+      "originalTitle": "As Obsidian is bounced from its planned Avowed sequel over to Fallout, Bethesda's president says, 'Nobody's forcing anybody to build anything they don't want to",
+      "source": "pcgamer.com",
+      "sourceOrg": "pcgamer.com",
+      "sourceDate": "2026.11.30",
+      "url": "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/",
+      "tags": [
+        "福尔图娜",
+        "工作室调整",
+        "何总声明"
+      ],
+      "summary": "奥比森工作室原计划制作的《艾迪沃》续作被调至《福尔图娜》项目。Bethesda 总裁何总表示，团队有自主权，不会被强制开发不想做的游戏。",
+      "highlights": [
+        "奥比森任务调整至福尔图娜",
+        "何总强调开发自主权"
+      ],
+      "readingNote": "人员与项目的重新分配体现了工作室内部的灵活性与资源调配。",
+      "verifiedAt": "2026.11.30",
+      "verificationUrls": [
+        "https://www.pcgamer.com/games/fallout/as-obsidian-is-bounced-from-its-planned-avowed-sequel-over-to-fallout-bethesdas-president-says-nobodys-forcing-anybody-to-build-anything-they-dont-want-to-build/"
+      ]
+    },
+    {
+      "id": "20261130-game-03",
+      "category": "game",
+      "title": "Supermassive 游戏工作室招聘启事暗示新作",
+      "originalTitle": "Supermassive hasn't given up on horror, as job listing reveals unannounced \"psychological horror adventure\"",
+      "source": "eurogamer.net",
+      "sourceOrg": "eurogamer.net",
+      "sourceDate": "2026.11.30",
+      "url": "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing",
+      "tags": [
+        "Supermassi",
+        "职位招聘",
+        "心理恐怖"
+      ],
+      "summary": "欧陆风暴工作室发布新职位信息，暗示正在开发一款未公开的心理恐怖冒险游戏。工作室此前以《直到黎明》等作品闻名。",
+      "highlights": [
+        "暗示新作心理恐怖冒险",
+        "延续工作室恐怖游戏传统"
+      ],
+      "readingNote": "工作室未放弃恐怖题材，新作值得期待。",
+      "verifiedAt": "2026.11.30",
+      "verificationUrls": [
+        "https://www.eurogamer.net/supermassive-games-unannounced-psychological-horror-job-listing"
       ]
     }
   ]
