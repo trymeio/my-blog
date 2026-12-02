@@ -1,7 +1,242 @@
 {
   "windowDays": 90,
-  "asOfDate": "2026.12.01",
+  "asOfDate": "2026.12.03",
   "issues": [
+    {
+      "edition": {
+        "date": "2026.12.01",
+        "weekday": "周二",
+        "label": "米米的AI日报",
+        "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+      },
+      "items": [
+        {
+          "id": "20261201-ai-01",
+          "category": "ai",
+          "title": "Anthropic 研究团队评估格子密码学进展",
+          "originalTitle": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+          "source": "cirg.org",
+          "sourceOrg": "cirg.org",
+          "sourceDate": "2026.12.01",
+          "url": "https://cirg.org/statements/1/",
+          "tags": [
+            "人工智能",
+            "密码学",
+            "安全技术"
+          ],
+          "summary": "Anthropic 研究人员发布报告，分析格子密码学在抵抗量子计算攻击方面的潜力与当前局限性，探讨其在未来加密体系中的应用前景。",
+          "highlights": [
+            "格子密码学抗量子攻击能力受关注",
+            "Anthropic 团队进行实初步评估"
+          ],
+          "readingNote": "格子密码学是后量子加密的重要方向，值得持续关注其理论与实践的结合。",
+          "verifiedAt": "2026.12.01",
+          "verificationUrls": [
+            "https://cirg.org/statements/1/"
+          ]
+        },
+        {
+          "id": "20261201-ai-02",
+          "category": "ai",
+          "title": "CrowdGPT 发布协同训练 AI 模型",
+          "originalTitle": "CrowdGPT – A Collaboratively Trained AI",
+          "source": "crowdgpt.net",
+          "sourceOrg": "crowdgpt.net",
+          "sourceDate": "2026.12.01",
+          "url": "https://www.crowdgpt.net/",
+          "tags": [
+            "人工智能",
+            "模型训练",
+            "协同学习"
+          ],
+          "summary": "CrowdGPT 介绍新型协同训练方法，允许多方共同训练大型语言模型，旨在在保护隐私的同时提升模型整体性能与知识广度。",
+          "highlights": [
+            "协同训练新方法发布",
+            "兼顾隐私与模型性能提升"
+          ],
+          "readingNote": "协同训练可能解决数据孤岛问题，未来或将改变 AI 模型开发的协作模式。",
+          "verifiedAt": "2026.12.01",
+          "verificationUrls": [
+            "https://www.crowdgpt.net/"
+          ]
+        },
+        {
+          "id": "20261201-ai-03",
+          "category": "ai",
+          "title": "Hetzner 推出 AI 推理 API 服务",
+          "originalTitle": "Hetzner Inference API",
+          "source": "hetzner.com",
+          "sourceOrg": "hetzner.com",
+          "sourceDate": "2026.12.01",
+          "url": "https://www.hetzner.com/ai/inference-api/",
+          "tags": [
+            "云计算",
+            "AI 推理",
+            "开发者工具"
+          ],
+          "summary": "德国云服务商 Hetzner 推出 Inference API，为开发者提供低成本、高效率的大模型推理接口，支持多种主流模型部署与调用。",
+          "highlights": [
+            "低成本 AI 推理接口上线",
+            "支持主流模型部署调用"
+          ],
+          "readingNote": "Hetzner 的入价策略可能进一步压低 AI 推理成本，利好开发者与中小项目。",
+          "verifiedAt": "2026.12.01",
+          "verificationUrls": [
+            "https://www.hetzner.com/ai/inference-api/"
+          ]
+        },
+        {
+          "id": "20261201-hero-01",
+          "category": "hero",
+          "title": "詹姆斯·古恩超人恐怖片《Brightburn》为何没续集",
+          "originalTitle": "Why James Gunn's Superman-Inspired Horror Movie Brightburn Never Got A Sequel",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.01",
+          "url": "https://www.slashfilm.com/2329643/james-gunn-superman-horror-movie-sequel-brightburn/",
+          "tags": [
+            "电影",
+            "超人",
+            "詹姆斯·古恩"
+          ],
+          "summary": "詹姆斯·古恩监制的超人题材恐怖片《Brightburn》票房成功，但因创意分歧和制作问题，计划中的续集最终未能实现。",
+          "highlights": [
+            "票房成功但续集受阻",
+            "创意分歧导致项目搁置"
+          ],
+          "readingNote": "原本的创意火花可能被商业考量熄灭，粉丝对反派超人的期待未能转化为续作可能。",
+          "verifiedAt": "2026.12.01",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2329643/james-gunn-superman-horror-movie-sequel-brightburn/"
+          ]
+        },
+        {
+          "id": "20261201-hero-02",
+          "category": "hero",
+          "title": "蜘蛛侠联 creator 也设计了现在的金刚狼铠甲",
+          "originalTitle": "Spider-Man's Co-Creator Also Designed Tony Stark's Iron Man Armor As We Know It",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.01",
+          "url": "https://www.slashfilm.com/2329210/spider-man-co-creator-tony-stark-iron-man-armor-design/",
+          "tags": [
+            "漫画",
+            "金刚狼",
+            "史蒂夫·迪特科"
+          ],
+          "summary": "蜘蛛侠联 creator 史蒂夫·迪特科在《悬疑集锦》的短期任职期间，重新定义了金刚狼的铠甲设计，成为该标志性服装的重要设计者。",
+          "highlights": [
+            "蜘蛛侠联 creator 参与铠甲设计",
+            "改变了金刚狼的视觉形象"
+          ],
+          "readingNote": "这位漫画大师的影响力远超我们想象，原本可能完全不同的英雄形象。",
+          "verifiedAt": "2026.12.01",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2329210/spider-man-co-creator-tony-stark-iron-man-armor-design/"
+          ]
+        },
+        {
+          "id": "20261201-hero-03",
+          "category": "hero",
+          "title": "《公民睡眠》 creator 探索漫画或动画片，桌面角色扮演游戏更新",
+          "originalTitle": "Citizen Sleeper creator exploring comics and maybe an animated show, and offers update on tabletop role-playing game",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.01",
+          "url": "https://www.eurogamer.net/citizen-sleeper-animated-show-comic-ttrpg",
+          "tags": [
+            "游戏",
+            "科幻",
+            "改编"
+          ],
+          "summary": "《公民睡眠》 creator 谈及可能将作品改编为漫画或动画片，并对桌面角色扮演游戏版本进行了内容更新。",
+          "highlights": [
+            "或将改编漫画与动画",
+            "桌面角色扮演游戏获更新"
+          ],
+          "readingNote": "这款独立佳作的潜力巨大，跨媒体改编值得期待，但也需谨防创意稀释。",
+          "verifiedAt": "2026.12.01",
+          "verificationUrls": [
+            "https://www.eurogamer.net/citizen-sleeper-animated-show-comic-ttrpg"
+          ]
+        },
+        {
+          "id": "20261201-game-01",
+          "category": "game",
+          "title": "Megaspeed 130亿合同涉出口受限 Nvidia 硬件",
+          "originalTitle": "Megaspeed reportedly had over $13 billion in Nvidia contracts for export-restricted AI hardware, with some linked to a subsidiary of Chinese firm Alibaba",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.01",
+          "url": "https://www.pcgamer.com/hardware/megaspeed-reportedly-had-over-usd13-billion-in-nvidia-contracts-for-export-restricted-ai-hardware-with-some-linked-to-a-subsidiary-of-chinese-firm-alibaba/",
+          "tags": [
+            "科技",
+            "AI硬件",
+            "出口管制"
+          ],
+          "summary": "据悉 Megaspeed 2024-2025 年拥有逾 130 亿美元 Nvidia 合同，部分链接阿里巴巴旗下子公司，涉及出口受限 AI 硬件审查。",
+          "highlights": [
+            "超 130 亿美元合同引关注",
+            "部分链接阿里巴巴子公司"
+          ],
+          "readingNote": "合同金额巨大，涉及出口受限硬件，供应链合规性备受关注。",
+          "verifiedAt": "2026.12.01",
+          "verificationUrls": [
+            "https://www.pcgamer.com/hardware/megaspeed-reportedly-had-over-usd13-billion-in-nvidia-contracts-for-export-restricted-ai-hardware-with-some-linked-to-a-subsidiary-of-chinese-firm-alibaba/"
+          ]
+        },
+        {
+          "id": "20261201-game-02",
+          "category": "game",
+          "title": "GTA 6 抢夺 Grotti Itali RSX 方法",
+          "originalTitle": "How to steal the Grotti Itali RSX in GTA 6",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.01",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/",
+          "tags": [
+            "游戏",
+            "GTA 6",
+            "攻略"
+          ],
+          "summary": "介绍在 GTA 6 中获取 Grotti Itali RSX 豪车的位置与抢夺技巧，供玩家完成 Randy 列表任务。",
+          "highlights": [
+            "Grotti Itali RSX 豪车位置",
+            "完成 Randy 列表任务"
+          ],
+          "readingNote": "实用的车辆获取指南，帮助玩家高效完成任务。",
+          "verifiedAt": "2026.12.01",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/grand-theft-auto/gta-6-grotti-itali-rsx-location/"
+          ]
+        },
+        {
+          "id": "20261201-game-03",
+          "category": "game",
+          "title": "GTA 6 新 glitch 被玩家发现",
+          "originalTitle": "Just hours after Rockstar patched out a first-person glitch in GTA 6, intrepid players have found another one",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.01",
+          "url": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
+          "tags": [
+            "游戏",
+            "GTA 6",
+            "Bug"
+          ],
+          "summary": "Rockstar 近期发布大更新修复首人称 glitch 后，玩家迅速发现新 bug，展现游戏测试的持续挑战。",
+          "highlights": [
+            "Rockstar 近期推大更新",
+            "玩家续寻新 glitch"
+          ],
+          "readingNote": "玩家社区活跃，Rockstar 补丁虽修复旧问题但新 Bug 随之而来。",
+          "verifiedAt": "2026.12.01",
+          "verificationUrls": [
+            "https://www.eurogamer.net/gta-6-first-person-glitch-take-two"
+          ]
+        }
+      ]
+    },
     {
       "edition": {
         "date": "2026.11.30",
