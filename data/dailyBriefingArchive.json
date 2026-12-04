@@ -1,7 +1,239 @@
 {
   "windowDays": 90,
-  "asOfDate": "2026.12.03",
+  "asOfDate": "2026.12.04",
   "issues": [
+    {
+      "edition": {
+        "date": "2026.12.03",
+        "weekday": "周四",
+        "label": "米米的AI日报",
+        "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+      },
+      "items": [
+        {
+          "id": "20261203-ai-01",
+          "category": "ai",
+          "title": "DeepMind发布CellGemma模型助力癌症治疗研究",
+          "originalTitle": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+          "source": "deepmind.google",
+          "sourceOrg": "deepmind.google",
+          "sourceDate": "2026.12.02",
+          "url": "https://deepmind.google/models/gemma/cellgemma/",
+          "tags": [
+            "AI",
+            "DeepMind",
+            "癌症研究"
+          ],
+          "summary": "DeepMind推出CellGemma模型，旨在通过单细胞数据加速新型癌症疗法的发现过程。该模型有助于研究人员更高效地分析癌症细胞特性，推动精准医疗进程。",
+          "highlights": [
+            "基于Gemma架构的单细胞模型",
+            "专注癌症治疗发现加速"
+          ],
+          "readingNote": "生物医学AI的新突破，或将重塑癌症治疗格局。",
+          "verifiedAt": "2026.12.03",
+          "verificationUrls": [
+            "https://deepmind.google/models/gemma/cellgemma/"
+          ]
+        },
+        {
+          "id": "20261203-ai-02",
+          "category": "ai",
+          "title": "Anthropic与OpenAI应公开内部模型细节",
+          "originalTitle": "Anthropic and OpenAI should release their secret internal models",
+          "source": "dwarkesh.com",
+          "sourceOrg": "dwarkesh.com",
+          "sourceDate": "2026.12.03",
+          "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+          "tags": [
+            "AI",
+            "行业规范",
+            "透明度"
+          ],
+          "summary": "科技评论员指出，Anthropic和OpenAI应当发布其秘密的内部模型信息。透明度有助于行业监管和安全研究，平衡创新与风控是当前AI发展的关键议题。",
+          "highlights": [
+            "呼吁模型透明化",
+            "利于行业安全监管"
+          ],
+          "readingNote": "平衡商业机密与公共利益的重要探讨。",
+          "verifiedAt": "2026.12.03",
+          "verificationUrls": [
+            "https://www.dwarkesh.com/p/no-internal-external-gap"
+          ]
+        },
+        {
+          "id": "20261203-ai-03",
+          "category": "ai",
+          "title": "DeepMind利用代理与形式验证寻找更快的量子算法",
+          "originalTitle": "Finding faster quantum algorithms with agents and formal verification",
+          "source": "deepmind.google",
+          "sourceOrg": "deepmind.google",
+          "sourceDate": "2026.12.03",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+          "tags": [
+            "DeepMind",
+            "量子计算",
+            "算法优化"
+          ],
+          "summary": "DeepMind研究人员利用AI代理和形式验证方法，成功加速了量子算法的搜索过程。这项工作为解决复杂问题提供了新的计算路径，展示了AI在理论计算机科学中的应用潜力。",
+          "highlights": [
+            "AI代理辅助算法搜索",
+            "结合形式验证提升可靠性"
+          ],
+          "readingNote": "AI与量子计算的交叉研究新进展。",
+          "verifiedAt": "2026.12.03",
+          "verificationUrls": [
+            "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+          ]
+        },
+        {
+          "id": "20261203-hero-01",
+          "category": "hero",
+          "title": "蜘蛛侠重映版泄漏复仇者：黄昏戏份",
+          "originalTitle": "Avengers: Doomsday Scene in Spider-Man: Brand New Day Re-Release Reportedly Leaks Online",
+          "source": "ign.com",
+          "sourceOrg": "ign.com",
+          "sourceDate": "2026.12.03",
+          "url": "https://www.ign.com/articles/avengers-doomsday-scene-in-spider-man-brand-new-day-re-release-reportedly-leaks-online",
+          "tags": [
+            "漫威",
+            "泄密"
+          ],
+          "summary": "法国首映后手机录制的片段流出，剧情涉及《复仇者：黄昏》关键场景，引发粉丝热议。",
+          "highlights": [
+            "法国首映泄密",
+            "片段为手机录制"
+          ],
+          "readingNote": "影迷期待已久的情节提前曝光，观感两极分化。",
+          "verifiedAt": "2026.12.03",
+          "verificationUrls": [
+            "https://www.ign.com/articles/avengers-doomsday-scene-in-spider-man-brand-new-day-re-release-reportedly-leaks-online"
+          ]
+        },
+        {
+          "id": "20261203-hero-02",
+          "category": "hero",
+          "title": "Maximum X-Men #1评价：X-Men困境延续",
+          "originalTitle": "Maximum X-Men #1 Review: The X-Men's Woes Continue",
+          "source": "ign.com",
+          "sourceOrg": "ign.com",
+          "sourceDate": "2026.12.03",
+          "url": "https://www.ign.com/articles/maximum-x-men-1-review-marvel-comics",
+          "tags": [
+            "漫威",
+            "X战警"
+          ],
+          "summary": "新作虽有优秀创作团队和丰富角色阵容，但整体仍显平淡，未能开启新篇章。",
+          "highlights": [
+            "创作团队才华出众",
+            "整体表现平庸"
+          ],
+          "readingNote": "期待值与实际体验的落差明显。",
+          "verifiedAt": "2026.12.03",
+          "verificationUrls": [
+            "https://www.ign.com/articles/maximum-x-men-1-review-marvel-comics"
+          ]
+        },
+        {
+          "id": "20261203-hero-03",
+          "category": "hero",
+          "title": "不含RDJ前五名铁人改编作品排名",
+          "originalTitle": "5 Best Iron Man Adaptations (Not Counting Robert Downey Jr.), Ranked",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.02",
+          "url": "https://www.slashfilm.com/2330358/iron-man-best-adaptations-not-rdj-ranked/",
+          "tags": [
+            "铁人",
+            "改编"
+          ],
+          "summary": "盘点五部成功塑造铁人角色独特风格的改编作品，突破RDJ形象的限制。",
+          "highlights": [
+            "突破RDJ限制",
+            "各有特色的演绎"
+          ],
+          "readingNote": "在RDJ影子下，其他演绎显得尤为珍贵。",
+          "verifiedAt": "2026.12.03",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2330358/iron-man-best-adaptations-not-rdj-ranked/"
+          ]
+        },
+        {
+          "id": "20261203-game-01",
+          "category": "game",
+          "title": "Rockstar前任编剧自创开放世界游戏全面开发",
+          "originalTitle": "Rockstar co-founder Dan Houser's new GTA-like game is 'in full-scale development'",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.03",
+          "url": "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/",
+          "tags": [
+            "游戏开发",
+            "开放世界",
+            "Rockstar"
+          ],
+          "summary": "前 Rockstar 首席编剧丹·豪瑟离职后自行开发独立作品，主打讽刺意味的开放世界冒险，目前已进入全面开发阶段。",
+          "highlights": [
+            "前 Rockstar 核心成员独立创作",
+            "自研讽刺题材开放世界游戏"
+          ],
+          "readingNote": "豪瑟离职后的首个独立项目，值得期待其独特风格。",
+          "verifiedAt": "2026.12.03",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/action/rockstar-co-founder-dan-housers-new-gta-like-game-is-in-full-scale-development/"
+          ]
+        },
+        {
+          "id": "20261203-game-02",
+          "category": "game",
+          "title": "Bungie 为 Marathon 补漏安全背包仅限 Rook 使用",
+          "originalTitle": "Bungie finally adds safe pockets to Marathon's extraction mode, but only if you play Rook",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.03",
+          "url": "https://www.pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook/",
+          "tags": [
+            "Marathon",
+            "更新补丁",
+            "提取模式"
+          ],
+          "summary": "《Marathon》近期更新后，抽取模式现可获得安全背包，但该福利仅限扮演 Rook 角色的玩家享受，其余玩家仍需小心提取。",
+          "highlights": [
+            "安全背包功能上线",
+            "仅限 Rook 角色专属福利"
+          ],
+          "readingNote": "平衡性调整，非全员普惠。",
+          "verifiedAt": "2026.12.03",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/fps/bungie-finally-adds-safe-pockets-to-marathons-extraction-mode-but-only-if-you-play-rook/"
+          ]
+        },
+        {
+          "id": "20261203-game-03",
+          "category": "game",
+          "title": "GTA 6 成为美国年度最畅实体游戏",
+          "originalTitle": "Despite Rockstar's code-in-a-box strategy, GTA 6 is the US' best-selling physical game launch since The Legend of Zelda: Tears of the Kingdom",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.03",
+          "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
+          "tags": [
+            "GTA 6",
+            "销量记录",
+            "实体游戏"
+          ],
+          "summary": "尽管采用代码盒策略，GTA 6 仍打破记录，成为美国年度内销量最高的实体游戏，仅次于《塞尔达传说：王国之泪》。",
+          "highlights": [
+            "美国年度实体销量冠军",
+            "突破代码盒限制的记录"
+          ],
+          "readingNote": "实体发行的强劲生命力令人印象深刻。",
+          "verifiedAt": "2026.12.03",
+          "verificationUrls": [
+            "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda"
+          ]
+        }
+      ]
+    },
     {
       "edition": {
         "date": "2026.12.01",
