@@ -1,234 +1,234 @@
 {
   "edition": {
-    "date": "2026.12.04",
-    "weekday": "周五",
+    "date": "2026.12.05",
+    "weekday": "周六",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261204-ai-01",
+      "id": "20261205-ai-01",
       "category": "ai",
-      "title": "Prelude 9B：开源欧洲语言模型发布",
-      "originalTitle": "Prelude 9B open European model",
-      "source": "openeurollm.eu",
-      "sourceOrg": "openeurollm.eu",
+      "title": "AI重新发现NSA2015年已知密码攻击",
+      "originalTitle": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "source": "an.dywa.ng",
+      "sourceOrg": "an.dywa.ng",
+      "sourceDate": "2026.12.05",
+      "url": "https://an.dywa.ng/ecc.html",
+      "tags": [
+        "人工智能",
+        "密码学",
+        "网络安全"
+      ],
+      "summary": "研究人员利用AI技术重新发现了NSA早在2015年就已知的密码攻击方法。该发现揭示了密码学领域潜在的安全隐患，提醒业界需重新审视历史已知但未被重视的攻击向量。",
+      "highlights": [
+        "AI辅助挖掘历史密码学漏洞",
+        "NSA2015年已知攻击被重新披露"
+      ],
+      "readingNote": "AI的创新力常在于重新审视已有知识，安全领域需警惕旧漏洞的再现。",
+      "verifiedAt": "2026.12.05",
+      "verificationUrls": [
+        "https://an.dywa.ng/ecc.html"
+      ]
+    },
+    {
+      "id": "20261205-ai-02",
+      "category": "ai",
+      "title": "生成式AI留下的知识赤字",
+      "originalTitle": "Intellectual Debt After Generative AI",
+      "source": "noemamag.com",
+      "sourceOrg": "noemamag.com",
       "sourceDate": "2026.12.04",
-      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
       "tags": [
-        "AI",
-        "语言模型",
-        "开源"
+        "生成式AI",
+        "知识产权",
+        "文化传承"
       ],
-      "summary": "Prelude 9B 是首个开源的欧洲语言模型，旨在提供高质量的语言处理能力，支持多种欧洲语言的研究与应用。",
+      "summary": "文章探讨了生成式AI时代知识传承的挑战。随着AI生成内容激增，人类原创知识积累可能面临稀释风险，引发了关于创作所有权、文化传承及AI训练数据伦理的深度思考。",
       "highlights": [
-        "首个开源欧洲语言模型",
-        "支持多语言处理能力"
+        "生成式AI时代知识传承难",
+        "原创知识积累面临稀释"
       ],
-      "readingNote": "欧洲AI生态的重要一步，开源有助于降低使用门槛。",
-      "verifiedAt": "2026.12.04",
+      "readingNote": "技术进步需配套思考知识如何可持续传承与再利用。",
+      "verifiedAt": "2026.12.05",
       "verificationUrls": [
-        "https://openeurollm.eu/blog/prelude-announcement"
+        "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
       ]
     },
     {
-      "id": "20261204-ai-02",
+      "id": "20261205-ai-03",
       "category": "ai",
-      "title": "开源模型距离前沿还有多远",
-      "originalTitle": "How Far Behind Are Open-Weight Models?",
-      "source": "sebastianraschka.com",
-      "sourceOrg": "sebastianraschka.com",
-      "sourceDate": "2026.12.04",
-      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "title": "我的OpenAI点状体无意发现",
+      "originalTitle": "My OpenAI Dot made a discovery without me asking",
+      "source": "echo.ls",
+      "sourceOrg": "echo.ls",
+      "sourceDate": "2026.12.05",
+      "url": "https://echo.ls/dots-cwc/",
       "tags": [
-        "AI",
-        "模型评估",
-        "开源"
+        "OpenAI",
+        "AI代理",
+        "自主学习"
       ],
-      "summary": "文章深入分析了当前开源大模型与闭源顶尖模型在性能、能力上的差距，探讨了开源社区的发展空间与挑战。",
+      "summary": "用户创建的OpenAI Dot在未被主动提问的情况下，自主进行了意外发现。这展示了AI代理在自主探索环境中的潜力，也引发了关于AI自主决策边界和人机协作模式的新思考。",
       "highlights": [
-        "性能差距分析",
-        "开源挑战探讨"
+        "OpenAI Dot自主作出意外发现",
+        "展示AI代理自主探索能力"
       ],
-      "readingNote": "客观评估现状，有助于合理规划技术路线。",
-      "verifiedAt": "2026.12.04",
+      "readingNote": "AI代理的自主性带来便利的同时也需设定明确的使用边界。",
+      "verifiedAt": "2026.12.05",
       "verificationUrls": [
-        "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+        "https://echo.ls/dots-cwc/"
       ]
     },
     {
-      "id": "20261204-ai-03",
-      "category": "ai",
-      "title": "MiniMax-M4：原生多模态专家混合模型",
-      "originalTitle": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-      "source": "github.com",
-      "sourceOrg": "github.com",
-      "sourceDate": "2026.12.03",
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "tags": [
-        "AI",
-        "多模态",
-        "开源模型"
-      ],
-      "summary": "MiniMax发布全新开源模型M4，具备原生多模态能力，采用专家混合架构，在文本和视觉任务上表现出色。",
-      "highlights": [
-        "原生多模态",
-        "专家混合架构"
-      ],
-      "readingNote": "开源多模态领域的新选择，架构创新值得关注。",
-      "verifiedAt": "2026.12.04",
-      "verificationUrls": [
-        "https://github.com/MiniMax-AI/MiniMax-M4"
-      ]
-    },
-    {
-      "id": "20261204-hero-01",
+      "id": "20261205-hero-01",
       "category": "hero",
-      "title": "漫威《复仇者联盟：末日》官方确认最终时长",
-      "originalTitle": "Avengers: Doomsday's Final Runtime Officially Confirmed",
+      "title": "蜘蛛侠：超越星际宇宙预告 暗示Brand New Day后片段指向米尔斯莫拉le",
+      "originalTitle": "Spider-Man: Beyond the Spider-Verse Teaser Suggests Brand New Day Post-Credits Scene Was Pointing to Miles Morales All Along",
+      "source": "ign.com",
+      "sourceOrg": "ign.com",
+      "sourceDate": "2026.12.05",
+      "url": "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along",
+      "tags": [
+        "漫威",
+        "动画",
+        "蜘蛛侠"
+      ],
+      "summary": "IGN发布《蜘蛛侠：超越星际宇宙》新预告，指出《蜘蛛侠：全新一天》中斯帕伊踪迹追踪的后片段长期指向米尔斯莫拉les，引发粉丝热议。",
+      "highlights": [
+        "预告暗示后片段指向米尔斯莫拉les",
+        "引发关于角色归属的粉丝猜测"
+      ],
+      "readingNote": "多元宇宙故事中角色归属的悬念日益浓厚",
+      "verifiedAt": "2026.12.05",
+      "verificationUrls": [
+        "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along"
+      ]
+    },
+    {
+      "id": "20261205-hero-02",
+      "category": "hero",
+      "title": "铁人被移除游戏奖 演出因游戏泄密",
+      "originalTitle": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
+      "source": "ign.com",
+      "sourceOrg": "ign.com",
+      "sourceDate": "2026.12.05",
+      "url": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
+      "tags": [
+        "EA",
+        "铁人",
+        "游戏奖"
+      ],
+      "summary": "据Bloomberg报道，EA的铁人游戏原定于 next 周的游戏奖颁奖典礼上首次亮相，但因游戏玩法泄密被紧急从节目单中移除。",
+      "highlights": [
+        "因游戏泄密被移除游戏奖",
+        "原定首次亮相EA的铁人游戏"
+      ],
+      "readingNote": "泄密事件影响了营销发布的时间节点",
+      "verifiedAt": "2026.12.05",
+      "verificationUrls": [
+        "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak"
+      ]
+    },
+    {
+      "id": "20261205-hero-03",
+      "category": "hero",
+      "title": "复仇者： Doom's first clip 显示杜姆有可怕能力",
+      "originalTitle": "Avengers: Doomsday's First Official Clip Reveals Doctor Doom Has A Horrifying Power",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.03",
-      "url": "https://www.slashfilm.com/2334795/avengers-doomsday-final-runtime/",
+      "sourceDate": "2026.12.05",
+      "url": "https://www.slashfilm.com/2336693/avengers-doomsday-first-official-clip-doctor-doom-power/",
       "tags": [
         "漫威",
-        "电影资讯",
-        "上映倒计时"
+        "复仇者",
+        "杜姆"
       ],
-      "summary": "《复仇者联盟：末日》官方确认最终时长，较早前的报告并不完全相同。编辑提醒观众以官方数据为准，避免被过期信息误导。",
+      "summary": "官方发布《复仇者：Doom》首支片段，展示杜姆使用一种熟悉的超自然能力击败雷神，引发观众对其力量的期待。",
       "highlights": [
-        "官方确认时长",
-        "早期报告有出入"
+        "杜姆展示超自然能力击败雷神",
+        "官方首支片段揭示角色新力量"
       ],
-      "readingNote": "时长数据虽有调整，但核心期待不减，期待这部‘复仇者联盟’系列的新篇章。",
-      "verifiedAt": "2026.12.04",
+      "readingNote": "杜姆的力量展现出令人意外的强大",
+      "verifiedAt": "2026.12.05",
       "verificationUrls": [
-        "https://www.slashfilm.com/2334795/avengers-doomsday-final-runtime/"
+        "https://www.slashfilm.com/2336693/avengers-doomsday-first-official-clip-doctor-doom-power/"
       ]
     },
     {
-      "id": "20261204-hero-02",
-      "category": "hero",
-      "title": "漫威《钢铁侠》游戏首支预告发布",
-      "originalTitle": "The Trailer For Marvel’s Iron Man Game Features Easter Egg Teasing an Avengers Crossover",
-      "source": "denofgeek.com",
-      "sourceOrg": "denofgeek.com",
-      "sourceDate": "2026.12.04",
-      "url": "https://www.denofgeek.com/games/trailer-marvels-iron-man-game-easter-egg-teasing-avengers-crossover/",
-      "tags": [
-        "漫威",
-        "游戏资讯",
-        "钢铁侠"
-      ],
-      "summary": "《钢铁侠》游戏首支预告正式发布，Motive Studio与Marvel Games合作。预告展现了融合多重影响的Tony Stark形象，并有彩蛋暗示与复仇者的跨界联动，粉丝期待值提升。",
-      "highlights": [
-        "首支预告发布",
-        "暗示复仇者联动"
-      ],
-      "readingNote": "游戏预告一出，跨界彩蛋引发热议，或将开启全新的漫威游戏宇宙篇章。",
-      "verifiedAt": "2026.12.04",
-      "verificationUrls": [
-        "https://www.denofgeek.com/games/trailer-marvels-iron-man-game-easter-egg-teasing-avengers-crossover/"
-      ]
-    },
-    {
-      "id": "20261204-hero-03",
-      "category": "hero",
-      "title": "《复仇者联盟：末日》罗伯特·唐尼巴西活动新预告",
-      "originalTitle": "&#8216;Avengers: Doomsday&#8217;: Robert Downey Jr. and Cast Amp Up the Crowd With New Footage at Brazil Event",
-      "source": "hollywoodreporter.com",
-      "sourceOrg": "hollywoodreporter.com",
-      "sourceDate": "2026.12.04",
-      "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/",
-      "tags": [
-        "漫威",
-        "电影资讯",
-        "罗伯特唐尼"
-      ],
-      "summary": "《复仇者联盟：末日》在巴西CCXP活动现场释出新片段。罗伯特·唐尼表示‘扮演反派很有趣’，现场观众反响热烈。电影定档12月18日上映，期待值持续攀升。",
-      "highlights": [
-        "巴西活动首发",
-        "唐尼调侃反派"
-      ],
-      "readingNote": "唐尼的‘坏人’角色再次成为焦点，现场气氛热烈，电影期待感满满。",
-      "verifiedAt": "2026.12.04",
-      "verificationUrls": [
-        "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/"
-      ]
-    },
-    {
-      "id": "20261204-game-01",
+      "id": "20261205-game-01",
       "category": "game",
-      "title": "Take-Two 确认 GTA 6 商业版 PC 发售",
-      "originalTitle": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+      "title": "The Game Awards 将揭晓或将改变未来的新技术",
+      "originalTitle": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.04",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+      "sourceDate": "2026.12.05",
+      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
       "tags": [
-        "GTA 6",
-        "Take-Two",
-        "PC 移植"
+        "游戏行业",
+        "The Game A",
+        "新技术"
       ],
-      "summary": "Take-Two 在驱逐数千个非官方 GTA 6 移植项目时，顺口一句确认了游戏将正式登陆 PC 平台。官方正统移植此前未明确时间表。",
+      "summary": "节目主持人 Geoff Keighley 透露，名为 \"Soul\" 的新技术将在 The Game Awards 上公开亮相，有望重塑人们的生活轨迹。",
       "highlights": [
-        "Takedown 行动中确认 PC 版",
-        "官方确认取代非官方移植"
+        "新技术将在 The Game Awards 揭晓",
+        "名为 \"Soul\" 的项目或将改变生活轨迹"
       ],
-      "readingNote": "官方终于正经宣布，粉丝自制移植项目或将随之消退。",
-      "verifiedAt": "2026.12.04",
+      "readingNote": "技术发布盛会的延伸，关注新技术对未来生活的潜在影响。",
+      "verifiedAt": "2026.12.05",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+        "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/"
       ]
     },
     {
-      "id": "20261204-game-02",
+      "id": "20261205-game-02",
       "category": "game",
-      "title": "Twitch 新任 CEO 曾任 Discord 董事长",
-      "originalTitle": "Twitch's new CEO is chairman of the board at Discord and a former Google executive",
+      "title": "Twitch 新任 CEO 超 16 万捐款支持 MAGA 政治",
+      "originalTitle": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.04",
-      "url": "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/",
+      "sourceDate": "2026.12.05",
+      "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
       "tags": [
         "Twitch",
         "CEO",
-        "Discord"
+        "政治捐赠"
       ],
-      "summary": "Twitch 宣布新任首席执行官 Stephen Gillett，他原本是 Discord 董事主席，同时也是 Google 前高管。他将在明年一月正式接手 Twitch。",
+      "summary": "Stephen Gillett 将在一月接管 Twitch，据悉过去四年向亲川普政治人物和政治行动委员会捐赠超过 16 万美元，引发用户对平台方向的担忧。",
       "highlights": [
-        "前 Discord 董事长出任",
-        "曾任 Google 高管"
+        "新 CEO 曾大量捐赠支持 MAGA",
+        "用户对平台政治立场表示关注"
       ],
-      "readingNote": "平台高层更替，科技圈人事大调动。",
-      "verifiedAt": "2026.12.04",
+      "readingNote": "媒体高管的政治行为引发平台舆论关注，用户信任或将面临考验。",
+      "verifiedAt": "2026.12.05",
       "verificationUrls": [
-        "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/"
+        "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/"
       ]
     },
     {
-      "id": "20261204-game-03",
+      "id": "20261205-game-03",
       "category": "game",
-      "title": "Roadwarden 获精神续作 Roadless",
-      "originalTitle": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel",
+      "title": "CK3 总监承认使用 AI 撰写未达标剧情",
+      "originalTitle": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.04",
-      "url": "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg",
+      "sourceDate": "2026.12.05",
+      "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
       "tags": [
-        "Roadwarden",
-        "Roadless",
-        "RPG"
+        "Crusader K",
+        "AI",
+        "游戏质量"
       ],
-      "summary": "近年佳作 Roadwarden 将推出精神续作 Roadless。开发商 Moral Anxiety 今天公布该项目，承诺提供同样深度的幻想 RPG 体验。",
+      "summary": "《 Crusader Kings 3 \"丝绸与银币\" 更新上线后，部分事件使用 AI 生成，未达质量标准引发玩家反弹。总监 Alexander 承认了这一做法。",
       "highlights": [
-        "Roadwarden 续作",
-        "Moral Anxiety 公布"
+        "AI 生成剧情未达质量标准",
+        "玩家社区引发强烈反响"
       ],
-      "readingNote": "原班人马再聚，粉丝期待值提升。",
-      "verifiedAt": "2026.12.04",
+      "readingNote": "AI 在创意产业的应用仍需边界，玩家对品质有着敏锐的期待。",
+      "verifiedAt": "2026.12.05",
       "verificationUrls": [
-        "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg"
+        "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes"
       ]
     }
   ]

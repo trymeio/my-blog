@@ -1,7 +1,242 @@
 {
   "windowDays": 90,
-  "asOfDate": "2026.12.04",
+  "asOfDate": "2026.12.05",
   "issues": [
+    {
+      "edition": {
+        "date": "2026.12.04",
+        "weekday": "周五",
+        "label": "米米的AI日报",
+        "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+      },
+      "items": [
+        {
+          "id": "20261204-ai-01",
+          "category": "ai",
+          "title": "Prelude 9B：开源欧洲语言模型发布",
+          "originalTitle": "Prelude 9B open European model",
+          "source": "openeurollm.eu",
+          "sourceOrg": "openeurollm.eu",
+          "sourceDate": "2026.12.04",
+          "url": "https://openeurollm.eu/blog/prelude-announcement",
+          "tags": [
+            "AI",
+            "语言模型",
+            "开源"
+          ],
+          "summary": "Prelude 9B 是首个开源的欧洲语言模型，旨在提供高质量的语言处理能力，支持多种欧洲语言的研究与应用。",
+          "highlights": [
+            "首个开源欧洲语言模型",
+            "支持多语言处理能力"
+          ],
+          "readingNote": "欧洲AI生态的重要一步，开源有助于降低使用门槛。",
+          "verifiedAt": "2026.12.04",
+          "verificationUrls": [
+            "https://openeurollm.eu/blog/prelude-announcement"
+          ]
+        },
+        {
+          "id": "20261204-ai-02",
+          "category": "ai",
+          "title": "开源模型距离前沿还有多远",
+          "originalTitle": "How Far Behind Are Open-Weight Models?",
+          "source": "sebastianraschka.com",
+          "sourceOrg": "sebastianraschka.com",
+          "sourceDate": "2026.12.04",
+          "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+          "tags": [
+            "AI",
+            "模型评估",
+            "开源"
+          ],
+          "summary": "文章深入分析了当前开源大模型与闭源顶尖模型在性能、能力上的差距，探讨了开源社区的发展空间与挑战。",
+          "highlights": [
+            "性能差距分析",
+            "开源挑战探讨"
+          ],
+          "readingNote": "客观评估现状，有助于合理规划技术路线。",
+          "verifiedAt": "2026.12.04",
+          "verificationUrls": [
+            "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+          ]
+        },
+        {
+          "id": "20261204-ai-03",
+          "category": "ai",
+          "title": "MiniMax-M4：原生多模态专家混合模型",
+          "originalTitle": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+          "source": "github.com",
+          "sourceOrg": "github.com",
+          "sourceDate": "2026.12.03",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "tags": [
+            "AI",
+            "多模态",
+            "开源模型"
+          ],
+          "summary": "MiniMax发布全新开源模型M4，具备原生多模态能力，采用专家混合架构，在文本和视觉任务上表现出色。",
+          "highlights": [
+            "原生多模态",
+            "专家混合架构"
+          ],
+          "readingNote": "开源多模态领域的新选择，架构创新值得关注。",
+          "verifiedAt": "2026.12.04",
+          "verificationUrls": [
+            "https://github.com/MiniMax-AI/MiniMax-M4"
+          ]
+        },
+        {
+          "id": "20261204-hero-01",
+          "category": "hero",
+          "title": "漫威《复仇者联盟：末日》官方确认最终时长",
+          "originalTitle": "Avengers: Doomsday's Final Runtime Officially Confirmed",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.03",
+          "url": "https://www.slashfilm.com/2334795/avengers-doomsday-final-runtime/",
+          "tags": [
+            "漫威",
+            "电影资讯",
+            "上映倒计时"
+          ],
+          "summary": "《复仇者联盟：末日》官方确认最终时长，较早前的报告并不完全相同。编辑提醒观众以官方数据为准，避免被过期信息误导。",
+          "highlights": [
+            "官方确认时长",
+            "早期报告有出入"
+          ],
+          "readingNote": "时长数据虽有调整，但核心期待不减，期待这部‘复仇者联盟’系列的新篇章。",
+          "verifiedAt": "2026.12.04",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2334795/avengers-doomsday-final-runtime/"
+          ]
+        },
+        {
+          "id": "20261204-hero-02",
+          "category": "hero",
+          "title": "漫威《钢铁侠》游戏首支预告发布",
+          "originalTitle": "The Trailer For Marvel’s Iron Man Game Features Easter Egg Teasing an Avengers Crossover",
+          "source": "denofgeek.com",
+          "sourceOrg": "denofgeek.com",
+          "sourceDate": "2026.12.04",
+          "url": "https://www.denofgeek.com/games/trailer-marvels-iron-man-game-easter-egg-teasing-avengers-crossover/",
+          "tags": [
+            "漫威",
+            "游戏资讯",
+            "钢铁侠"
+          ],
+          "summary": "《钢铁侠》游戏首支预告正式发布，Motive Studio与Marvel Games合作。预告展现了融合多重影响的Tony Stark形象，并有彩蛋暗示与复仇者的跨界联动，粉丝期待值提升。",
+          "highlights": [
+            "首支预告发布",
+            "暗示复仇者联动"
+          ],
+          "readingNote": "游戏预告一出，跨界彩蛋引发热议，或将开启全新的漫威游戏宇宙篇章。",
+          "verifiedAt": "2026.12.04",
+          "verificationUrls": [
+            "https://www.denofgeek.com/games/trailer-marvels-iron-man-game-easter-egg-teasing-avengers-crossover/"
+          ]
+        },
+        {
+          "id": "20261204-hero-03",
+          "category": "hero",
+          "title": "《复仇者联盟：末日》罗伯特·唐尼巴西活动新预告",
+          "originalTitle": "&#8216;Avengers: Doomsday&#8217;: Robert Downey Jr. and Cast Amp Up the Crowd With New Footage at Brazil Event",
+          "source": "hollywoodreporter.com",
+          "sourceOrg": "hollywoodreporter.com",
+          "sourceDate": "2026.12.04",
+          "url": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/",
+          "tags": [
+            "漫威",
+            "电影资讯",
+            "罗伯特唐尼"
+          ],
+          "summary": "《复仇者联盟：末日》在巴西CCXP活动现场释出新片段。罗伯特·唐尼表示‘扮演反派很有趣’，现场观众反响热烈。电影定档12月18日上映，期待值持续攀升。",
+          "highlights": [
+            "巴西活动首发",
+            "唐尼调侃反派"
+          ],
+          "readingNote": "唐尼的‘坏人’角色再次成为焦点，现场气氛热烈，电影期待感满满。",
+          "verifiedAt": "2026.12.04",
+          "verificationUrls": [
+            "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-robert-downey-jr-new-footage-marvel-ccxp-1236769147/"
+          ]
+        },
+        {
+          "id": "20261204-game-01",
+          "category": "game",
+          "title": "Take-Two 确认 GTA 6 商业版 PC 发售",
+          "originalTitle": "While issuing takedowns against thousands of unofficial GTA 6 port projects online, Take-Two casually confirmed its own 'commercial release' of GTA 6 on PC",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.04",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/",
+          "tags": [
+            "GTA 6",
+            "Take-Two",
+            "PC 移植"
+          ],
+          "summary": "Take-Two 在驱逐数千个非官方 GTA 6 移植项目时，顺口一句确认了游戏将正式登陆 PC 平台。官方正统移植此前未明确时间表。",
+          "highlights": [
+            "Takedown 行动中确认 PC 版",
+            "官方确认取代非官方移植"
+          ],
+          "readingNote": "官方终于正经宣布，粉丝自制移植项目或将随之消退。",
+          "verifiedAt": "2026.12.04",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/grand-theft-auto/while-issuing-takedowns-against-thousands-of-unofficial-gta-6-port-projects-online-take-two-casually-confirmed-its-own-commercial-release-of-gta-6-on-pc/"
+          ]
+        },
+        {
+          "id": "20261204-game-02",
+          "category": "game",
+          "title": "Twitch 新任 CEO 曾任 Discord 董事长",
+          "originalTitle": "Twitch's new CEO is chairman of the board at Discord and a former Google executive",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.04",
+          "url": "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/",
+          "tags": [
+            "Twitch",
+            "CEO",
+            "Discord"
+          ],
+          "summary": "Twitch 宣布新任首席执行官 Stephen Gillett，他原本是 Discord 董事主席，同时也是 Google 前高管。他将在明年一月正式接手 Twitch。",
+          "highlights": [
+            "前 Discord 董事长出任",
+            "曾任 Google 高管"
+          ],
+          "readingNote": "平台高层更替，科技圈人事大调动。",
+          "verifiedAt": "2026.12.04",
+          "verificationUrls": [
+            "https://www.pcgamer.com/software/platforms/twitchs-new-ceo-is-chairman-of-the-board-at-discord-and-a-former-google-executive/"
+          ]
+        },
+        {
+          "id": "20261204-game-03",
+          "category": "game",
+          "title": "Roadwarden 获精神续作 Roadless",
+          "originalTitle": "One of the prettiest and deepest retro RPGs in recent years, Roadwarden, is getting a spiritual sequel",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.04",
+          "url": "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg",
+          "tags": [
+            "Roadwarden",
+            "Roadless",
+            "RPG"
+          ],
+          "summary": "近年佳作 Roadwarden 将推出精神续作 Roadless。开发商 Moral Anxiety 今天公布该项目，承诺提供同样深度的幻想 RPG 体验。",
+          "highlights": [
+            "Roadwarden 续作",
+            "Moral Anxiety 公布"
+          ],
+          "readingNote": "原班人马再聚，粉丝期待值提升。",
+          "verifiedAt": "2026.12.04",
+          "verificationUrls": [
+            "https://www.eurogamer.net/roadwarden-spiritual-sequel-roadless-fantasy-rpg"
+          ]
+        }
+      ]
+    },
     {
       "edition": {
         "date": "2026.12.03",
