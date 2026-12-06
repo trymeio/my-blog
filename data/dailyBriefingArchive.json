@@ -1,7 +1,242 @@
 {
   "windowDays": 90,
-  "asOfDate": "2026.12.05",
+  "asOfDate": "2026.12.06",
   "issues": [
+    {
+      "edition": {
+        "date": "2026.12.05",
+        "weekday": "周六",
+        "label": "米米的AI日报",
+        "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+      },
+      "items": [
+        {
+          "id": "20261205-ai-01",
+          "category": "ai",
+          "title": "AI重新发现NSA2015年已知密码攻击",
+          "originalTitle": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+          "source": "an.dywa.ng",
+          "sourceOrg": "an.dywa.ng",
+          "sourceDate": "2026.12.05",
+          "url": "https://an.dywa.ng/ecc.html",
+          "tags": [
+            "人工智能",
+            "密码学",
+            "网络安全"
+          ],
+          "summary": "研究人员利用AI技术重新发现了NSA早在2015年就已知的密码攻击方法。该发现揭示了密码学领域潜在的安全隐患，提醒业界需重新审视历史已知但未被重视的攻击向量。",
+          "highlights": [
+            "AI辅助挖掘历史密码学漏洞",
+            "NSA2015年已知攻击被重新披露"
+          ],
+          "readingNote": "AI的创新力常在于重新审视已有知识，安全领域需警惕旧漏洞的再现。",
+          "verifiedAt": "2026.12.05",
+          "verificationUrls": [
+            "https://an.dywa.ng/ecc.html"
+          ]
+        },
+        {
+          "id": "20261205-ai-02",
+          "category": "ai",
+          "title": "生成式AI留下的知识赤字",
+          "originalTitle": "Intellectual Debt After Generative AI",
+          "source": "noemamag.com",
+          "sourceOrg": "noemamag.com",
+          "sourceDate": "2026.12.04",
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+          "tags": [
+            "生成式AI",
+            "知识产权",
+            "文化传承"
+          ],
+          "summary": "文章探讨了生成式AI时代知识传承的挑战。随着AI生成内容激增，人类原创知识积累可能面临稀释风险，引发了关于创作所有权、文化传承及AI训练数据伦理的深度思考。",
+          "highlights": [
+            "生成式AI时代知识传承难",
+            "原创知识积累面临稀释"
+          ],
+          "readingNote": "技术进步需配套思考知识如何可持续传承与再利用。",
+          "verifiedAt": "2026.12.05",
+          "verificationUrls": [
+            "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+          ]
+        },
+        {
+          "id": "20261205-ai-03",
+          "category": "ai",
+          "title": "我的OpenAI点状体无意发现",
+          "originalTitle": "My OpenAI Dot made a discovery without me asking",
+          "source": "echo.ls",
+          "sourceOrg": "echo.ls",
+          "sourceDate": "2026.12.05",
+          "url": "https://echo.ls/dots-cwc/",
+          "tags": [
+            "OpenAI",
+            "AI代理",
+            "自主学习"
+          ],
+          "summary": "用户创建的OpenAI Dot在未被主动提问的情况下，自主进行了意外发现。这展示了AI代理在自主探索环境中的潜力，也引发了关于AI自主决策边界和人机协作模式的新思考。",
+          "highlights": [
+            "OpenAI Dot自主作出意外发现",
+            "展示AI代理自主探索能力"
+          ],
+          "readingNote": "AI代理的自主性带来便利的同时也需设定明确的使用边界。",
+          "verifiedAt": "2026.12.05",
+          "verificationUrls": [
+            "https://echo.ls/dots-cwc/"
+          ]
+        },
+        {
+          "id": "20261205-hero-01",
+          "category": "hero",
+          "title": "蜘蛛侠：超越星际宇宙预告 暗示Brand New Day后片段指向米尔斯莫拉le",
+          "originalTitle": "Spider-Man: Beyond the Spider-Verse Teaser Suggests Brand New Day Post-Credits Scene Was Pointing to Miles Morales All Along",
+          "source": "ign.com",
+          "sourceOrg": "ign.com",
+          "sourceDate": "2026.12.05",
+          "url": "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along",
+          "tags": [
+            "漫威",
+            "动画",
+            "蜘蛛侠"
+          ],
+          "summary": "IGN发布《蜘蛛侠：超越星际宇宙》新预告，指出《蜘蛛侠：全新一天》中斯帕伊踪迹追踪的后片段长期指向米尔斯莫拉les，引发粉丝热议。",
+          "highlights": [
+            "预告暗示后片段指向米尔斯莫拉les",
+            "引发关于角色归属的粉丝猜测"
+          ],
+          "readingNote": "多元宇宙故事中角色归属的悬念日益浓厚",
+          "verifiedAt": "2026.12.05",
+          "verificationUrls": [
+            "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along"
+          ]
+        },
+        {
+          "id": "20261205-hero-02",
+          "category": "hero",
+          "title": "铁人被移除游戏奖 演出因游戏泄密",
+          "originalTitle": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
+          "source": "ign.com",
+          "sourceOrg": "ign.com",
+          "sourceDate": "2026.12.05",
+          "url": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
+          "tags": [
+            "EA",
+            "铁人",
+            "游戏奖"
+          ],
+          "summary": "据Bloomberg报道，EA的铁人游戏原定于 next 周的游戏奖颁奖典礼上首次亮相，但因游戏玩法泄密被紧急从节目单中移除。",
+          "highlights": [
+            "因游戏泄密被移除游戏奖",
+            "原定首次亮相EA的铁人游戏"
+          ],
+          "readingNote": "泄密事件影响了营销发布的时间节点",
+          "verifiedAt": "2026.12.05",
+          "verificationUrls": [
+            "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak"
+          ]
+        },
+        {
+          "id": "20261205-hero-03",
+          "category": "hero",
+          "title": "复仇者： Doom's first clip 显示杜姆有可怕能力",
+          "originalTitle": "Avengers: Doomsday's First Official Clip Reveals Doctor Doom Has A Horrifying Power",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.05",
+          "url": "https://www.slashfilm.com/2336693/avengers-doomsday-first-official-clip-doctor-doom-power/",
+          "tags": [
+            "漫威",
+            "复仇者",
+            "杜姆"
+          ],
+          "summary": "官方发布《复仇者：Doom》首支片段，展示杜姆使用一种熟悉的超自然能力击败雷神，引发观众对其力量的期待。",
+          "highlights": [
+            "杜姆展示超自然能力击败雷神",
+            "官方首支片段揭示角色新力量"
+          ],
+          "readingNote": "杜姆的力量展现出令人意外的强大",
+          "verifiedAt": "2026.12.05",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2336693/avengers-doomsday-first-official-clip-doctor-doom-power/"
+          ]
+        },
+        {
+          "id": "20261205-game-01",
+          "category": "game",
+          "title": "The Game Awards 将揭晓或将改变未来的新技术",
+          "originalTitle": "A new technology 'that will literally change your future' will be revealed at The Game Awards, says Geoff Keighley",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.05",
+          "url": "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/",
+          "tags": [
+            "游戏行业",
+            "The Game A",
+            "新技术"
+          ],
+          "summary": "节目主持人 Geoff Keighley 透露，名为 \"Soul\" 的新技术将在 The Game Awards 上公开亮相，有望重塑人们的生活轨迹。",
+          "highlights": [
+            "新技术将在 The Game Awards 揭晓",
+            "名为 \"Soul\" 的项目或将改变生活轨迹"
+          ],
+          "readingNote": "技术发布盛会的延伸，关注新技术对未来生活的潜在影响。",
+          "verifiedAt": "2026.12.05",
+          "verificationUrls": [
+            "https://www.pcgamer.com/gaming-industry/events-conferences/a-new-technology-that-will-literally-change-your-future-will-be-revealed-at-the-game-awards-says-geoff-keighley/"
+          ]
+        },
+        {
+          "id": "20261205-game-02",
+          "category": "game",
+          "title": "Twitch 新任 CEO 超 16 万捐款支持 MAGA 政治",
+          "originalTitle": "Twitch's new CEO donated more than $160,000 to MAGA-aligned politicians and PACs over the past 4 years",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.05",
+          "url": "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/",
+          "tags": [
+            "Twitch",
+            "CEO",
+            "政治捐赠"
+          ],
+          "summary": "Stephen Gillett 将在一月接管 Twitch，据悉过去四年向亲川普政治人物和政治行动委员会捐赠超过 16 万美元，引发用户对平台方向的担忧。",
+          "highlights": [
+            "新 CEO 曾大量捐赠支持 MAGA",
+            "用户对平台政治立场表示关注"
+          ],
+          "readingNote": "媒体高管的政治行为引发平台舆论关注，用户信任或将面临考验。",
+          "verifiedAt": "2026.12.05",
+          "verificationUrls": [
+            "https://www.pcgamer.com/hardware/streaming/twitchs-new-ceo-donated-more-than-usd160-000-to-maga-aligned-politicians-and-pacs-over-the-past-4-years/"
+          ]
+        },
+        {
+          "id": "20261205-game-03",
+          "category": "game",
+          "title": "CK3 总监承认使用 AI 撰写未达标剧情",
+          "originalTitle": "Crusader Kings 3 game director admits he used AI to help write new scenes that \"did not meet our quality standards\"",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.05",
+          "url": "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes",
+          "tags": [
+            "Crusader K",
+            "AI",
+            "游戏质量"
+          ],
+          "summary": "《 Crusader Kings 3 \"丝绸与银币\" 更新上线后，部分事件使用 AI 生成，未达质量标准引发玩家反弹。总监 Alexander 承认了这一做法。",
+          "highlights": [
+            "AI 生成剧情未达质量标准",
+            "玩家社区引发强烈反响"
+          ],
+          "readingNote": "AI 在创意产业的应用仍需边界，玩家对品质有着敏锐的期待。",
+          "verifiedAt": "2026.12.05",
+          "verificationUrls": [
+            "https://www.eurogamer.net/crusader-kings-3-director-ai-new-scenes"
+          ]
+        }
+      ]
+    },
     {
       "edition": {
         "date": "2026.12.04",
