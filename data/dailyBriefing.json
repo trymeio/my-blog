@@ -1,234 +1,231 @@
 {
   "edition": {
-    "date": "2026.12.06",
-    "weekday": "周日",
+    "date": "2026.12.07",
+    "weekday": "周一",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261206-ai-01",
+      "id": "20261207-ai-01",
       "category": "ai",
-      "title": "Anthropic与OpenAI联合声明：最新密码学进展",
-      "originalTitle": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "source": "anthropic.com",
-      "sourceOrg": "anthropic.com",
+      "title": "LLM 界面设计陷阱及避坑指南",
+      "originalTitle": "LLM UI smells and how to avoid them",
+      "source": "gist.github.com",
+      "sourceOrg": "gist.github.com",
       "sourceDate": "2026.12.06",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
       "tags": [
-        "AI",
-        "密码学",
-        "行业动态"
+        "人工智能",
+        "用户界面",
+        "开发技术"
       ],
-      "summary": "两家公司联合发布声明，讨论近期在密码学领域的最新研究进展与技术动向。",
+      "summary": "文章探讨了大型语言模型在用户界面设计中常见的问题，提供了实用的设计原则和避坑建议，帮助开发者创造更好的 LLM 交互体验。",
       "highlights": [
-        "Anthropic与OpenAI合作发声明",
-        "聚焦最新密码学研究进展"
+        "识别 LLM UI 常见设计错误",
+        "提供可行的界面优化方案"
       ],
-      "readingNote": "合作声明显示行业对安全技术的重视，值得关注前沿发展。",
-      "verifiedAt": "2026.12.06",
+      "readingNote": "UI 设计是 LLM 可用性的关键，值得每个开发者认真阅读。",
+      "verifiedAt": "2026.12.07",
       "verificationUrls": [
-        "https://www.anthropic.com/news/joint-statement-cryptography"
+        "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
       ]
     },
     {
-      "id": "20261206-ai-02",
+      "id": "20261207-ai-02",
       "category": "ai",
-      "title": "Mistral Vibe：处理庞大代码库的编码助手",
-      "originalTitle": "Mistral Vibe: The coding agent for chonky codebases",
-      "source": "mistral.ai",
-      "sourceOrg": "mistral.ai",
-      "sourceDate": "2026.12.05",
-      "url": "https://mistral.ai/products/vibe/",
+      "title": "开源模型助数学家进行可靠研究",
+      "originalTitle": "Making open-source models reliable research assistants for mathematicians",
+      "source": "hy.tencent.ai",
+      "sourceOrg": "hy.tencent.ai",
+      "sourceDate": "2026.12.07",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
       "tags": [
-        "AI编码",
-        "开发工具",
-        "Mistral"
+        "开源",
+        "数学研究",
+        "腾讯科技"
       ],
-      "summary": "Mistral推出新工具Vibe，专为处理体量巨大的代码库设计，提升代码编写与管理效率。",
+      "summary": "腾讯混元发布研究，介绍如何将开源大模型转化为数学领域的可靠研究助手，旨在通过技术手段提升数学研究的效率和可信度。",
       "highlights": [
-        "专为大代码库设计",
-        "提升编码效率"
+        "聚焦数学领域的模型应用",
+        "强调可靠性与研究辅助"
       ],
-      "readingNote": "体量大的代码库是开发痛点，该工具或将带来新解。",
-      "verifiedAt": "2026.12.06",
+      "readingNote": "开源模型在专业领域的落地值得关注，可能改变研究工具格局。",
+      "verifiedAt": "2026.12.07",
       "verificationUrls": [
-        "https://mistral.ai/products/vibe/"
+        "https://hy.tencent.ai/research/hymath?langVersion=en"
       ]
     },
     {
-      "id": "20261206-ai-03",
+      "id": "20261207-ai-03",
       "category": "ai",
-      "title": "强化学习对智能体记忆的启示",
+      "title": "强化学习代理的记忆定律思考",
       "originalTitle": "The bitter lesson for agent memory",
       "source": "hatchery.build",
       "sourceOrg": "hatchery.build",
       "sourceDate": "2026.12.06",
       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
       "tags": [
-        "AI理论",
-        "智能体",
-        "记忆机制"
+        "强化学习",
+        "代理设计",
+        "算法理论"
       ],
-      "summary": "文章探讨了强化学习原则对智能体记忆机制的影响，揭示了长期记忆优化的核心挑战。",
+      "summary": "文章讨论了强化学习代理在记忆机制上的挑战，引用 '苦难教训' 观点分析了长期记忆对代理性能的影响，并提出了相关的思考和方向。",
       "highlights": [
-        "强化学习原则应用",
-        "智能体记忆机制探讨"
+        "探讨代理记忆的核心问题",
+        "引用经验法则分析性能瓶颈"
       ],
-      "readingNote": "‘苦难之 lesson’提醒我们，海量经验往往胜过复杂设计。",
-      "verifiedAt": "2026.12.06",
+      "readingNote": "记忆机制是代理智能的关键，值得在 AI 代理开发中深思。",
+      "verifiedAt": "2026.12.07",
       "verificationUrls": [
         "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
       ]
     },
     {
-      "id": "20261206-hero-01",
+      "id": "20261207-hero-01",
       "category": "hero",
-      "title": "蜘蛛侠：超越宇宙预告片 暗示新日剧情指向米尔斯",
+      "title": "大卫·科恩斯韦特就未来扮演超人一事发声",
+      "originalTitle": "David Corenswet Breaks Silence Amid Uncertainty Surrounding His Future as Superman in the DCU",
+      "source": "ign.com",
+      "sourceOrg": "ign.com",
+      "sourceDate": "2026.12.07",
+      "url": "https://www.ign.com/articles/david-corenswet-breaks-silence-amid-uncertainty-surrounding-his-future-as-superman-in-the-dcu",
+      "tags": [
+        "影视",
+        "DC",
+        "超人"
+      ],
+      "summary": "在 DC 影业高层动荡后，超人新演员大卫·科恩斯韦特打破沉默，回应其在 DC 宇宙角色的不确定性。",
+      "highlights": [
+        "科恩斯韦特打破沉默",
+        "回应 DCU 角色不确定性"
+      ],
+      "readingNote": "演员发声虽显重视，但角色命运仍悬于一线，观众仍需拭目以待。",
+      "verifiedAt": "2026.12.07",
+      "verificationUrls": [
+        "https://www.ign.com/articles/david-corenswet-breaks-silence-amid-uncertainty-surrounding-his-future-as-superman-in-the-dcu"
+      ]
+    },
+    {
+      "id": "20261207-hero-02",
+      "category": "hero",
+      "title": "蜘蛛侠：超越宇宙预告暗示米尔斯·莫拉莱斯早已注定",
       "originalTitle": "Spider-Man: Beyond the Spider-Verse Teaser Suggests Brand New Day Post-Credits Scene Was Pointing to Miles Morales All Along",
       "source": "ign.com",
       "sourceOrg": "ign.com",
       "sourceDate": "2026.12.05",
       "url": "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along",
       "tags": [
-        "漫威",
-        "动画电影",
+        "动画",
+        "漫改",
         "蜘蛛侠"
       ],
-      "summary": "IGN发布《蜘蛛侠：超越宇宙》新预告，暗示《蜘蛛侠：新日》片尾彩蛋原本指向米尔斯·莫拉莱斯，引发粉丝猜测。",
+      "summary": "新预告片显示《蜘蛛侠：新日》的后credits场景始终指向米尔斯·莫拉莱斯，引发粉丝热议与猜测。",
       "highlights": [
-        "预告片暗示片尾彩蛋指向米尔斯",
-        "引发关于角色走向的粉丝猜测"
+        "预告暗示米尔斯·莫拉莱斯",
+        "后credits场景指向主角"
       ],
-      "readingNote": "片尾彩蛋的伏笔若早早揭晓，后续故事的悬念可能会减弱。",
-      "verifiedAt": "2026.12.06",
+      "readingNote": "细节暗示或重塑了角色命运，期待正片如何交代这段铺垫。",
+      "verifiedAt": "2026.12.07",
       "verificationUrls": [
         "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along"
       ]
     },
     {
-      "id": "20261206-hero-02",
+      "id": "20261207-hero-03",
       "category": "hero",
-      "title": "铁人被移除游戏奖 演出因泄密",
-      "originalTitle": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
-      "source": "ign.com",
-      "sourceOrg": "ign.com",
-      "sourceDate": "2026.12.05",
-      "url": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
-      "tags": [
-        "EA",
-        "游戏奖",
-        "铁人"
-      ],
-      "summary": "据 Bloomberg 报道，EA 的《铁人》游戏原定于游戏奖颁奖典礼上首次亮相，因游戏玩法泄密后被主办方移除。",
-      "highlights": [
-        "因玩法泄密被移除游戏奖",
-        "原定首次公开亮相的剧目"
-      ],
-      "readingNote": "泄密对营销策略的冲击显示了活动前的信息安全压力。",
-      "verifiedAt": "2026.12.06",
-      "verificationUrls": [
-        "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak"
-      ]
-    },
-    {
-      "id": "20261206-hero-03",
-      "category": "hero",
-      "title": "肖恩·康纳利主演舒马赫81分钟惊悚片",
-      "originalTitle": "Colin Farrell Starred In An Underrated 81-Minute Thriller From Batman Director Joel Schumacher",
+      "title": "超人新演员科恩斯韦特回应古恩卸任",
+      "originalTitle": "Superman Actor David Corenswet Reacts To James Gunn's DC Studios Exit",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.06",
-      "url": "https://www.slashfilm.com/2329775/colin-farrell-underrated-thriller-batman-director-joel-schumacher-phone-booth/",
+      "sourceDate": "2026.12.07",
+      "url": "https://www.slashfilm.com/2337377/superman-actor-david-corenswet-james-gunn-dc-studios-exit-reaction/",
       "tags": [
-        "惊悚片",
-        "肖恩·康纳利",
-        "舒马赫"
+        "影视",
+        "DC",
+        "超人"
       ],
-      "summary": "《电话亭》导演舒马赫执导的未被重视惊悚片，最初是请希区柯克执导，肖恩·康纳利主演时长仅81分钟。",
+      "summary": "超人新演员表示自己大多不知情，对詹姆斯·古恩卸任 DC 影业CEO一事反应平淡。",
       "highlights": [
-        "舒马赫执导短篇惊悚片",
-        "最初意向请希区柯克执导"
+        "演员称多为不知情",
+        "对古恩卸任反应平淡"
       ],
-      "readingNote": "81分钟的短篇惊悚片展现了浓缩的紧张感，值得电影爱好者细品。",
-      "verifiedAt": "2026.12.06",
+      "readingNote": "演员与创作班底的脱节，凸显 DC 宇宙重组的混乱与不确定性。",
+      "verifiedAt": "2026.12.07",
       "verificationUrls": [
-        "https://www.slashfilm.com/2329775/colin-farrell-underrated-thriller-batman-director-joel-schumacher-phone-booth/"
+        "https://www.slashfilm.com/2337377/superman-actor-david-corenswet-james-gunn-dc-studios-exit-reaction/"
       ]
     },
     {
-      "id": "20261206-game-01",
+      "id": "20261207-game-01",
       "category": "game",
-      "title": "星露谷物语玩家推测1.7更新将扩展JojaMart企业线路",
-      "originalTitle": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+      "title": "阿卡姆 Horror 合作卡牌游戏推出数字版",
+      "originalTitle": "Co-op card game Arkham Horror is getting a digital edition that 'fully implements the award-winning tabletop game, card for card and ruling for ruling'",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.06",
-      "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
+      "sourceDate": "2026.12.07",
+      "url": "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/",
       "tags": [
-        "星露谷物语",
-        "1.7更新",
-        "JojaMart"
+        "桌游改编",
+        "数字版发布"
       ],
-      "summary": "玩家推测游戏即将更新，将进一步扩展JojaMart企业化路线，这将使讨厌皮埃尔的玩家感到高兴。",
+      "summary": "官方宣布将获奖桌面游戏完整移植至数字平台，卡牌与规则逐一对应，玩家可独自游玩。",
       "highlights": [
-        "玩家推测1.7更新扩展JojaMart线路",
-        "扩展将使讨厌Pierre的玩家高兴"
+        "完整还原桌面游戏细节",
+        "支持单人游玩模式"
       ],
-      "readingNote": "玩家对企业线路的期待反映了游戏社区对路线多样性的追求。",
-      "verifiedAt": "2026.12.06",
+      "readingNote": "数字化让经典桌游更易上手，期待线上体验是否保留了桌面的策略深度。",
+      "verifiedAt": "2026.12.07",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/"
+        "https://www.pcgamer.com/games/card-games/co-op-card-game-arkham-horror-is-getting-a-digital-edition-that-fully-implements-the-award-winning-tabletop-game-card-for-card-and-ruling-for-ruling/"
       ]
     },
     {
-      "id": "20261206-game-02",
+      "id": "20261207-game-02",
       "category": "game",
-      "title": "黄仁勋闭门证词称'I don't know' 'I do not recall'",
-      "originalTitle": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
+      "title": "贝塞斯达送癌症粉丝玩先行版",
+      "originalTitle": "Bethesda flew an Elder Scrolls fan with cancer out to play an early Sentinel build: 'Every question I asked about what I wanted, was already planned to be in it",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.06",
-      "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
+      "sourceDate": "2026.12.07",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/",
       "tags": [
-        "黄仁勋",
-        "AI",
-        "闭门证词"
+        "玩家故事",
+        "游戏试玩"
       ],
-      "summary": "NVIDIA首席执行官黄仁勋在闭门 testify 时，总共说出'I don't know' 138次和'I do not recall' 122次，共260次。",
+      "summary": "一位癌症患者被邀往工作室试玩《上古卷轴：禁卫军》早期版本，表示团队对游戏细节的关注与热情让他感动。",
       "highlights": [
-        "黄仁勋称不记得260次",
-        "138次不知+122次不记得"
+        "特殊玩家获特殊待遇",
+        "开发团队备受好评"
       ],
-      "readingNote": "频繁使用'I don't know'凸显了证词的模糊性。",
-      "verifiedAt": "2026.12.06",
+      "readingNote": "这份贴心的体验彰显了开发团队的温度，也让期待值大增。",
+      "verifiedAt": "2026.12.07",
       "verificationUrls": [
-        "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/"
+        "https://www.pcgamer.com/games/the-elder-scrolls/bethesda-flew-an-elder-scrolls-fan-with-cancer-out-to-play-an-early-sentinel-build-every-question-i-asked-about-what-i-wanted-was-already-planned-to-be-in-it-or-in-it/"
       ]
     },
     {
-      "id": "20261206-game-03",
+      "id": "20261207-game-03",
       "category": "game",
-      "title": "从Umurangi Generation到Penguin Colony：原游戏数",
-      "originalTitle": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
+      "title": "解读 GTA 6：Rockstar 对美国的独特视角",
+      "originalTitle": "Rockstar's past is key to understanding GTA 6's present: its message on America is more clear than ever",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.05",
-      "url": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
+      "sourceDate": "2026.12.06",
+      "url": "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america",
       "tags": [
-        "Umurangi G",
-        "Penguin Co",
-        "原住民开发者"
+        "GTA 6",
+        "行业分析"
       ],
-      "summary": "Origame Digital工作室创始人Naphtali Faulkner表示，未来游戏标题或logo出现时，可能只会有人发出关键词。工作室致力于通过游戏探讨重要议题。",
+      "summary": "资深分析师回顾 Rockpast 十年关于美国的表述，认为 GTA 6 的社会讽刺与以往作品更为明确。",
       "highlights": [
-        "Naphtali Faulkner谈未来游戏表述",
-        "工作室致力于探讨世界最大议题"
+        "Rockstar 历史影响解读",
+        "美国社会讽刺更清晰"
       ],
-      "readingNote": "小型原住民工作室在全球议题上有独特的表达声音。",
-      "verifiedAt": "2026.12.06",
+      "readingNote": "Rockstar 的作品向来是社会镜像，GTA 6 或将延续其犀利的讽刺风格。",
+      "verifiedAt": "2026.12.07",
       "verificationUrls": [
-        "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview"
+        "https://www.eurogamer.net/rockstars-past-gta-6-present-message-on-america"
       ]
     }
   ]

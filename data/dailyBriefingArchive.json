@@ -1,7 +1,242 @@
 {
   "windowDays": 90,
-  "asOfDate": "2026.12.06",
+  "asOfDate": "2026.12.07",
   "issues": [
+    {
+      "edition": {
+        "date": "2026.12.06",
+        "weekday": "周日",
+        "label": "米米的AI日报",
+        "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+      },
+      "items": [
+        {
+          "id": "20261206-ai-01",
+          "category": "ai",
+          "title": "Anthropic与OpenAI联合声明：最新密码学进展",
+          "originalTitle": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "source": "anthropic.com",
+          "sourceOrg": "anthropic.com",
+          "sourceDate": "2026.12.06",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "tags": [
+            "AI",
+            "密码学",
+            "行业动态"
+          ],
+          "summary": "两家公司联合发布声明，讨论近期在密码学领域的最新研究进展与技术动向。",
+          "highlights": [
+            "Anthropic与OpenAI合作发声明",
+            "聚焦最新密码学研究进展"
+          ],
+          "readingNote": "合作声明显示行业对安全技术的重视，值得关注前沿发展。",
+          "verifiedAt": "2026.12.06",
+          "verificationUrls": [
+            "https://www.anthropic.com/news/joint-statement-cryptography"
+          ]
+        },
+        {
+          "id": "20261206-ai-02",
+          "category": "ai",
+          "title": "Mistral Vibe：处理庞大代码库的编码助手",
+          "originalTitle": "Mistral Vibe: The coding agent for chonky codebases",
+          "source": "mistral.ai",
+          "sourceOrg": "mistral.ai",
+          "sourceDate": "2026.12.05",
+          "url": "https://mistral.ai/products/vibe/",
+          "tags": [
+            "AI编码",
+            "开发工具",
+            "Mistral"
+          ],
+          "summary": "Mistral推出新工具Vibe，专为处理体量巨大的代码库设计，提升代码编写与管理效率。",
+          "highlights": [
+            "专为大代码库设计",
+            "提升编码效率"
+          ],
+          "readingNote": "体量大的代码库是开发痛点，该工具或将带来新解。",
+          "verifiedAt": "2026.12.06",
+          "verificationUrls": [
+            "https://mistral.ai/products/vibe/"
+          ]
+        },
+        {
+          "id": "20261206-ai-03",
+          "category": "ai",
+          "title": "强化学习对智能体记忆的启示",
+          "originalTitle": "The bitter lesson for agent memory",
+          "source": "hatchery.build",
+          "sourceOrg": "hatchery.build",
+          "sourceDate": "2026.12.06",
+          "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+          "tags": [
+            "AI理论",
+            "智能体",
+            "记忆机制"
+          ],
+          "summary": "文章探讨了强化学习原则对智能体记忆机制的影响，揭示了长期记忆优化的核心挑战。",
+          "highlights": [
+            "强化学习原则应用",
+            "智能体记忆机制探讨"
+          ],
+          "readingNote": "‘苦难之 lesson’提醒我们，海量经验往往胜过复杂设计。",
+          "verifiedAt": "2026.12.06",
+          "verificationUrls": [
+            "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory"
+          ]
+        },
+        {
+          "id": "20261206-hero-01",
+          "category": "hero",
+          "title": "蜘蛛侠：超越宇宙预告片 暗示新日剧情指向米尔斯",
+          "originalTitle": "Spider-Man: Beyond the Spider-Verse Teaser Suggests Brand New Day Post-Credits Scene Was Pointing to Miles Morales All Along",
+          "source": "ign.com",
+          "sourceOrg": "ign.com",
+          "sourceDate": "2026.12.05",
+          "url": "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along",
+          "tags": [
+            "漫威",
+            "动画电影",
+            "蜘蛛侠"
+          ],
+          "summary": "IGN发布《蜘蛛侠：超越宇宙》新预告，暗示《蜘蛛侠：新日》片尾彩蛋原本指向米尔斯·莫拉莱斯，引发粉丝猜测。",
+          "highlights": [
+            "预告片暗示片尾彩蛋指向米尔斯",
+            "引发关于角色走向的粉丝猜测"
+          ],
+          "readingNote": "片尾彩蛋的伏笔若早早揭晓，后续故事的悬念可能会减弱。",
+          "verifiedAt": "2026.12.06",
+          "verificationUrls": [
+            "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along"
+          ]
+        },
+        {
+          "id": "20261206-hero-02",
+          "category": "hero",
+          "title": "铁人被移除游戏奖 演出因泄密",
+          "originalTitle": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
+          "source": "ign.com",
+          "sourceOrg": "ign.com",
+          "sourceDate": "2026.12.05",
+          "url": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
+          "tags": [
+            "EA",
+            "游戏奖",
+            "铁人"
+          ],
+          "summary": "据 Bloomberg 报道，EA 的《铁人》游戏原定于游戏奖颁奖典礼上首次亮相，因游戏玩法泄密后被主办方移除。",
+          "highlights": [
+            "因玩法泄密被移除游戏奖",
+            "原定首次公开亮相的剧目"
+          ],
+          "readingNote": "泄密对营销策略的冲击显示了活动前的信息安全压力。",
+          "verifiedAt": "2026.12.06",
+          "verificationUrls": [
+            "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak"
+          ]
+        },
+        {
+          "id": "20261206-hero-03",
+          "category": "hero",
+          "title": "肖恩·康纳利主演舒马赫81分钟惊悚片",
+          "originalTitle": "Colin Farrell Starred In An Underrated 81-Minute Thriller From Batman Director Joel Schumacher",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.06",
+          "url": "https://www.slashfilm.com/2329775/colin-farrell-underrated-thriller-batman-director-joel-schumacher-phone-booth/",
+          "tags": [
+            "惊悚片",
+            "肖恩·康纳利",
+            "舒马赫"
+          ],
+          "summary": "《电话亭》导演舒马赫执导的未被重视惊悚片，最初是请希区柯克执导，肖恩·康纳利主演时长仅81分钟。",
+          "highlights": [
+            "舒马赫执导短篇惊悚片",
+            "最初意向请希区柯克执导"
+          ],
+          "readingNote": "81分钟的短篇惊悚片展现了浓缩的紧张感，值得电影爱好者细品。",
+          "verifiedAt": "2026.12.06",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2329775/colin-farrell-underrated-thriller-batman-director-joel-schumacher-phone-booth/"
+          ]
+        },
+        {
+          "id": "20261206-game-01",
+          "category": "game",
+          "title": "星露谷物语玩家推测1.7更新将扩展JojaMart企业线路",
+          "originalTitle": "Stardew Valley players are theorizing next year's 1.7 update will expand the soulless corporate JojaMart route",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.06",
+          "url": "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/",
+          "tags": [
+            "星露谷物语",
+            "1.7更新",
+            "JojaMart"
+          ],
+          "summary": "玩家推测游戏即将更新，将进一步扩展JojaMart企业化路线，这将使讨厌皮埃尔的玩家感到高兴。",
+          "highlights": [
+            "玩家推测1.7更新扩展JojaMart线路",
+            "扩展将使讨厌Pierre的玩家高兴"
+          ],
+          "readingNote": "玩家对企业线路的期待反映了游戏社区对路线多样性的追求。",
+          "verifiedAt": "2026.12.06",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/life-sim/stardew-valley-players-are-theorizing-next-years-1-7-update-will-expand-the-soulless-corporate-jojamart-route/"
+          ]
+        },
+        {
+          "id": "20261206-game-02",
+          "category": "game",
+          "title": "黄仁勋闭门证词称'I don't know' 'I do not recall'",
+          "originalTitle": "Jensen Huang said 'I don't know' and 'I do not recall' a total of 260 times during closed-door testimony",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.06",
+          "url": "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/",
+          "tags": [
+            "黄仁勋",
+            "AI",
+            "闭门证词"
+          ],
+          "summary": "NVIDIA首席执行官黄仁勋在闭门 testify 时，总共说出'I don't know' 138次和'I do not recall' 122次，共260次。",
+          "highlights": [
+            "黄仁勋称不记得260次",
+            "138次不知+122次不记得"
+          ],
+          "readingNote": "频繁使用'I don't know'凸显了证词的模糊性。",
+          "verifiedAt": "2026.12.06",
+          "verificationUrls": [
+            "https://www.pcgamer.com/software/ai/jensen-huang-said-i-dont-know-and-i-do-not-recall-a-total-of-260-times-during-closed-door-testimony/"
+          ]
+        },
+        {
+          "id": "20261206-game-03",
+          "category": "game",
+          "title": "从Umurangi Generation到Penguin Colony：原游戏数",
+          "originalTitle": "From Umurangi Generation to Penguin Colony: the small indigenous developer tackling the world's biggest issues",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.05",
+          "url": "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview",
+          "tags": [
+            "Umurangi G",
+            "Penguin Co",
+            "原住民开发者"
+          ],
+          "summary": "Origame Digital工作室创始人Naphtali Faulkner表示，未来游戏标题或logo出现时，可能只会有人发出关键词。工作室致力于通过游戏探讨重要议题。",
+          "highlights": [
+            "Naphtali Faulkner谈未来游戏表述",
+            "工作室致力于探讨世界最大议题"
+          ],
+          "readingNote": "小型原住民工作室在全球议题上有独特的表达声音。",
+          "verifiedAt": "2026.12.06",
+          "verificationUrls": [
+            "https://www.eurogamer.net/umurangi-generation-penguin-colony-origame-digital-interview"
+          ]
+        }
+      ]
+    },
     {
       "edition": {
         "date": "2026.12.05",
