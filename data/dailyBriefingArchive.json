@@ -1,7 +1,237 @@
 {
   "windowDays": 90,
-  "asOfDate": "2026.12.08",
+  "asOfDate": "2026.12.09",
   "issues": [
+    {
+      "edition": {
+        "date": "2026.12.08",
+        "weekday": "周二",
+        "label": "米米的AI日报",
+        "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+      },
+      "items": [
+        {
+          "id": "20261208-ai-01",
+          "category": "ai",
+          "title": "问 HN：AI 能力是否无关紧要",
+          "originalTitle": "Ask HN: Is AI \"Skill\" Irrelevant?",
+          "source": "news.ycombinator.com",
+          "sourceOrg": "news.ycombinator.com",
+          "sourceDate": "2026.12.07",
+          "url": "https://news.ycombinator.com/item?id=50796504",
+          "tags": [
+            "AI",
+            "技术讨论"
+          ],
+          "summary": "Hacker News 讨论 AI 能力在实际应用中的价值与局限，探讨技术进步与人类技能的关系。",
+          "highlights": [
+            "聚焦 AI 能力讨论",
+            "探讨技术与人类技能"
+          ],
+          "readingNote": "AI 能力的评估标准正在经历深刻重构。",
+          "verifiedAt": "2026.12.08",
+          "verificationUrls": [
+            "https://news.ycombinator.com/item?id=50796504"
+          ]
+        },
+        {
+          "id": "20261208-ai-02",
+          "category": "ai",
+          "title": "OpenRouter 端点指向 GPT-4.1 mini 与 4o",
+          "originalTitle": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
+          "source": "bsky.app",
+          "sourceOrg": "bsky.app",
+          "sourceDate": "2026.12.06",
+          "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+          "tags": [
+            "OpenRouter",
+            "GPT-4",
+            "模型更新"
+          ],
+          "summary": "OpenRouter 平台原本标注 GPT-4 和 GPT-3.5 的入口实际指向新模型 GPT-4.1 mini 与 4o，用户需注意版本差异。",
+          "highlights": [
+            "端点实际指向新模型",
+            "注意版本与性能差异"
+          ],
+          "readingNote": "平台入口与实际模型匹配度值得关注。",
+          "verifiedAt": "2026.12.08",
+          "verificationUrls": [
+            "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d"
+          ]
+        },
+        {
+          "id": "20261208-ai-03",
+          "category": "ai",
+          "title": "Neural Deformable Optimizer 学习布料模拟迭代求解",
+          "originalTitle": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+          "source": "zhoujingyu.com",
+          "sourceOrg": "zhoujingyu.com",
+          "sourceDate": "2026.12.08",
+          "url": "https://zhoujingyu.com/nedo/",
+          "tags": [
+            "布料模拟",
+            "神经网络",
+            "计算效率"
+          ],
+          "summary": "研究人员提出一种基于学习的迭代求解器，用于布料模拟的可变形优化，提升计算效率与真实度。",
+          "highlights": [
+            "学习型迭代求解器",
+            "布料模拟优化技术"
+          ],
+          "readingNote": "学习求解器在物理模拟中展现新可能。",
+          "verifiedAt": "2026.12.08",
+          "verificationUrls": [
+            "https://zhoujingyu.com/nedo/"
+          ]
+        },
+        {
+          "id": "20261208-hero-01",
+          "category": "hero",
+          "title": "《辛普森一家》携手MCU搞笑预告发布",
+          "originalTitle": "The Simpsons Vs. The Future: The Movie Trailer Brings America's Favorite Family Into The MCU (Sort Of)",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.08",
+          "url": "https://www.slashfilm.com/2338117/the-simpsons-vs-the-future-the-movie-trailer-mcu/",
+          "tags": [
+            "电影",
+            "动画",
+            "MCU"
+          ],
+          "summary": "《辛普森一家》将登上大银幕，官方释出一支模仿《复仇者联盟：末日》的预告片，将这家美国最受欢迎的家庭搬进MCU宇宙（某种程度上）。",
+          "highlights": [
+            "辛普森一家新电影预告",
+            "模仿复仇者联盟：末日风格"
+          ],
+          "readingNote": "辛普森进MCU是梗，但这波预告确实有不少彩蛋值得一看。",
+          "verifiedAt": "2026.12.08",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2338117/the-simpsons-vs-the-future-the-movie-trailer-mcu/"
+          ]
+        },
+        {
+          "id": "20261208-hero-02",
+          "category": "hero",
+          "title": "史蒂夫·罗杰斯之子早有电影",
+          "originalTitle": "Steve Rogers' Son Had His Own Marvel Movie Long Before Avengers: Doomsday",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.08",
+          "url": "https://www.slashfilm.com/2337976/steve-rogers-son-marvel-movie-before-avengers-doomsday/",
+          "tags": [
+            "漫威",
+            "角色背景"
+          ],
+          "summary": "在《复仇者联盟：末日》即将上映前，史蒂夫·罗杰斯的儿子詹姆斯已经在多年前主演过自己的动画电影，角色此前并非全新引入。",
+          "highlights": [
+            "詹姆斯早有动画电影",
+            "非《末日》专属角色"
+          ],
+          "readingNote": "原来詹姆斯这个角色有先前铺垫，这波官方呼应更有深意。",
+          "verifiedAt": "2026.12.08",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2337976/steve-rogers-son-marvel-movie-before-avengers-doomsday/"
+          ]
+        },
+        {
+          "id": "20261208-hero-03",
+          "category": "hero",
+          "title": "《蜘蛛侠：全新日》加码剧情",
+          "originalTitle": "Spider-Man: Brand New Day Bonus Scene Reveals a Major Change for Doctor Strange",
+          "source": "denofgeek.com",
+          "sourceOrg": "denofgeek.com",
+          "sourceDate": "2026.12.08",
+          "url": "https://www.denofgeek.com/movies/spider-man-brand-new-day-bonus-scene-major-change-doctor-strange/",
+          "tags": [
+            "蜘蛛侠",
+            "重映",
+            "剧情解析"
+          ],
+          "summary": "《蜘蛛侠：全新日》重映版加入彩蛋片段，对德古拉 Strange 的设定做出重大修改，引发观众热议。",
+          "highlights": [
+            "加入新彩蛋片段",
+            "修改 Strange 设定"
+          ],
+          "readingNote": "重映版的加料是否值得二刷，见仁见智。",
+          "verifiedAt": "2026.12.08",
+          "verificationUrls": [
+            "https://www.denofgeek.com/movies/spider-man-brand-new-day-bonus-scene-major-change-doctor-strange/"
+          ]
+        },
+        {
+          "id": "20261208-game-01",
+          "category": "game",
+          "title": "《雷曼传奇重制版》藏有反AI留言",
+          "originalTitle": "Someone hid an anti-AI message in Rayman Legends Retold: 'You will never reach the same level of love, soul, and passion in your game'",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.08",
+          "url": "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/",
+          "tags": [
+            "游戏资讯",
+            "AI 争议"
+          ],
+          "summary": "玩家在游戏中输入复杂作弊码，通过文字转语音功能听到一句反AI讽刺：'你永远无法在游戏中达到同等的爱、灵魂与激情'。",
+          "highlights": [
+            "隐藏留言需输入作弊码触发",
+            "利用无障碍功能播放文字"
+          ],
+          "readingNote": "开发者对AI生成内容的态度引人深思，这种隐藏方式既幽默又有力。",
+          "verifiedAt": "2026.12.08",
+          "verificationUrls": [
+            "https://www.pcgamer.com/software/ai/someone-hid-an-anti-ai-message-in-rayman-legends-retold-you-will-never-reach-the-same-level-of-love-soul-and-passion-in-your-game/"
+          ]
+        },
+        {
+          "id": "20261208-game-02",
+          "category": "game",
+          "title": "GTA 6获取温莎王朝豪车方法",
+          "originalTitle": "How to get the Buckingham Windsor Drop in GTA 6",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.08",
+          "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/",
+          "tags": [
+            "GTA 6",
+            "豪车攻略"
+          ],
+          "summary": "pcgamer发布指南，介绍如何在游戏中获取备受期待的Buckingham Windsor Drop豪车，这是兰迪·奥格维奇的标志性座驾之一。",
+          "highlights": [
+            "获取方法详解",
+            "豪车收藏价值"
+          ],
+          "readingNote": "玩家对游戏内豪车的追求从未停止，这款车成为了Rockstar游戏文化的符号。",
+          "verifiedAt": "2026.12.08",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/grand-theft-auto/gta-6-buckingham-windsor-drop-location/"
+          ]
+        },
+        {
+          "id": "20261208-game-03",
+          "category": "game",
+          "title": "鬼武者2销量突破200万大关",
+          "originalTitle": "Despite being mostly overlooked at The Game Awards, Capcom has just announced Onimusha: Way of the Sword has passed 2 million sales",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.08",
+          "url": "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales",
+          "tags": [
+            "鬼武者",
+            "销量数据"
+          ],
+          "summary": "尽管在The Game Awards上鲜露头角，Capcom宣布《鬼武者：剑之道》全球销量已突破200万份，成为本年度动作冒险佳作。",
+          "highlights": [
+            "销量突破200万",
+            "获奖未被充分认可"
+          ],
+          "readingNote": "优秀的游戏作品不必非得获奖才能被玩家认可，销量数据证明了其市场号召力。",
+          "verifiedAt": "2026.12.08",
+          "verificationUrls": [
+            "https://www.eurogamer.net/despite-being-mostly-overlooked-at-the-game-awards-capcom-has-just-announced-onimusha-way-of-the-sword-has-passed-2-million-sales"
+          ]
+        }
+      ]
+    },
     {
       "edition": {
         "date": "2026.12.07",
