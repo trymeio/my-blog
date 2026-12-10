@@ -1,7 +1,242 @@
 {
   "windowDays": 90,
-  "asOfDate": "2026.12.09",
+  "asOfDate": "2026.12.10",
   "issues": [
+    {
+      "edition": {
+        "date": "2026.12.09",
+        "weekday": "周三",
+        "label": "米米的AI日报",
+        "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+      },
+      "items": [
+        {
+          "id": "20261209-ai-01",
+          "category": "ai",
+          "title": "Donald Knuth 谈 Claude 与《计算机程序的艺术》",
+          "originalTitle": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+          "source": "lesswrong.com",
+          "sourceOrg": "lesswrong.com",
+          "sourceDate": "2026.12.08",
+          "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+          "tags": [
+            "AI",
+            "计算机科学",
+            "Donald Knu"
+          ],
+          "summary": "资深计算机科学家 Donald Knuth 在 lecture 中探讨 Claude 对经典著作《计算机程序的艺术》的影响，分享对 AI 与编程艺术的深刻见解。",
+          "highlights": [
+            "Knuth 视角下的 Claude 角色",
+            "经典著作与现代 AI 的碰撞"
+          ],
+          "readingNote": "Knuth 一生致力于编程艺术，AI 的兴起让这门古老的技艺焕发新生。",
+          "verifiedAt": "2026.12.09",
+          "verificationUrls": [
+            "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+          ]
+        },
+        {
+          "id": "20261209-ai-02",
+          "category": "ai",
+          "title": "AI 现状报告 2026",
+          "originalTitle": "State of AI, 2026",
+          "source": "openrouter.ai",
+          "sourceOrg": "openrouter.ai",
+          "sourceDate": "2026.12.09",
+          "url": "https://openrouter.ai/state-of-ai/2026",
+          "tags": [
+            "AI 行业",
+            "2026",
+            "模型报告"
+          ],
+          "summary": "OpenRouter 发布 2026 年 AI 现状报告，全面回顾过去一年 AI 模型的发展趋势、性能突破及生态变化。",
+          "highlights": [
+            "2026 AI 生态回顾",
+            "模型性能与趋势分析"
+          ],
+          "readingNote": "报告提供了判断 AI 发展方向的重要数据参考。",
+          "verifiedAt": "2026.12.09",
+          "verificationUrls": [
+            "https://openrouter.ai/state-of-ai/2026"
+          ]
+        },
+        {
+          "id": "20261209-ai-03",
+          "category": "ai",
+          "title": "本地 LLM 开发现状如何",
+          "originalTitle": "Local LLM development is here?",
+          "source": "blog.klabbet.com",
+          "sourceOrg": "blog.klabbet.com",
+          "sourceDate": "2026.12.08",
+          "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+          "tags": [
+            "LLM",
+            "本地开发",
+            "技术趋势"
+          ],
+          "summary": "Klabbet 博客探讨本地大语言模型开发的最新可能性，分析在个人设备上运行和训练 LLM 的可行性与技术壁垒。",
+          "highlights": [
+            "本地 LLM 可行性",
+            "开发者新选择"
+          ],
+          "readingNote": "本地部署正逐步从实验走向实用，开发者值得关注。",
+          "verifiedAt": "2026.12.09",
+          "verificationUrls": [
+            "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+          ]
+        },
+        {
+          "id": "20261209-hero-01",
+          "category": "hero",
+          "title": "范·基比解释苏雯从惊奇四超到复仇者大战的变化",
+          "originalTitle": "Vanessa Kirby Explains How Sue Storm Has Changed From Fantastic Four: First Steps To Avengers: Doomsday",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.09",
+          "url": "https://www.slashfilm.com/2340269/vanessa-kirby-sue-storm-changes-fantastic-four-avengers-doomsday/",
+          "tags": [
+            "漫威",
+            "电影",
+            "角色解析"
+          ],
+          "summary": "在复仇者大战：末日记者会上，演员范·基比表示苏雯这一角色从《惊奇四超》到《复仇者大战：末日》经历了演变。",
+          "highlights": [
+            "角色跨作品演变",
+            "演员访谈内容分享"
+          ],
+          "readingNote": "角色设计的跨期延续值得关注，演员的解读为人物增色不少。",
+          "verifiedAt": "2026.12.09",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2340269/vanessa-kirby-sue-storm-changes-fantastic-four-avengers-doomsday/"
+          ]
+        },
+        {
+          "id": "20261209-hero-02",
+          "category": "hero",
+          "title": "Doctor Doom的黑暗传统或将永久改变MCU",
+          "originalTitle": "Doctor Doom's Darkest Marvel Comics Tradition Could Change The MCU Forever",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.09",
+          "url": "https://www.slashfilm.com/2337904/doctor-doom-marvel-comics-tradition-change-mcu-forever-mephisto/",
+          "tags": [
+            "漫威",
+            "Doctor Doo",
+            "宇宙剧情"
+          ],
+          "summary": "如果《复仇者大战：末日》和《秘密战争》改编了Doctor Doom的黑暗传统，可能会对MCU产生重大影响。",
+          "highlights": [
+            "黑暗传统改编",
+            "MCU格局潜在变动"
+          ],
+          "readingNote": "Doctor Doom的塑造若更深入，或将带来全新的故事可能性。",
+          "verifiedAt": "2026.12.09",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2337904/doctor-doom-marvel-comics-tradition-change-mcu-forever-mephisto/"
+          ]
+        },
+        {
+          "id": "20261209-hero-03",
+          "category": "hero",
+          "title": "弗兰克·米勒改变漫画的传奇故事",
+          "originalTitle": "The Frank Miller Story That Changed Comics Forever",
+          "source": "denofgeek.com",
+          "sourceOrg": "denofgeek.com",
+          "sourceDate": "2026.12.09",
+          "url": "https://www.denofgeek.com/comics/frank-miller-story-that-changed-comics-forever-ronin/",
+          "tags": [
+            "漫画",
+            "弗兰克·米勒",
+            "漫威"
+          ],
+          "summary": "漫画界失去了才子弗兰克·米勒，他的作品体量惊人，特别是《死侍》系列的改写让无畏者重塑形象。",
+          "highlights": [
+            "才子离世",
+            "经典作品影响"
+          ],
+          "readingNote": "米勒的贡献已深入骨髓，后人难再复制其巅峰。",
+          "verifiedAt": "2026.12.09",
+          "verificationUrls": [
+            "https://www.denofgeek.com/comics/frank-miller-story-that-changed-comics-forever-ronin/"
+          ]
+        },
+        {
+          "id": "20261209-game-01",
+          "category": "game",
+          "title": "《蝙蝠侠：黑暗骑士归来》作者弗兰克·米勒去世",
+          "originalTitle": "Frank Miller, creator of Batman: The Dark Knight Returns, has died",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.09",
+          "url": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
+          "tags": [
+            "漫画",
+            "去世",
+            "文化影响"
+          ],
+          "summary": "漫画大师弗兰克·米勒离世，其代表作《蝙蝠侠：黑暗骑士归来》被视为漫画史上最伟大的故事之一，其影响力延伸至流行文化各个层面。",
+          "highlights": [
+            "《蝙蝠侠：黑暗骑士归来》作者",
+            "流行文化影响者"
+          ],
+          "readingNote": "米勒的作品重新定义了超级英雄的可能性，其影响将持续很久。",
+          "verifiedAt": "2026.12.09",
+          "verificationUrls": [
+            "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/"
+          ]
+        },
+        {
+          "id": "20261209-game-02",
+          "category": "game",
+          "title": "Nvidia因重聘黄仁勋当CEO被起诉",
+          "originalTitle": "Nvidia is being sued for rehiring Jensen Huang as CEO",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.09",
+          "url": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
+          "tags": [
+            "Nvidia",
+            "法律纠纷",
+            "科技高管"
+          ],
+          "summary": "一家股东提起诉讼指控Nvidia董事会和黄仁勋欺诈，称隐瞒了黄与疑似中国情报人员的恋情，随后在未进行适当调查的情况下重新聘请他担任CEO。",
+          "highlights": [
+            "涉嫌欺诈重聘",
+            "涉及情感与国家安全"
+          ],
+          "readingNote": "这起诉讼涉及公司治理与个人伦理的复杂交叉。",
+          "verifiedAt": "2026.12.09",
+          "verificationUrls": [
+            "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/"
+          ]
+        },
+        {
+          "id": "20261209-game-03",
+          "category": "game",
+          "title": "Switch 2或使用NDSR技术实现画面上采样",
+          "originalTitle": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\"",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.09",
+          "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+          "tags": [
+            "Switch 2",
+            "技术规格",
+            "画面提升"
+          ],
+          "summary": "据Eurogamer报道，任天堂Switch 2可能内置专用的上采样技术（NDSR），其效果类似于PS5的PSSR，旨在在保持性能的同时提升游戏画面质量。",
+          "highlights": [
+            "专用上采样技术",
+            "性能与画质平衡"
+          ],
+          "readingNote": "这可能解释了Switch 2为何在性能上能与主机抗衡。",
+          "verifiedAt": "2026.12.09",
+          "verificationUrls": [
+            "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list"
+          ]
+        }
+      ]
+    },
     {
       "edition": {
         "date": "2026.12.08",

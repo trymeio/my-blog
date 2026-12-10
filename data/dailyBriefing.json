@@ -1,234 +1,237 @@
 {
   "edition": {
-    "date": "2026.12.09",
-    "weekday": "周三",
+    "date": "2026.12.10",
+    "weekday": "周四",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261209-ai-01",
+      "id": "20261210-ai-01",
       "category": "ai",
-      "title": "Donald Knuth 谈 Claude 与《计算机程序的艺术》",
-      "originalTitle": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "source": "lesswrong.com",
-      "sourceOrg": "lesswrong.com",
-      "sourceDate": "2026.12.08",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "title": "奥克兰教室安装空气净化器 学生缺课率下降",
+      "originalTitle": "After Oakland installed classroom air purifiers, kids missed less school",
+      "source": "oaklandside.org",
+      "sourceOrg": "oaklandside.org",
+      "sourceDate": "2026.12.10",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "tags": [
+        "教育",
+        "公共健康",
+        "环境改善"
+      ],
+      "summary": "奥克兰学区在教室安装空气净化器后，学生缺课率显著降低。研究表明改善室内空气质量有助于减少流感等传染病传播，提升学生出勤率与学习连续性。",
+      "highlights": [
+        "空气净化器降低学生缺课率",
+        "改善室内空气质量益学生健康"
+      ],
+      "readingNote": "实证数据显示基础设施改善对教育效果有直接正向影响。",
+      "verifiedAt": "2026.12.10",
+      "verificationUrls": [
+        "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/"
+      ]
+    },
+    {
+      "id": "20261210-ai-02",
+      "category": "ai",
+      "title": "Theta：直接训练于神经网络权重的基础模型",
+      "originalTitle": "Theta – A foundation model trained on neural network weights directly",
+      "source": "weightspacelabs.ai",
+      "sourceOrg": "weightspacelabs.ai",
+      "sourceDate": "2026.12.09",
+      "url": "https://weightspacelabs.ai/theta/",
       "tags": [
         "AI",
-        "计算机科学",
-        "Donald Knu"
+        "机器学习",
+        "模型研究"
       ],
-      "summary": "资深计算机科学家 Donald Knuth 在 lecture 中探讨 Claude 对经典著作《计算机程序的艺术》的影响，分享对 AI 与编程艺术的深刻见解。",
+      "summary": "Theta是一个新型基础模型，其训练数据直接来源于神经网络的权重而非传统文本或图像。该模型旨在探索权重空间的结构，可能为理解深度学习内部表示提供新视角，并在特定任务上展现出竞争力。",
       "highlights": [
-        "Knuth 视角下的 Claude 角色",
-        "经典著作与现代 AI 的碰撞"
+        "基于权重训练的创新模型",
+        "探索神经网络内部结构"
       ],
-      "readingNote": "Knuth 一生致力于编程艺术，AI 的兴起让这门古老的技艺焕发新生。",
-      "verifiedAt": "2026.12.09",
+      "readingNote": "转向权重数据的训练范式可能开启新的研究方向。",
+      "verifiedAt": "2026.12.10",
       "verificationUrls": [
-        "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+        "https://weightspacelabs.ai/theta/"
       ]
     },
     {
-      "id": "20261209-ai-02",
+      "id": "20261210-ai-03",
       "category": "ai",
-      "title": "AI 现状报告 2026",
-      "originalTitle": "State of AI, 2026",
-      "source": "openrouter.ai",
-      "sourceOrg": "openrouter.ai",
-      "sourceDate": "2026.12.09",
-      "url": "https://openrouter.ai/state-of-ai/2026",
+      "title": "Meta发布通用脑模型 支持五大脑成像设备",
+      "originalTitle": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "source": "github.com",
+      "sourceOrg": "github.com",
+      "sourceDate": "2026.12.10",
+      "url": "https://github.com/facebookresearch/universal-brain",
       "tags": [
-        "AI 行业",
-        "2026",
-        "模型报告"
+        "Meta",
+        "脑科学",
+        "神经影像"
       ],
-      "summary": "OpenRouter 发布 2026 年 AI 现状报告，全面回顾过去一年 AI 模型的发展趋势、性能突破及生态变化。",
+      "summary": "Meta研究人员开发了一个统一的脑成像编码器，能够兼容五种不同的脑成像设备，并训练于113,000小时的脑数据。该模型旨在提高脑科学研究的可复现性，促进跨实验室的数据共享与比较分析。",
       "highlights": [
-        "2026 AI 生态回顾",
-        "模型性能与趋势分析"
+        "统一脑成像编码器",
+        "超大规模脑数据训练"
       ],
-      "readingNote": "报告提供了判断 AI 发展方向的重要数据参考。",
-      "verifiedAt": "2026.12.09",
+      "readingNote": "跨设备的统一模型有助于脑科学研究的标准化。",
+      "verifiedAt": "2026.12.10",
       "verificationUrls": [
-        "https://openrouter.ai/state-of-ai/2026"
+        "https://github.com/facebookresearch/universal-brain"
       ]
     },
     {
-      "id": "20261209-ai-03",
-      "category": "ai",
-      "title": "本地 LLM 开发现状如何",
-      "originalTitle": "Local LLM development is here?",
-      "source": "blog.klabbet.com",
-      "sourceOrg": "blog.klabbet.com",
-      "sourceDate": "2026.12.08",
-      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-      "tags": [
-        "LLM",
-        "本地开发",
-        "技术趋势"
-      ],
-      "summary": "Klabbet 博客探讨本地大语言模型开发的最新可能性，分析在个人设备上运行和训练 LLM 的可行性与技术壁垒。",
-      "highlights": [
-        "本地 LLM 可行性",
-        "开发者新选择"
-      ],
-      "readingNote": "本地部署正逐步从实验走向实用，开发者值得关注。",
-      "verifiedAt": "2026.12.09",
-      "verificationUrls": [
-        "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
-      ]
-    },
-    {
-      "id": "20261209-hero-01",
+      "id": "20261210-hero-01",
       "category": "hero",
-      "title": "范·基比解释苏雯从惊奇四超到复仇者大战的变化",
-      "originalTitle": "Vanessa Kirby Explains How Sue Storm Has Changed From Fantastic Four: First Steps To Avengers: Doomsday",
+      "title": "官方《复仇者联盟：末日》新预告展示 Gambit 等 X-Men 角色",
+      "originalTitle": "Official Avengers: Doomsday Clip Offers A New Look At Gambit, Beast, And More X-Men",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
       "sourceDate": "2026.12.09",
-      "url": "https://www.slashfilm.com/2340269/vanessa-kirby-sue-storm-changes-fantastic-four-avengers-doomsday/",
+      "url": "https://www.slashfilm.com/2340585/avengers-doomsday-clip-gambit-beast-x-men/",
       "tags": [
         "漫威",
         "电影",
-        "角色解析"
+        "预告片"
       ],
-      "summary": "在复仇者大战：末日记者会上，演员范·基比表示苏雯这一角色从《惊奇四超》到《复仇者大战：末日》经历了演变。",
+      "summary": "《复仇者联盟：末日》公布官方片段，英雄们在数字荒原聚会。片中或将出现 Gambit、 Beast 等 X-Men 成员，引发粉丝期待。",
       "highlights": [
-        "角色跨作品演变",
-        "演员访谈内容分享"
+        "新预告展示数字世界团聚场景",
+        "或将出现 Gambit、 Beast 等 X-Men 成员"
       ],
-      "readingNote": "角色设计的跨期延续值得关注，演员的解读为人物增色不少。",
-      "verifiedAt": "2026.12.09",
+      "readingNote": "画面感强，期待正片中 X-Men 的精彩互动。",
+      "verifiedAt": "2026.12.10",
       "verificationUrls": [
-        "https://www.slashfilm.com/2340269/vanessa-kirby-sue-storm-changes-fantastic-four-avengers-doomsday/"
+        "https://www.slashfilm.com/2340585/avengers-doomsday-clip-gambit-beast-x-men/"
       ]
     },
     {
-      "id": "20261209-hero-02",
+      "id": "20261210-hero-02",
       "category": "hero",
-      "title": "Doctor Doom的黑暗传统或将永久改变MCU",
-      "originalTitle": "Doctor Doom's Darkest Marvel Comics Tradition Could Change The MCU Forever",
+      "title": "詹姆斯·古恩主导下，瑞恩·马特斯 Batman 计划或被搁置",
+      "originalTitle": "James Gunn's DC Studios Reportedly 'Derailed' Some Of Matt Reeves' Batman Plans",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
       "sourceDate": "2026.12.09",
-      "url": "https://www.slashfilm.com/2337904/doctor-doom-marvel-comics-tradition-change-mcu-forever-mephisto/",
+      "url": "https://www.slashfilm.com/2340554/james-gunn-dc-studios-derailed-matt-reeves-batman-plans/",
       "tags": [
-        "漫威",
-        "Doctor Doo",
-        "宇宙剧情"
+        "DC",
+        "电影",
+        "班底变动"
       ],
-      "summary": "如果《复仇者大战：末日》和《秘密战争》改编了Doctor Doom的黑暗传统，可能会对MCU产生重大影响。",
+      "summary": "外媒报道指，詹姆斯·古恩任职 DC Studios 期间，可能导致导演瑞恩·马特斯原定的 Batman 宇宙计划被搁置或重组。",
       "highlights": [
-        "黑暗传统改编",
-        "MCU格局潜在变动"
+        "DC 班底调整影响马特斯 Batman 规划",
+        "或涉及创意方向的重大调整"
       ],
-      "readingNote": "Doctor Doom的塑造若更深入，或将带来全新的故事可能性。",
-      "verifiedAt": "2026.12.09",
+      "readingNote": "漫改电影版权重组的最新走向值得关注。",
+      "verifiedAt": "2026.12.10",
       "verificationUrls": [
-        "https://www.slashfilm.com/2337904/doctor-doom-marvel-comics-tradition-change-mcu-forever-mephisto/"
+        "https://www.slashfilm.com/2340554/james-gunn-dc-studios-derailed-matt-reeves-batman-plans/"
       ]
     },
     {
-      "id": "20261209-hero-03",
+      "id": "20261210-hero-03",
       "category": "hero",
-      "title": "弗兰克·米勒改变漫画的传奇故事",
-      "originalTitle": "The Frank Miller Story That Changed Comics Forever",
-      "source": "denofgeek.com",
-      "sourceOrg": "denofgeek.com",
-      "sourceDate": "2026.12.09",
-      "url": "https://www.denofgeek.com/comics/frank-miller-story-that-changed-comics-forever-ronin/",
-      "tags": [
-        "漫画",
-        "弗兰克·米勒",
-        "漫威"
-      ],
-      "summary": "漫画界失去了才子弗兰克·米勒，他的作品体量惊人，特别是《死侍》系列的改写让无畏者重塑形象。",
-      "highlights": [
-        "才子离世",
-        "经典作品影响"
-      ],
-      "readingNote": "米勒的贡献已深入骨髓，后人难再复制其巅峰。",
-      "verifiedAt": "2026.12.09",
-      "verificationUrls": [
-        "https://www.denofgeek.com/comics/frank-miller-story-that-changed-comics-forever-ronin/"
-      ]
-    },
-    {
-      "id": "20261209-game-01",
-      "category": "game",
-      "title": "《蝙蝠侠：黑暗骑士归来》作者弗兰克·米勒去世",
-      "originalTitle": "Frank Miller, creator of Batman: The Dark Knight Returns, has died",
-      "source": "pcgamer.com",
-      "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.09",
-      "url": "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/",
-      "tags": [
-        "漫画",
-        "去世",
-        "文化影响"
-      ],
-      "summary": "漫画大师弗兰克·米勒离世，其代表作《蝙蝠侠：黑暗骑士归来》被视为漫画史上最伟大的故事之一，其影响力延伸至流行文化各个层面。",
-      "highlights": [
-        "《蝙蝠侠：黑暗骑士归来》作者",
-        "流行文化影响者"
-      ],
-      "readingNote": "米勒的作品重新定义了超级英雄的可能性，其影响将持续很久。",
-      "verifiedAt": "2026.12.09",
-      "verificationUrls": [
-        "https://www.pcgamer.com/movies-tv/frank-miller-creator-of-batman-the-dark-knight-returns-has-died/"
-      ]
-    },
-    {
-      "id": "20261209-game-02",
-      "category": "game",
-      "title": "Nvidia因重聘黄仁勋当CEO被起诉",
-      "originalTitle": "Nvidia is being sued for rehiring Jensen Huang as CEO",
-      "source": "pcgamer.com",
-      "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.09",
-      "url": "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/",
-      "tags": [
-        "Nvidia",
-        "法律纠纷",
-        "科技高管"
-      ],
-      "summary": "一家股东提起诉讼指控Nvidia董事会和黄仁勋欺诈，称隐瞒了黄与疑似中国情报人员的恋情，随后在未进行适当调查的情况下重新聘请他担任CEO。",
-      "highlights": [
-        "涉嫌欺诈重聘",
-        "涉及情感与国家安全"
-      ],
-      "readingNote": "这起诉讼涉及公司治理与个人伦理的复杂交叉。",
-      "verifiedAt": "2026.12.09",
-      "verificationUrls": [
-        "https://www.pcgamer.com/software/ai/nvidia-is-being-sued-for-rehiring-jensen-huang-as-ceo/"
-      ]
-    },
-    {
-      "id": "20261209-game-03",
-      "category": "game",
-      "title": "Switch 2或使用NDSR技术实现画面上采样",
-      "originalTitle": "New report seemingly reveals Nintendo has been using \"NDSR\" on the Switch 2, upscaling tech similar to PlayStation 5's remarkable \"PSSR\"",
+      "title": "《Marvel Rivals》玩家猜测下一位英雄或为 Doctor Doom",
+      "originalTitle": "Marvel Rivals fans are convinced the game's next hero Dracula is an elaborate ruse to hide Doctor Doom's arrival at The Game Awards",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.09",
-      "url": "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list",
+      "sourceDate": "2026.12.10",
+      "url": "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards",
       "tags": [
-        "Switch 2",
-        "技术规格",
-        "画面提升"
+        "游戏",
+        "Marvel",
+        "玩家猜测"
       ],
-      "summary": "据Eurogamer报道，任天堂Switch 2可能内置专用的上采样技术（NDSR），其效果类似于PS5的PSSR，旨在在保持性能的同时提升游戏画面质量。",
+      "summary": "《Marvel Rivals》玩家普遍认为，游戏即将推出的 Dracula 角色可能是掩人眼目的幌子，真正的新英雄可能是 Doctor Doom。",
       "highlights": [
-        "专用上采样技术",
-        "性能与画质平衡"
+        "玩家普遍质疑 Dracula 的真实身份",
+        "推测 Doctor Doom 将在 The Game Awards 亮相"
       ],
-      "readingNote": "这可能解释了Switch 2为何在性能上能与主机抗衡。",
-      "verifiedAt": "2026.12.09",
+      "readingNote": "官方是否会在颁奖礼上打出大招？拭目以待。",
+      "verifiedAt": "2026.12.10",
       "verificationUrls": [
-        "https://www.eurogamer.net/nintendo-switch-2-ndsr-tech-revealed-games-list"
+        "https://www.eurogamer.net/marvel-rivals-dracula-doom-game-awards"
+      ]
+    },
+    {
+      "id": "20261210-game-01",
+      "category": "game",
+      "title": "《Drunken Goddess Reflux》Steam两日破12.8万峰值",
+      "originalTitle": "After its demo was cancelled to avoid AI vibe coders, Drunken Goddess Reflux scores a spot on Steam's most played list with 128,399 concurrent players in just 2",
+      "source": "pcgamer.com",
+      "sourceOrg": "pcgamer.com",
+      "sourceDate": "2026.12.10",
+      "url": "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/",
+      "tags": [
+        "Steam",
+        "rogue-like",
+        "AI 争议"
+      ],
+      "summary": "该作原因避免 AI 代码生成导致 Demo 被取消，但正式发售后仅两日即登上 Steam 最热游戏榜，峰值并发玩家达 128,399 人。",
+      "highlights": [
+        "Demo 因防止 AI 编码被取消",
+        "发售两日冲上 Steam 热榜",
+        "峰值并发 128,399 人"
+      ],
+      "readingNote": "Demo 被砍却反而成了热度催化剂，玩家似乎更渴望完整体验。",
+      "verifiedAt": "2026.12.10",
+      "verificationUrls": [
+        "https://www.pcgamer.com/games/roguelike/after-its-demo-was-cancelled-to-avoid-ai-vibe-coders-drunken-goddess-reflux-scores-a-spot-on-steams-most-played-list-with-128-399-concurrent-players-in-just-2-days/"
+      ]
+    },
+    {
+      "id": "20261210-game-02",
+      "category": "game",
+      "title": "Intel VP 确认 Nova Lake 将采用 18A 工艺",
+      "originalTitle": "Intel VP seems to confirm upcoming Nova Lake's compute tiles will use the latest 18A-P process – not long to wait now, folks",
+      "source": "pcgamer.com",
+      "sourceOrg": "pcgamer.com",
+      "sourceDate": "2026.12.10",
+      "url": "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/",
+      "tags": [
+        "Intel",
+        "Nova Lake",
+        "18A 工艺"
+      ],
+      "summary": "Intel 高管似乎确认即将推出的 Nova Lake 计算瓷片将使用最新的 18A 工艺，该工艺被传能提供 9% 的性能提升且功耗不变，距离发布不远了。",
+      "highlights": [
+        "确认使用 18A 工艺",
+        "性能提升 9%",
+        "距离发布时间近"
+      ],
+      "readingNote": "18A 工艺的引入是 Intel 近年关键的技术突破。",
+      "verifiedAt": "2026.12.10",
+      "verificationUrls": [
+        "https://www.pcgamer.com/hardware/processors/intel-vp-seems-to-confirm-upcoming-nova-lakes-compute-tiles-will-use-the-latest-18a-p-process-not-long-to-wait-now-folks/"
+      ]
+    },
+    {
+      "id": "20261210-game-03",
+      "category": "game",
+      "title": "CDPR 研发 AI 工具提效 玩家内容由人创作",
+      "originalTitle": "CD Projekt Red reportedly developing \"AI-based tools\" to improve efficiency, but everything the player sees \"is created by people for people\"",
+      "source": "eurogamer.net",
+      "sourceOrg": "eurogamer.net",
+      "sourceDate": "2026.12.10",
+      "url": "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people",
+      "tags": [
+        "CD Projekt",
+        "AI 工具",
+        "游戏开发"
+      ],
+      "summary": "CD Projekt Red 正在研发 AI 工具以提高开发效率，但公司明确表示游戏中所有玩家看到的内容均由人创作，而非由 AI 生成。",
+      "highlights": [
+        "研发 AI 工具提升效率",
+        "强调玩家内容由人创作",
+        "旨在平衡效率与质量"
+      ],
+      "readingNote": "公司试图在利用 AI 降本的同时，维持其作品的人文关怀与品质。",
+      "verifiedAt": "2026.12.10",
+      "verificationUrls": [
+        "https://www.eurogamer.net/cd-projekt-red-the-witcher-4-cyberpunk-2-gen-ai-made-by-people"
       ]
     }
   ]
