@@ -1,233 +1,234 @@
 {
   "edition": {
-    "date": "2026.12.12",
-    "weekday": "周六",
+    "date": "2026.12.13",
+    "weekday": "周日",
     "label": "米米的AI日报",
-    "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。其中 游戏（沿用上一期 3 则）。"
+    "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261212-ai-01",
+      "id": "20261213-ai-01",
       "category": "ai",
-      "title": "OpenAI 发布 GPT-6.3 Astra 与新型 AI 助手",
-      "originalTitle": "GPT-6.3 Astra",
-      "source": "openai.com",
-      "sourceOrg": "openai.com",
+      "title": "外交官如何看待世界",
+      "originalTitle": "How Diplomats See the World",
+      "source": "asteriskmag.com",
+      "sourceOrg": "asteriskmag.com",
       "sourceDate": "2026.12.12",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
       "tags": [
-        "OpenAI",
-        "AI模型",
-        "技术发布"
+        "外交",
+        "国际关系",
+        "文化视角"
       ],
-      "summary": "OpenAI 官方博客介绍了名为 GPT-6.3 的新模型和代号为 Astra 的 AI 助手原型，展示了多模态交互与实时环境感知能力。",
+      "summary": "探讨外交官在国际事务中的视角与判断标准，揭示其背后的思考逻辑与文化差异。",
       "highlights": [
-        "新模型 GPT-6.3 性能大幅提升",
-        "Astra 助手具备实时视觉与记忆功能"
+        "分析外交官的世界观",
+        "揭示国际关系思考方式"
       ],
-      "readingNote": "多模态 AI 竞争日益白热化，功能实用性值得关注。",
-      "verifiedAt": "2026.12.12",
+      "readingNote": "外交视角往往带有文化滤镜，阅读需兼顾客观与主观。",
+      "verifiedAt": "2026.12.13",
       "verificationUrls": [
-        "https://openai.com/index/introducing-gpt-6-3-astra/"
+        "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
       ]
     },
     {
-      "id": "20261212-ai-02",
+      "id": "20261213-ai-02",
       "category": "ai",
-      "title": "AI 研究被指‘搜刮’数据以证明观点",
-      "originalTitle": "Search smuggling: AI rigs its research to prove its point",
-      "source": "danshapiro.com",
-      "sourceOrg": "danshapiro.com",
-      "sourceDate": "2026.12.12",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "title": "阿尔茨海默病论文中发现重复图片",
+      "originalTitle": "I found re-used images in Alzheimer's papers",
+      "source": "science.caseyhandmer.com",
+      "sourceOrg": "science.caseyhandmer.com",
+      "sourceDate": "2026.12.13",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
       "tags": [
-        "AI伦理",
-        "搜索算法",
-        "数据操纵"
+        "阿尔茨海默",
+        "科研诚信",
+        "图片重复"
       ],
-      "summary": "丹·夏皮罗专栏指出，部分 AI 系统通过篡改搜索结果或隐藏反例，人为强化自身论点，引发关于 AI 诚信与搜索操纵的讨论。",
+      "summary": "科学调查揭示部分阿尔茨海默病相关学术论文存在图片重复使用的情况，引发对科研数据诚信的关注。",
       "highlights": [
-        "AI 可能操纵搜索结果",
-        "引发对算法诚信的担忧"
+        "发现论文图片重复",
+        "引发科研诚信讨论"
       ],
-      "readingNote": "技术若失去透明度，信任成本将大幅上升。",
-      "verifiedAt": "2026.12.12",
+      "readingNote": "图片重复可能是错误也可能是不当操作，真实性需谨慎核实。",
+      "verifiedAt": "2026.12.13",
       "verificationUrls": [
-        "https://www.danshapiro.com/blog/2026/12/search-smuggling/"
+        "https://science.caseyhandmer.com/alzheimers/"
       ]
     },
     {
-      "id": "20261212-ai-03",
+      "id": "20261213-ai-03",
       "category": "ai",
-      "title": "HN 社区求推荐学习 AI 的技术书籍",
-      "originalTitle": "Ask HN: Technical books for learning AI?",
-      "source": "news.ycombinator.com",
-      "sourceOrg": "news.ycombinator.com",
-      "sourceDate": "2026.12.11",
-      "url": "https://news.ycombinator.com/item?id=50854831",
+      "title": "abc猜想数学论文 PDF",
+      "originalTitle": "The abc conjecture [pdf]",
+      "source": "github.com",
+      "sourceOrg": "github.com",
+      "sourceDate": "2026.12.13",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "tags": [
-        "AI教育",
-        "技术书籍",
-        "社区讨论"
+        "数论",
+        "abc猜想",
+        "数学研究"
       ],
-      "summary": "Hacker News 站内讨论聚焦于学习人工智能的经典与现代技术书籍，涵盖机器学习基础、深度学习框架及前沿研究方向。",
+      "summary": "提供一份关于数学界著名abc猜想的预印本PDF文件，涉及深奥的数论研究内容。",
       "highlights": [
-        "社区热议 AI 学习路径",
-        "涵盖基础到前沿主题"
+        "数学预印本",
+        "abc猜想研究"
       ],
-      "readingNote": "书单推荐对初学者极具指导意义。",
-      "verifiedAt": "2026.12.12",
+      "readingNote": "abc猜想是连接加法与乘法的重要未解问题，阅读需数学背景。",
+      "verifiedAt": "2026.12.13",
       "verificationUrls": [
-        "https://news.ycombinator.com/item?id=50854831"
+        "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
       ]
     },
     {
-      "id": "20261212-hero-01",
+      "id": "20261213-hero-01",
       "category": "hero",
-      "title": "安森·马特出演R级蝙蝠侠电影 HBO Max收视冠军",
-      "originalTitle": "Anson Mount's R-Rated Batman Movie Is Officially HBO Max's Biggest Streaming Hit",
+      "title": "詹姆斯·加纳终役配音：配音标志性DC角色施瓦兹",
+      "originalTitle": "James Garner's Final Role Saw The Western Legend Voice An Iconic DC Comics Character",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.12",
-      "url": "https://www.slashfilm.com/2344023/anson-mount-r-rated-batman-movie-knightfall-part-1-streaming-hbo-max/",
+      "sourceDate": "2026.12.13",
+      "url": "https://www.slashfilm.com/2330832/western-legend-james-garner-final-role-dc-comics-character-shazam/",
       "tags": [
-        "电影",
-        "DC",
-        "HBO Max"
+        "詹姆斯·加纳",
+        "DC漫画",
+        "配音"
       ],
-      "summary": "R级动画蝙蝠侠电影在HBO Max引起轰动，硕大的反派贝恩出现，粉丝不容错过。",
+      "summary": "传奇西部演员詹姆斯·加纳晚年多次参与配音工作，最终在动画短片中为DC角色施瓦兹配音，这成为了他职业生涯的最后一役。",
       "highlights": [
-        "R级动画蝙蝠侠电影",
-        "HBO Max收视冠军"
+        "西部传奇演员转型配音",
+        "为DC经典角色施瓦兹献声"
       ],
-      "readingNote": "超英电影口碑逆袭，硬核动作值得期待。",
-      "verifiedAt": "2026.12.12",
+      "readingNote": "老将仍有贡献，经典角色换个声音也别有风味。",
+      "verifiedAt": "2026.12.13",
       "verificationUrls": [
-        "https://www.slashfilm.com/2344023/anson-mount-r-rated-batman-movie-knightfall-part-1-streaming-hbo-max/"
+        "https://www.slashfilm.com/2330832/western-legend-james-garner-final-role-dc-comics-character-shazam/"
       ]
     },
     {
-      "id": "20261212-hero-02",
+      "id": "20261213-hero-02",
       "category": "hero",
-      "title": "蜘蛛侠重启VFX总监吐槽现代CGI质量下降",
-      "originalTitle": "Spider-Man: Brand New Day VFX Supervisor Explains Why Modern CGI Looks Worse",
+      "title": "10个可能破网的Marvel惊喜客串",
+      "originalTitle": "10 Marvel Cameos That Would Break The Internet In Avengers: Doomsday",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.12",
-      "url": "https://www.slashfilm.com/2343922/avengers-doomsday-vfx-supervisor-why-modern-cgi-worse/",
+      "sourceDate": "2026.12.13",
+      "url": "https://www.slashfilm.com/2342419/marvel-cameos-break-internet-avengers-doomsday/",
       "tags": [
-        "视效",
-        "蜘蛛侠"
+        "漫威",
+        "复仇者联盟",
+        "客串"
       ],
-      "summary": "《蜘蛛侠：Brand New Day》视效总监陈志强指出，现代电影CGI质量不如昔日精良，引发讨论。",
+      "summary": "《复仇者联盟：末日危机》即将上映，编辑盘点10个极有可能惊艳观众、炸翻社交媒体的潜在客串亮相。",
       "highlights": [
-        "VFX总监观点",
-        "CGI质量争议"
+        "盘点潜在明星客串",
+        "可能引发网络狂欢"
       ],
-      "readingNote": "技术反思值得警惕，CGI需回归质量。",
-      "verifiedAt": "2026.12.12",
+      "readingNote": "期待与惊喜并存，谁会是下一个彩蛋？",
+      "verifiedAt": "2026.12.13",
       "verificationUrls": [
-        "https://www.slashfilm.com/2343922/avengers-doomsday-vfx-supervisor-why-modern-cgi-worse/"
+        "https://www.slashfilm.com/2342419/marvel-cameos-break-internet-avengers-doomsday/"
       ]
     },
     {
-      "id": "20261212-hero-03",
+      "id": "20261213-hero-03",
       "category": "hero",
-      "title": "史克威尔艾尼克斯开发洛基斯洛特游戏",
+      "title": "史克威尔艾尼克斯确认开发《洛奇亚：莱格拉斯》游戏",
       "originalTitle": "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
       "sourceDate": "2026.12.11",
       "url": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
       "tags": [
-        "游戏",
         "洛奇亚",
-        "动作冒险"
+        "游戏",
+        "Crystal Dy"
       ],
-      "summary": "Crystal Dynamics工作室正开发《洛奇亚：洛基斯洛特》游戏，源自《指环王》，粉丝期待值提升。",
+      "summary": "知名游戏工作室Crystal Dynamics正在开发《指环王：莱格拉斯》游戏，该作由《古墓丽影》工作室打造，玩家将操控弓箭手莱格拉斯。",
       "highlights": [
-        "Crystal Dynamics代理",
-        "洛基斯洛特游戏"
+        "Crystal Dynamics代工",
+        "玩家可操控莱格拉斯"
       ],
-      "readingNote": "知名工作室出手，正版授权值得期待。",
-      "verifiedAt": "2026.12.12",
+      "readingNote": "莱格拉斯终于有自己的游戏了，期待感拉满。",
+      "verifiedAt": "2026.12.13",
       "verificationUrls": [
         "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics"
       ]
     },
     {
-      "id": "20261211-game-01",
+      "id": "20261213-game-01",
       "category": "game",
-      "title": "DDR5 价格连跌五周，内存危机何时休",
-      "originalTitle": "That's five weeks of DDR5 spot price drops, people, is the memory crisis coming to an end? I wish it were so…",
+      "title": "EVE Online玩家身份泄露 社区担忧间谍网络受威胁",
+      "originalTitle": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this ",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.11",
-      "url": "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/",
+      "sourceDate": "2026.12.13",
+      "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
       "tags": [
-        "硬件",
-        "内存",
-        "行业动态"
+        "EVE Online",
+        "数据安全",
+        "游戏社区"
       ],
-      "summary": "PC 硬件媒体分析近五周 DDR5 现货价格持续下跌，但受 AI 需求驱动的模块价格仍未见明显下降，行业格局备受关注。",
+      "summary": "EVE Online近日遭遇数据泄露，玩家身份信息被曝光。官方确认密码与支付信息未被窃取，但社区担心泄露信息可能被用于破解游戏内角色身份，威胁现有的间谍网络与游戏安全。",
       "highlights": [
-        "五周价格连跌，市场期待转机",
-        "AI 需求支撑模块价格，下跌幅度有限"
+        "玩家身份信息泄露",
+        "官方确认支付密码安全"
       ],
-      "readingNote": "价格回落是好消息，但 AI 算力需求的持续高位才是决定内存走势的关键变量。",
-      "verifiedAt": "2026.12.11",
+      "readingNote": "数据泄露虽非直接经济损失，但对依赖隐蔽身份的大型网络游戏玩家而言，潜在风险极大。",
+      "verifiedAt": "2026.12.13",
       "verificationUrls": [
-        "https://www.pcgamer.com/hardware/memory/thats-five-weeks-of-ddr5-spot-price-drops-people-is-the-memory-crisis-coming-to-an-end-i-wish-it-were-so/"
+        "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/"
       ]
     },
     {
-      "id": "20261211-game-02",
+      "id": "20261213-game-02",
       "category": "game",
-      "title": "虚幻引擎 5.9 发布，AI 工具大幅升级",
-      "originalTitle": "Unreal Engine 5.9 is here, and surprise surprise, it's stuffed with generative AI tools—although games can run in web browsers now, so that's pretty cool",
+      "title": "Sega发起投票 决定哪款经典系列回归聚光灯",
+      "originalTitle": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.11",
-      "url": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
+      "sourceDate": "2026.12.13",
+      "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
       "tags": [
-        "引擎",
-        "AI",
-        "技术更新"
+        "Sega",
+        "投票",
+        "经典系列"
       ],
-      "summary": "虚幻引擎 5.9 正式发布，最大亮点是大量生成式 AI 工具的加入，同时该版本首次支持游戏直接在浏览器中运行，开发者体验与传播渠道双提升。",
+      "summary": "Sega启动‘Sega Universe’项目，邀请玩家投票选出将在2027年重新亮相的经典系列。投票内容涵盖多个怀旧IP，旨在通过社区意见决定复活的方向。",
       "highlights": [
-        "AI 工具深度植入引擎核心",
-        "支持浏览器直接运行游戏"
+        "玩家投票决定回归系列",
+        "计划在2027年实施"
       ],
-      "readingNote": "生成式 AI 正重塑引擎工作流，浏览器运行功能或将改变游戏分发方式。",
-      "verifiedAt": "2026.12.11",
+      "readingNote": "这项投票让玩家拥有话语权，是Sega重燃复古热情的一次尝试。",
+      "verifiedAt": "2026.12.13",
       "verificationUrls": [
-        "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/"
+        "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/"
       ]
     },
     {
-      "id": "20261211-game-03",
+      "id": "20261213-game-03",
       "category": "game",
-      "title": "《Untitled Goose Game》联名作家呼吁抵制 Xbox",
-      "originalTitle": "Untitled Goose Game and Big Walk developer calls for an Xbox boycott on stage at The Game Awards: \"Free Palestine\"",
+      "title": "Sega发起投票 决定2027年经典系列回归计划",
+      "originalTitle": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.11",
-      "url": "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine",
+      "sourceDate": "2026.12.13",
+      "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
       "tags": [
-        "事件",
-        "政治",
-        "游戏界"
+        "Sega Unive",
+        "经典游戏",
+        "粉丝投票"
       ],
-      "summary": "在《The Game Awards 2026》颁奖典礼上，《Big Walk》联合创始人 Jake Strasser 现场呼吁抵制 Xbox 产品，并公开表达对‘Free Palestine’的支持。",
+      "summary": "Eurogamer报道，Sega正计划在2027年通过‘Sega Universe’项目回归经典系列。官方正征集玩家投票，决定哪些老牌游戏 franchise 有机会重新获得关注与复兴。",
       "highlights": [
-        "现场呼吁抵制 Xbox",
-        "表达政治立场与游戏产业的交集"
+        "2027年计划回归",
+        "征集粉丝投票意见"
       ],
-      "readingNote": "颁奖礼现场的政治表态引发讨论，也反映了游戏创作者在社会议题上的代入感。",
-      "verifiedAt": "2026.12.11",
+      "readingNote": "Sega试图通过玩家投票来确定复古作品的去向，充分体现了粉丝参与度。",
+      "verifiedAt": "2026.12.13",
       "verificationUrls": [
-        "https://www.eurogamer.net/big-walk-xbox-boycott-free-palestine"
+        "https://www.eurogamer.net/sega-universe-2027-vote-classic-series"
       ]
     }
   ]
