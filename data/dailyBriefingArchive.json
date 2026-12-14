@@ -1,7 +1,242 @@
 {
   "windowDays": 90,
-  "asOfDate": "2026.12.13",
+  "asOfDate": "2026.12.14",
   "issues": [
+    {
+      "edition": {
+        "date": "2026.12.13",
+        "weekday": "周日",
+        "label": "米米的AI日报",
+        "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+      },
+      "items": [
+        {
+          "id": "20261213-ai-01",
+          "category": "ai",
+          "title": "外交官如何看待世界",
+          "originalTitle": "How Diplomats See the World",
+          "source": "asteriskmag.com",
+          "sourceOrg": "asteriskmag.com",
+          "sourceDate": "2026.12.12",
+          "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+          "tags": [
+            "外交",
+            "国际关系",
+            "文化视角"
+          ],
+          "summary": "探讨外交官在国际事务中的视角与判断标准，揭示其背后的思考逻辑与文化差异。",
+          "highlights": [
+            "分析外交官的世界观",
+            "揭示国际关系思考方式"
+          ],
+          "readingNote": "外交视角往往带有文化滤镜，阅读需兼顾客观与主观。",
+          "verifiedAt": "2026.12.13",
+          "verificationUrls": [
+            "https://asteriskmag.com/issues/15/how-diplomats-see-the-world"
+          ]
+        },
+        {
+          "id": "20261213-ai-02",
+          "category": "ai",
+          "title": "阿尔茨海默病论文中发现重复图片",
+          "originalTitle": "I found re-used images in Alzheimer's papers",
+          "source": "science.caseyhandmer.com",
+          "sourceOrg": "science.caseyhandmer.com",
+          "sourceDate": "2026.12.13",
+          "url": "https://science.caseyhandmer.com/alzheimers/",
+          "tags": [
+            "阿尔茨海默",
+            "科研诚信",
+            "图片重复"
+          ],
+          "summary": "科学调查揭示部分阿尔茨海默病相关学术论文存在图片重复使用的情况，引发对科研数据诚信的关注。",
+          "highlights": [
+            "发现论文图片重复",
+            "引发科研诚信讨论"
+          ],
+          "readingNote": "图片重复可能是错误也可能是不当操作，真实性需谨慎核实。",
+          "verifiedAt": "2026.12.13",
+          "verificationUrls": [
+            "https://science.caseyhandmer.com/alzheimers/"
+          ]
+        },
+        {
+          "id": "20261213-ai-03",
+          "category": "ai",
+          "title": "abc猜想数学论文 PDF",
+          "originalTitle": "The abc conjecture [pdf]",
+          "source": "github.com",
+          "sourceOrg": "github.com",
+          "sourceDate": "2026.12.13",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "tags": [
+            "数论",
+            "abc猜想",
+            "数学研究"
+          ],
+          "summary": "提供一份关于数学界著名abc猜想的预印本PDF文件，涉及深奥的数论研究内容。",
+          "highlights": [
+            "数学预印本",
+            "abc猜想研究"
+          ],
+          "readingNote": "abc猜想是连接加法与乘法的重要未解问题，阅读需数学背景。",
+          "verifiedAt": "2026.12.13",
+          "verificationUrls": [
+            "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+          ]
+        },
+        {
+          "id": "20261213-hero-01",
+          "category": "hero",
+          "title": "詹姆斯·加纳终役配音：配音标志性DC角色施瓦兹",
+          "originalTitle": "James Garner's Final Role Saw The Western Legend Voice An Iconic DC Comics Character",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.13",
+          "url": "https://www.slashfilm.com/2330832/western-legend-james-garner-final-role-dc-comics-character-shazam/",
+          "tags": [
+            "詹姆斯·加纳",
+            "DC漫画",
+            "配音"
+          ],
+          "summary": "传奇西部演员詹姆斯·加纳晚年多次参与配音工作，最终在动画短片中为DC角色施瓦兹配音，这成为了他职业生涯的最后一役。",
+          "highlights": [
+            "西部传奇演员转型配音",
+            "为DC经典角色施瓦兹献声"
+          ],
+          "readingNote": "老将仍有贡献，经典角色换个声音也别有风味。",
+          "verifiedAt": "2026.12.13",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2330832/western-legend-james-garner-final-role-dc-comics-character-shazam/"
+          ]
+        },
+        {
+          "id": "20261213-hero-02",
+          "category": "hero",
+          "title": "10个可能破网的Marvel惊喜客串",
+          "originalTitle": "10 Marvel Cameos That Would Break The Internet In Avengers: Doomsday",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.13",
+          "url": "https://www.slashfilm.com/2342419/marvel-cameos-break-internet-avengers-doomsday/",
+          "tags": [
+            "漫威",
+            "复仇者联盟",
+            "客串"
+          ],
+          "summary": "《复仇者联盟：末日危机》即将上映，编辑盘点10个极有可能惊艳观众、炸翻社交媒体的潜在客串亮相。",
+          "highlights": [
+            "盘点潜在明星客串",
+            "可能引发网络狂欢"
+          ],
+          "readingNote": "期待与惊喜并存，谁会是下一个彩蛋？",
+          "verifiedAt": "2026.12.13",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2342419/marvel-cameos-break-internet-avengers-doomsday/"
+          ]
+        },
+        {
+          "id": "20261213-hero-03",
+          "category": "hero",
+          "title": "史克威尔艾尼克斯确认开发《洛奇亚：莱格拉斯》游戏",
+          "originalTitle": "Lord of the Rings: Legolas game announced, from Marvel's Avengers and Tomb Raider dev Crystal Dynamics",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.11",
+          "url": "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics",
+          "tags": [
+            "洛奇亚",
+            "游戏",
+            "Crystal Dy"
+          ],
+          "summary": "知名游戏工作室Crystal Dynamics正在开发《指环王：莱格拉斯》游戏，该作由《古墓丽影》工作室打造，玩家将操控弓箭手莱格拉斯。",
+          "highlights": [
+            "Crystal Dynamics代工",
+            "玩家可操控莱格拉斯"
+          ],
+          "readingNote": "莱格拉斯终于有自己的游戏了，期待感拉满。",
+          "verifiedAt": "2026.12.13",
+          "verificationUrls": [
+            "https://www.eurogamer.net/lord-of-the-rings-legolas-game-announced-crystal-dynamics"
+          ]
+        },
+        {
+          "id": "20261213-game-01",
+          "category": "game",
+          "title": "EVE Online玩家身份泄露 社区担忧间谍网络受威胁",
+          "originalTitle": "EVE Online suffers data breach with player identities compromised, and the community worries this may put in-game spy networks at risk: 'someone could use this ",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.13",
+          "url": "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/",
+          "tags": [
+            "EVE Online",
+            "数据安全",
+            "游戏社区"
+          ],
+          "summary": "EVE Online近日遭遇数据泄露，玩家身份信息被曝光。官方确认密码与支付信息未被窃取，但社区担心泄露信息可能被用于破解游戏内角色身份，威胁现有的间谍网络与游戏安全。",
+          "highlights": [
+            "玩家身份信息泄露",
+            "官方确认支付密码安全"
+          ],
+          "readingNote": "数据泄露虽非直接经济损失，但对依赖隐蔽身份的大型网络游戏玩家而言，潜在风险极大。",
+          "verifiedAt": "2026.12.13",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/mmo/eve-online-suffers-data-breach-with-player-identities-compromised-and-the-community-worries-this-may-put-in-game-spy-networks-at-risk-someone-could-use-this-information-to-work-out-which-characters-are-yours/"
+          ]
+        },
+        {
+          "id": "20261213-game-02",
+          "category": "game",
+          "title": "Sega发起投票 决定哪款经典系列回归聚光灯",
+          "originalTitle": "Sega wants you to vote on which games will be brought 'back into the spotlight' in the 'Sega Universe'",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.13",
+          "url": "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/",
+          "tags": [
+            "Sega",
+            "投票",
+            "经典系列"
+          ],
+          "summary": "Sega启动‘Sega Universe’项目，邀请玩家投票选出将在2027年重新亮相的经典系列。投票内容涵盖多个怀旧IP，旨在通过社区意见决定复活的方向。",
+          "highlights": [
+            "玩家投票决定回归系列",
+            "计划在2027年实施"
+          ],
+          "readingNote": "这项投票让玩家拥有话语权，是Sega重燃复古热情的一次尝试。",
+          "verifiedAt": "2026.12.13",
+          "verificationUrls": [
+            "https://www.pcgamer.com/gaming-industry/sega-wants-you-to-vote-on-which-games-will-be-brought-back-into-the-spotlight-in-the-sega-universe/"
+          ]
+        },
+        {
+          "id": "20261213-game-03",
+          "category": "game",
+          "title": "Sega发起投票 决定2027年经典系列回归计划",
+          "originalTitle": "Sega wants you to vote on which classic series it brings \"back into the spotlight\" in 2027",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.13",
+          "url": "https://www.eurogamer.net/sega-universe-2027-vote-classic-series",
+          "tags": [
+            "Sega Unive",
+            "经典游戏",
+            "粉丝投票"
+          ],
+          "summary": "Eurogamer报道，Sega正计划在2027年通过‘Sega Universe’项目回归经典系列。官方正征集玩家投票，决定哪些老牌游戏 franchise 有机会重新获得关注与复兴。",
+          "highlights": [
+            "2027年计划回归",
+            "征集粉丝投票意见"
+          ],
+          "readingNote": "Sega试图通过玩家投票来确定复古作品的去向，充分体现了粉丝参与度。",
+          "verifiedAt": "2026.12.13",
+          "verificationUrls": [
+            "https://www.eurogamer.net/sega-universe-2027-vote-classic-series"
+          ]
+        }
+      ]
+    },
     {
       "edition": {
         "date": "2026.12.12",
