@@ -1,84 +1,159 @@
 {
   "edition": {
-    "date": "2026.12.14",
-    "weekday": "周一",
+    "date": "2026.12.16",
+    "weekday": "周三",
     "label": "米米的AI日报",
-    "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+    "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。其中 超英（沿用上一期 3 则）。"
   },
   "items": [
     {
-      "id": "20261214-ai-01",
+      "id": "20261216-ai-01",
       "category": "ai",
-      "title": "Radio ga ga用模拟旋钮和电子墨水屏替代手机屏幕",
-      "originalTitle": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "source": "designboom.com",
-      "sourceOrg": "designboom.com",
-      "sourceDate": "2026.12.14",
-      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "title": "GPT-6.3 Astra 在视频创作和3D建模上表现强劲",
+      "originalTitle": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "source": "simonwillison.net",
+      "sourceOrg": "simonwillison.net",
+      "sourceDate": "2026.12.15",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "tags": [
-        "科技设计",
-        "AI硬件"
+        "AI技术",
+        "GPT系列",
+        "多模态"
       ],
-      "summary": "该概念手机设计用模拟旋钮和电子墨水屏取代传统触摸屏，旨在通过物理控制提升AI音频交互体验，摆脱屏幕依赖。",
+      "summary": "OpenAI最新版本GPT-6.3 Astra展现出强大的视频生成与三维建模能力，成为多模态AI创作的新标杆。",
       "highlights": [
-        "模拟旋钮控制",
-        "电子墨水屏显示",
-        "AI音频聚焦"
+        "视频创作能力显著提升",
+        "3D建模功能全面开放"
       ],
-      "readingNote": "摒弃触屏的新尝试，或将重塑人机交互方式。",
-      "verifiedAt": "2026.12.14",
+      "readingNote": "Astra的强大演示预示着AI创作门槛将进一步降低。",
+      "verifiedAt": "2026.12.16",
       "verificationUrls": [
-        "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/"
+        "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
       ]
     },
     {
-      "id": "20261214-ai-02",
+      "id": "20261216-ai-02",
       "category": "ai",
-      "title": "M4 Macs获Vulkan 1.4支持 M5即将发布",
-      "originalTitle": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
-      "source": "gravitylinux.org",
-      "sourceOrg": "gravitylinux.org",
-      "sourceDate": "2026.12.14",
-      "url": "https://gravitylinux.org/blog/m4-release/",
+      "title": "LLM时代的Go语言贡献分析",
+      "originalTitle": "Go Contributions in the LLM Era",
+      "source": "go.dev",
+      "sourceOrg": "go.dev",
+      "sourceDate": "2026.12.15",
+      "url": "https://go.dev/blog/llm-era",
       "tags": [
-        "Linux",
-        "Apple硬件"
+        "Go语言",
+        "开发者社区",
+        "云原生"
       ],
-      "summary": "Gravity Linux发布M4 Mac专属版本，引入Vulkan 1.4图形接口支持，提升图形性能；M5 Mac版本开发进程已进入最后阶段，即将发布。",
+      "summary": "Go官方博客探讨了大模型时代下Go语言的生态发展与社区贡献趋势，展现其在云原生领域的持续活力。",
       "highlights": [
-        "Vulkan 1.4接口",
-        "M4专属优化",
-        "M5即将发布"
+        "分析LLM对Go生态影响",
+        "社区贡献现状回顾"
       ],
-      "readingNote": "图形接口升级带来性能提升，苹果芯片生态持续活跃。",
-      "verifiedAt": "2026.12.14",
+      "readingNote": "Go在AI浪潮中展现出稳健的生存能力。",
+      "verifiedAt": "2026.12.16",
       "verificationUrls": [
-        "https://gravitylinux.org/blog/m4-release/"
+        "https://go.dev/blog/llm-era"
       ]
     },
     {
-      "id": "20261214-ai-03",
+      "id": "20261216-ai-03",
       "category": "ai",
-      "title": "新服务器首次部署运行",
-      "originalTitle": "First steps on a new server",
-      "source": "david.alvarezrosa.com",
-      "sourceOrg": "david.alvarezrosa.com",
-      "sourceDate": "2026.12.13",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "title": "ChatGPT功能统一使用限制",
+      "originalTitle": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "source": "help.openai.com",
+      "sourceOrg": "help.openai.com",
+      "sourceDate": "2026.12.16",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "tags": [
-        "服务器",
-        "运维"
+        "ChatGPT",
+        "OpenAI",
+        "订阅管理"
       ],
-      "summary": "David Alvarez Rosa发布博客，记录他在全新服务器上进行的首次部署和初步配置步骤，涉及系统环境搭建。",
+      "summary": "OpenAI宣布ChatGPT、Work和Codex将共享使用配额，旨在简化订阅体验并提升跨工具的使用效率。",
       "highlights": [
-        "服务器部署",
-        "系统配置",
-        "运行记录"
+        "三大功能共享配额",
+        "简化用户使用流程"
       ],
-      "readingNote": "服务器部署的基础实录，对运维有参考价值。",
-      "verifiedAt": "2026.12.14",
+      "readingNote": "配额共享或将提升多工具协同使用率。",
+      "verifiedAt": "2026.12.16",
       "verificationUrls": [
-        "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      ]
+    },
+    {
+      "id": "20261216-game-01",
+      "category": "game",
+      "title": "Garry新作s&box改免费 称发布时机最差",
+      "originalTitle": "'We probably made an easy and fun-to-use game engine at the worst time in human history': Garry's Mod successor s&box goes free-to-play",
+      "source": "pcgamer.com",
+      "sourceOrg": "pcgamer.com",
+      "sourceDate": "2026.12.16",
+      "url": "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/",
+      "tags": [
+        "游戏",
+        "免费游戏",
+        "引擎"
+      ],
+      "summary": "Facepunch工作室创始人Nemotron表示，游戏开发环境已大变。s&box原本付费，现转免费以适应当前市场，旨在吸引更多玩家体验这款Garry's Mod继任者。",
+      "highlights": [
+        "引擎易上手但发布时机艰难",
+        "s&box转为免费模式以求生存"
+      ],
+      "readingNote": "开发者自嘲时机糟糕，转免费是求生之计，体现了当下游戏市场的严峻竞争。",
+      "verifiedAt": "2026.12.16",
+      "verificationUrls": [
+        "https://www.pcgamer.com/software/platforms/we-probably-made-an-easy-and-fun-to-use-game-engine-at-the-worst-time-in-human-history-garrys-mod-successor-s-and-box-goes-free-to-play/"
+      ]
+    },
+    {
+      "id": "20261216-game-02",
+      "category": "game",
+      "title": "潜水艇续作策划备好故事备选方案",
+      "originalTitle": "Subnautica 2 creative director reveals he had a contingency plan for its story if the early access launch went badly: 'If someone told me I had to end the game ",
+      "source": "pcgamer.com",
+      "sourceOrg": "pcgamer.com",
+      "sourceDate": "2026.12.16",
+      "url": "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do/",
+      "tags": [
+        "游戏",
+        "续作",
+        "开发"
+      ],
+      "summary": "Subnautica 2创意总监透露，若早期体验发布不利，有备用结局方案。他表示总会准备A、B、C三种战斗计划，以应对不同的发布情况和时间压力。",
+      "highlights": [
+        "有B计划应对早期体验风险",
+        "总是准备三套不同方案"
+      ],
+      "readingNote": "游戏开发中风险控制很重要，备选方案能让团队更从容应对各种情况。",
+      "verifiedAt": "2026.12.16",
+      "verificationUrls": [
+        "https://www.pcgamer.com/games/survival-crafting/subnautica-2-creative-director-reveals-he-had-a-contingency-plan-for-its-story-if-the-early-access-launch-went-badly-if-someone-told-me-i-had-to-end-the-game-in-6-months-heres-what-i-would-do/"
+      ]
+    },
+    {
+      "id": "20261216-game-03",
+      "category": "game",
+      "title": "Rockstar员工纠纷庭审结果备受关注",
+      "originalTitle": "The Rockstar employment tribunal: when might we hear a verdict, what happens next, and what could its outcomes mean?",
+      "source": "eurogamer.net",
+      "sourceOrg": "eurogamer.net",
+      "sourceDate": "2026.12.15",
+      "url": "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes",
+      "tags": [
+        "游戏",
+        "工作环境",
+        "法律"
+      ],
+      "summary": "距离Grand Theft Auto 6制造商Rockstar突然解雇34名员工一周年，正在进行的雇佣法庭审判备受业界关注。此前31名员工被带离苏格兰总部，案件结果可能重塑工作室雇佣政策。",
+      "highlights": [
+        "GTA 6制造商卷入纠纷",
+        "超三十名员工被突然解雇"
+      ],
+      "readingNote": "员工权益与工作室管理的博弈，结果将对行业产生深远影响。",
+      "verifiedAt": "2026.12.16",
+      "verificationUrls": [
+        "https://www.eurogamer.net/rockstar-tribunal-fired-gta-6-employees-iwgb-verdict-possible-outcomes"
       ]
     },
     {
@@ -154,81 +229,6 @@
       "verifiedAt": "2026.12.14",
       "verificationUrls": [
         "https://variety.com/2026/film/box-office/avengers-doomsday-dune-3-advance-sales-amc-theatres-1236973614/"
-      ]
-    },
-    {
-      "id": "20261214-game-01",
-      "category": "game",
-      "title": "Pragmata 初期构建太粗糙 卡普空 QA 团队索回浪费时间",
-      "originalTitle": "Pragmata's early builds were so rough that Capcom's QA team asked for 'that development time back' because it had been wasted",
-      "source": "pcgamer.com",
-      "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.14",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/pragmatas-early-builds-were-so-rough-that-capcoms-qa-team-asked-for-that-development-time-back-because-it-had-been-wasted/",
-      "tags": [
-        "Pragmata",
-        "Capcom",
-        "游戏开发"
-      ],
-      "summary": "Capcom QA 成员坦言会给出诚实反馈，Pragmata 的早期版本问题突出，导致团队认为之前的开发时间被浪费。这暴露了游戏早期制作过程的困难。",
-      "highlights": [
-        "QA 团队要求索回浪费的开发时间",
-        "早期构建存在严重问题"
-      ],
-      "readingNote": "QA 团队的严格要求往往是游戏品质的重要保障",
-      "verifiedAt": "2026.12.14",
-      "verificationUrls": [
-        "https://www.pcgamer.com/games/third-person-shooter/pragmatas-early-builds-were-so-rough-that-capcoms-qa-team-asked-for-that-development-time-back-because-it-had-been-wasted/"
-      ]
-    },
-    {
-      "id": "20261214-game-02",
-      "category": "game",
-      "title": "给游戏桌装轮子的微调带来巨大改善",
-      "originalTitle": "I installed wheels on my gaming desk and this tiny upgrade has made a huge difference",
-      "source": "pcgamer.com",
-      "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.14",
-      "url": "https://www.pcgamer.com/hardware/gaming-desks/i-installed-wheels-on-my-gaming-desk-and-this-tiny-upgrade-has-made-a-huge-difference/",
-      "tags": [
-        "游戏桌",
-        "Secretlab",
-        "硬件改装"
-      ],
-      "summary": "作者在游戏桌上安装了 Secretlab Magnus 的万向轮，这项不起眼的改动极大提升了移动便利性。测试后发现 casters（万向轮）是最值得推荐的配件。",
-      "highlights": [
-        "安装万向轮提升移动性",
-        "Secretlab Magnus 系列配件测评"
-      ],
-      "readingNote": "小小的物理改动往往能带来最大的使用体验提升",
-      "verifiedAt": "2026.12.14",
-      "verificationUrls": [
-        "https://www.pcgamer.com/hardware/gaming-desks/i-installed-wheels-on-my-gaming-desk-and-this-tiny-upgrade-has-made-a-huge-difference/"
-      ]
-    },
-    {
-      "id": "20261214-game-03",
-      "category": "game",
-      "title": "团队未决定 Nioh 4 是否制作",
-      "originalTitle": "Are we going to get Nioh 4? \"Nothing has been decided yet\", says Team Ninja, but the studio would \"like to create a Nioh with a fresh perspective\"",
-      "source": "eurogamer.net",
-      "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.14",
-      "url": "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja",
-      "tags": [
-        "Nioh",
-        "Team Ninja",
-        "系列展望"
-      ],
-      "summary": "Team Ninja 表示关于 Nioh 4 尚无决定，但工作室希望能以全新视角重新打造 Nioh 系列。这为粉丝带来了期待与未知并存的局面。",
-      "highlights": [
-        "Nioh 4 尚未获批",
-        "团队希望带来全新视角"
-      ],
-      "readingNote": "粉丝期待的系列未来走向成谜",
-      "verifiedAt": "2026.12.14",
-      "verificationUrls": [
-        "https://www.eurogamer.net/nioh-4-interview-fresh-perspective-team-ninja"
       ]
     }
   ]
