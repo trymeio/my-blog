@@ -1,7 +1,239 @@
 {
   "windowDays": 90,
-  "asOfDate": "2026.12.16",
+  "asOfDate": "2026.12.17",
   "issues": [
+    {
+      "edition": {
+        "date": "2026.12.16",
+        "weekday": "周三",
+        "label": "米米的AI日报",
+        "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+      },
+      "items": [
+        {
+          "id": "20261216-ai-01",
+          "category": "ai",
+          "title": "呼吁国会保护开源与开放重量AI",
+          "originalTitle": "We call upon Congress to protect open source and open-weight A.I.",
+          "source": "openintelligence.foundation",
+          "sourceOrg": "openintelligence.foundation",
+          "sourceDate": "2026.12.16",
+          "url": "https://openintelligence.foundation/protect-open-models/",
+          "tags": [
+            "AI政策",
+            "开源技术"
+          ],
+          "summary": "该组织致信国会，主张保护开源AI模型不被不当限制，确保技术透明与可访问性，防止大型企业垄断核心技术。",
+          "highlights": [
+            "维护开源AI生态健康",
+            "防止技术被大规模垄断"
+          ],
+          "readingNote": "开源是AI创新的基石，保护它关乎技术的未来走向。",
+          "verifiedAt": "2026.12.16",
+          "verificationUrls": [
+            "https://openintelligence.foundation/protect-open-models/"
+          ]
+        },
+        {
+          "id": "20261216-ai-02",
+          "category": "ai",
+          "title": "Gemini决策二：模型更新与路线图",
+          "originalTitle": "Gemini Decision 2",
+          "source": "blog.google",
+          "sourceOrg": "blog.google",
+          "sourceDate": "2026.12.16",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "tags": [
+            "Gemini",
+            "谷歌AI"
+          ],
+          "summary": "谷歌发布Gemini模型的最新决策与发展路线图，重点介绍新功能、性能提升以及对开发者的支持计划。",
+          "highlights": [
+            "发布最新模型决策",
+            "明确技术路线图方向"
+          ],
+          "readingNote": "谷歌持续推进Gemini生态，开发者值得关注新功能。",
+          "verifiedAt": "2026.12.16",
+          "verificationUrls": [
+            "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+          ]
+        },
+        {
+          "id": "20261216-ai-03",
+          "category": "ai",
+          "title": "LLM时代的Go语言贡献与实践",
+          "originalTitle": "Go Contributions in the LLM Era",
+          "source": "go.dev",
+          "sourceOrg": "go.dev",
+          "sourceDate": "2026.12.15",
+          "url": "https://go.dev/blog/llm-era",
+          "tags": [
+            "Go语言",
+            "AI编程"
+          ],
+          "summary": "Go官方博客探讨大语言模型时代下Go语言的应用趋势，分享如何利用AI工具提升开发效率与代码质量。",
+          "highlights": [
+            "Go语言LLM实践指南",
+            "提升开发效率的方法"
+          ],
+          "readingNote": "Go语言在AI辅助开发中展现新活力，值得尝试。",
+          "verifiedAt": "2026.12.16",
+          "verificationUrls": [
+            "https://go.dev/blog/llm-era"
+          ]
+        },
+        {
+          "id": "20261216-hero-01",
+          "category": "hero",
+          "title": "《复仇者联盟：末日》烂番茄评分创 franchise 新低",
+          "originalTitle": "Avengers: Doomsday's Rotten Tomatoes Score Sets A Disappointing Franchise Record",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.16",
+          "url": "https://www.slashfilm.com/2347441/avengers-doomsday-rotten-tomatoes-score/",
+          "tags": [
+            "漫威",
+            "影评",
+            "电影资讯"
+          ],
+          "summary": "外媒收集了《复仇者联盟：末日》的影评，该片在番茄新鲜度上表现低迷，成为该系列评分最差之作，引发观众热议。",
+          "highlights": [
+            "烂番茄新低记录",
+            "观众反响两极分化"
+          ],
+          "readingNote": "评分低迷或难免争议，但多元宇宙设定仍吸引硬核粉丝关注。",
+          "verifiedAt": "2026.12.16",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2347441/avengers-doomsday-rotten-tomatoes-score/"
+          ]
+        },
+        {
+          "id": "20261216-hero-02",
+          "category": "hero",
+          "title": "《复仇者联盟：末日》是否有彩蛋？免剧透指南",
+          "originalTitle": "Does Avengers: Doomsday Have A Post-Credits Scene? A Spoiler-Free Guide",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.16",
+          "url": "https://www.slashfilm.com/2346667/avengers-doomsday-post-credits-scene-guide/",
+          "tags": [
+            "漫威",
+            "观影指南",
+            "彩蛋"
+          ],
+          "summary": "了解《复仇者联盟：末日》是否延续漫威传统的彩蛋机制，本文提供免剧透解读，帮助观众在观影前避免关键情节泄露。",
+          "highlights": [
+            "彩蛋情况解析",
+            "免剧透观影建议"
+          ],
+          "readingNote": "好奇心驱动下，观众期待是否有惊喜彩蛋相伴。",
+          "verifiedAt": "2026.12.16",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2346667/avengers-doomsday-post-credits-scene-guide/"
+          ]
+        },
+        {
+          "id": "20261216-hero-03",
+          "category": "hero",
+          "title": "《复仇者联盟：末日》评测：末日带来MCU多元宇宙新疗法",
+          "originalTitle": "Avengers: Doomsday Review &#8211; Doom Brings Multiversal Cure to MCU",
+          "source": "denofgeek.com",
+          "sourceOrg": "denofgeek.com",
+          "sourceDate": "2026.12.16",
+          "url": "https://www.denofgeek.com/movies/avengers-doomsday-review-doom-brings-multiversal-cure-mcu/",
+          "tags": [
+            "漫威",
+            "影评",
+            "多元宇宙"
+          ],
+          "summary": "作为漫威18年历史中最大的作品，该片不仅是电影，更是好莱坞自身的陈述。评测探讨了其在多元宇宙框架下的叙事意义。",
+          "highlights": [
+            "多元宇宙叙事",
+            "MCU新篇章开启"
+          ],
+          "readingNote": "漫威式的大片盛宴，或将重新定义电影的边界。",
+          "verifiedAt": "2026.12.16",
+          "verificationUrls": [
+            "https://www.denofgeek.com/movies/avengers-doomsday-review-doom-brings-multiversal-cure-mcu/"
+          ]
+        },
+        {
+          "id": "20261216-game-01",
+          "category": "game",
+          "title": "Steam回归功能：以空闲与增量游戏时长羞辱玩家",
+          "originalTitle": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.16",
+          "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
+          "tags": [
+            "Steam",
+            "游戏平台",
+            "空闲游戏"
+          ],
+          "summary": "Steam平台重新推出回放功能，旨在统计玩家在空闲和增量类游戏上的游玩时长。编辑自测发现，即使后台运行《Spirit City: Lofi Sessions》也被视作有效游玩时间，引发对‘高效生产力’与‘沉迷游戏’界限的思考。",
+          "highlights": [
+            "平台回归统计空闲游戏时长",
+            "后台运行游戏亦计入时长"
+          ],
+          "readingNote": "看似监控实则调侃，游戏时间统计的新玩法值得关注。",
+          "verifiedAt": "2026.12.16",
+          "verificationUrls": [
+            "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/"
+          ]
+        },
+        {
+          "id": "20261216-game-02",
+          "category": "game",
+          "title": "1047工作室：分裂门2走错路 调整方向新项目",
+          "originalTitle": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where th",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.16",
+          "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
+          "tags": [
+            "Splitgate",
+            "1047 Games",
+            "FPS"
+          ],
+          "summary": "Splitgate工作室1047 Games坦言曾考虑关闭公司。Splitgate 2的推出与‘让FPS再次伟大’帽子引发争议，现任命具匹配功能，并正原型化跨类型新作。工作室反思后决定调整方向，未来将如何重振旗鼓值得期待。",
+          "highlights": [
+            "曾考虑关闭公司",
+            "重新引入匹配功能"
+          ],
+          "readingNote": "工作室危机公开，行业内的生存之路值得借鉴。",
+          "verifiedAt": "2026.12.16",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/"
+          ]
+        },
+        {
+          "id": "20261216-game-03",
+          "category": "game",
+          "title": "GTA6冲击下CDPR confident推出巫师4",
+          "originalTitle": "Between the recording-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.16",
+          "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
+          "tags": [
+            "GTA 6",
+            "CD Projekt",
+            "巫师4"
+          ],
+          "summary": "随着GTA 6横扫The Game Awards 2026，单玩游戏需求依然旺盛。CD Projekt Red表示，在Grand Theft Auto 6获奖主导的背景下，凭借单玩游戏的持久魅力，对《巫师4》充满信心。",
+          "highlights": [
+            "The Game Awards 2026见证单玩热潮",
+            "CDPR对巫师4信心十足"
+          ],
+          "readingNote": "巨作林立下，单机游戏的生命力依然强劲。",
+          "verifiedAt": "2026.12.16",
+          "verificationUrls": [
+            "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact"
+          ]
+        }
+      ]
+    },
     {
       "edition": {
         "date": "2026.12.14",

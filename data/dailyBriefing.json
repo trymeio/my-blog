@@ -1,231 +1,237 @@
 {
   "edition": {
-    "date": "2026.12.16",
-    "weekday": "周三",
+    "date": "2026.12.17",
+    "weekday": "周四",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261216-ai-01",
+      "id": "20261217-ai-01",
       "category": "ai",
-      "title": "呼吁国会保护开源与开放重量AI",
-      "originalTitle": "We call upon Congress to protect open source and open-weight A.I.",
-      "source": "openintelligence.foundation",
-      "sourceOrg": "openintelligence.foundation",
-      "sourceDate": "2026.12.16",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "tags": [
-        "AI政策",
-        "开源技术"
-      ],
-      "summary": "该组织致信国会，主张保护开源AI模型不被不当限制，确保技术透明与可访问性，防止大型企业垄断核心技术。",
-      "highlights": [
-        "维护开源AI生态健康",
-        "防止技术被大规模垄断"
-      ],
-      "readingNote": "开源是AI创新的基石，保护它关乎技术的未来走向。",
-      "verifiedAt": "2026.12.16",
-      "verificationUrls": [
-        "https://openintelligence.foundation/protect-open-models/"
-      ]
-    },
-    {
-      "id": "20261216-ai-02",
-      "category": "ai",
-      "title": "Gemini决策二：模型更新与路线图",
-      "originalTitle": "Gemini Decision 2",
+      "title": "谷歌发布Gemini Titanium模型",
+      "originalTitle": "Gemini Titanium",
       "source": "blog.google",
       "sourceOrg": "blog.google",
-      "sourceDate": "2026.12.16",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "sourceDate": "2026.12.17",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "tags": [
-        "Gemini",
-        "谷歌AI"
+        "AI模型",
+        "网络安全",
+        "谷歌"
       ],
-      "summary": "谷歌发布Gemini模型的最新决策与发展路线图，重点介绍新功能、性能提升以及对开发者的支持计划。",
+      "summary": "谷歌推出新模型Gemini Titanium，专注于前沿网络安全研究与防御能力，展示AI在网络防御领域的最新进展。",
       "highlights": [
-        "发布最新模型决策",
-        "明确技术路线图方向"
+        "聚焦前沿网络防御研究",
+        "展示AI安全防护新能力"
       ],
-      "readingNote": "谷歌持续推进Gemini生态，开发者值得关注新功能。",
-      "verifiedAt": "2026.12.16",
+      "readingNote": "AI在网络安全领域的应用正加速，防御对抗双方竞争愈发激烈。",
+      "verifiedAt": "2026.12.17",
       "verificationUrls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
       ]
     },
     {
-      "id": "20261216-ai-03",
+      "id": "20261217-ai-02",
       "category": "ai",
-      "title": "LLM时代的Go语言贡献与实践",
-      "originalTitle": "Go Contributions in the LLM Era",
-      "source": "go.dev",
-      "sourceOrg": "go.dev",
-      "sourceDate": "2026.12.15",
-      "url": "https://go.dev/blog/llm-era",
+      "title": "开源替代OpenAI Skydive项目",
+      "originalTitle": "Opensky – Open-source alternative to OpenAI Skydive",
+      "source": "github.com",
+      "sourceOrg": "github.com",
+      "sourceDate": "2026.12.16",
+      "url": "https://github.com/saadkamal/opensky",
       "tags": [
-        "Go语言",
-        "AI编程"
+        "开源项目",
+        "航空航天",
+        "GitHub"
       ],
-      "summary": "Go官方博客探讨大语言模型时代下Go语言的应用趋势，分享如何利用AI工具提升开发效率与代码质量。",
+      "summary": "GitHub上线OpenSky项目，旨在提供OpenAI Skydive的开源替代方案，满足开发者对可定制航空航天模型的需求。",
       "highlights": [
-        "Go语言LLM实践指南",
-        "提升开发效率的方法"
+        "提供Skydive开源替代",
+        "满足航空航天模型定制需求"
       ],
-      "readingNote": "Go语言在AI辅助开发中展现新活力，值得尝试。",
-      "verifiedAt": "2026.12.16",
+      "readingNote": "开源社区持续丰富AI工具选项，促进技术生态多样化发展。",
+      "verifiedAt": "2026.12.17",
       "verificationUrls": [
-        "https://go.dev/blog/llm-era"
+        "https://github.com/saadkamal/opensky"
       ]
     },
     {
-      "id": "20261216-hero-01",
+      "id": "20261217-ai-03",
+      "category": "ai",
+      "title": "Allstate持续遭AI工具攻击",
+      "originalTitle": "Allstate has been attacked almost continuously by AI tools",
+      "source": "allstate.com",
+      "sourceOrg": "allstate.com",
+      "sourceDate": "2026.12.17",
+      "url": "https://www.allstate.com/serviceupdate",
+      "tags": [
+        "网络安全",
+        "企业攻击",
+        "AI威胁"
+      ],
+      "summary": "保险巨头Allstate确认近期持续遭受AI工具自动化攻击，凸显企业面临的日益严峻的网络安全威胁。",
+      "highlights": [
+        "确认持续AI攻击",
+        "暴露企业网络安全挑战"
+      ],
+      "readingNote": "企业AI安全防护已成为当务之急，技术防御与管理并重。",
+      "verifiedAt": "2026.12.17",
+      "verificationUrls": [
+        "https://www.allstate.com/serviceupdate"
+      ]
+    },
+    {
+      "id": "20261217-hero-01",
       "category": "hero",
-      "title": "《复仇者联盟：末日》烂番茄评分创 franchise 新低",
-      "originalTitle": "Avengers: Doomsday's Rotten Tomatoes Score Sets A Disappointing Franchise Record",
+      "title": "漫威确认不看《复仇者联盟：黎明》IMAX版将漏看彩蛋",
+      "originalTitle": "Avengers: Doomsday's Exclusive Post-Credits Scene Is A Staggering Betrayal",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.16",
-      "url": "https://www.slashfilm.com/2347441/avengers-doomsday-rotten-tomatoes-score/",
+      "sourceDate": "2026.12.17",
+      "url": "https://www.slashfilm.com/2348703/avengers-doomsday-exclusive-post-credits-scene-staggering-betrayal/",
       "tags": [
         "漫威",
-        "影评",
-        "电影资讯"
+        "电影资讯",
+        "IMAX"
       ],
-      "summary": "外媒收集了《复仇者联盟：末日》的影评，该片在番茄新鲜度上表现低迷，成为该系列评分最差之作，引发观众热议。",
+      "summary": "迪士尼确认，未购买《复仇者联盟：黎明》IMAX专属‘无限视界’票的观众，将无法在影院看到电影的彩蛋片段。",
       "highlights": [
-        "烂番茄新低记录",
-        "观众反响两极分化"
+        "票价分级影响观看彩蛋",
+        "引发观众对内容完整性的质疑"
       ],
-      "readingNote": "评分低迷或难免争议，但多元宇宙设定仍吸引硬核粉丝关注。",
-      "verifiedAt": "2026.12.16",
+      "readingNote": "彩蛋作为观影动力，其被‘分层’锁定颇具争议。",
+      "verifiedAt": "2026.12.17",
       "verificationUrls": [
-        "https://www.slashfilm.com/2347441/avengers-doomsday-rotten-tomatoes-score/"
+        "https://www.slashfilm.com/2348703/avengers-doomsday-exclusive-post-credits-scene-staggering-betrayal/"
       ]
     },
     {
-      "id": "20261216-hero-02",
+      "id": "20261217-hero-02",
       "category": "hero",
-      "title": "《复仇者联盟：末日》是否有彩蛋？免剧透指南",
-      "originalTitle": "Does Avengers: Doomsday Have A Post-Credits Scene? A Spoiler-Free Guide",
+      "title": "漫威暗黑大战已具备一大优势胜过《复仇者联盟：黎明》",
+      "originalTitle": "Marvel's Secret Wars Already Has One Big Advantage Over Avengers: Doomsday",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.16",
-      "url": "https://www.slashfilm.com/2346667/avengers-doomsday-post-credits-scene-guide/",
+      "sourceDate": "2026.12.17",
+      "url": "https://www.slashfilm.com/2348481/marvels-avengers-secret-wars-movie-advantage-over-doomsday-imax/",
       "tags": [
         "漫威",
-        "观影指南",
-        "彩蛋"
+        "电影资讯",
+        "策略分析"
       ],
-      "summary": "了解《复仇者联盟：末日》是否延续漫威传统的彩蛋机制，本文提供免剧透解读，帮助观众在观影前避免关键情节泄露。",
+      "summary": "虽然《复仇者联盟：黎明》备受关注，但漫威此前的战略布局已让明年的《秘密战争》在阵容筹备上具备先天优势。",
       "highlights": [
-        "彩蛋情况解析",
-        "免剧透观影建议"
+        "Secret Wars阵容预先布局",
+        "Doomsday成为过渡性作品"
       ],
-      "readingNote": "好奇心驱动下，观众期待是否有惊喜彩蛋相伴。",
-      "verifiedAt": "2026.12.16",
+      "readingNote": "看似竞争实则互为垫脚石，漫威的宇宙规划愈发清晰。",
+      "verifiedAt": "2026.12.17",
       "verificationUrls": [
-        "https://www.slashfilm.com/2346667/avengers-doomsday-post-credits-scene-guide/"
+        "https://www.slashfilm.com/2348481/marvels-avengers-secret-wars-movie-advantage-over-doomsday-imax/"
       ]
     },
     {
-      "id": "20261216-hero-03",
+      "id": "20261217-hero-03",
       "category": "hero",
-      "title": "《复仇者联盟：末日》评测：末日带来MCU多元宇宙新疗法",
-      "originalTitle": "Avengers: Doomsday Review &#8211; Doom Brings Multiversal Cure to MCU",
+      "title": "Den of Geek举办Micronauts及Marvel电子现场拍卖",
+      "originalTitle": "Den of Geek Celebrates Micronauts and Marvel With eBay Live Auction",
       "source": "denofgeek.com",
       "sourceOrg": "denofgeek.com",
-      "sourceDate": "2026.12.16",
-      "url": "https://www.denofgeek.com/movies/avengers-doomsday-review-doom-brings-multiversal-cure-mcu/",
+      "sourceDate": "2026.12.17",
+      "url": "https://www.denofgeek.com/culture/den-of-geek-celebrates-micronauts-marvel-ebay-live-auction/",
       "tags": [
         "漫威",
-        "影评",
-        "多元宇宙"
+        "收藏拍卖",
+        "影迷活动"
       ],
-      "summary": "作为漫威18年历史中最大的作品，该片不仅是电影，更是好莱坞自身的陈述。评测探讨了其在多元宇宙框架下的叙事意义。",
+      "summary": "本周末，粉丝们将涌向《复仇者联盟：黎明》，期待见证罗伯特·唐尼饰演的博士多克与前合作伙伴的对决，并捕捉深度彩蛋。同步举行的Micronauts及Marvel电子现场拍卖也备受期待。",
       "highlights": [
-        "多元宇宙叙事",
-        "MCU新篇章开启"
+        "罗伯特·唐尼回归博士多克",
+        "深度彩蛋与Micronauts联动"
       ],
-      "readingNote": "漫威式的大片盛宴，或将重新定义电影的边界。",
-      "verifiedAt": "2026.12.16",
+      "readingNote": "影展与拍卖结合，为粉丝提供了实物与影像的双重福利。",
+      "verifiedAt": "2026.12.17",
       "verificationUrls": [
-        "https://www.denofgeek.com/movies/avengers-doomsday-review-doom-brings-multiversal-cure-mcu/"
+        "https://www.denofgeek.com/culture/den-of-geek-celebrates-micronauts-marvel-ebay-live-auction/"
       ]
     },
     {
-      "id": "20261216-game-01",
+      "id": "20261217-game-01",
       "category": "game",
-      "title": "Steam回归功能：以空闲与增量游戏时长羞辱玩家",
-      "originalTitle": "Steam Replay returns to shame us with the number of hours we spent in idle and incremental games",
+      "title": "前Mass Effect开发团队新作太空RPG Exodus 介绍",
+      "originalTitle": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.16",
-      "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/",
+      "sourceDate": "2026.12.17",
+      "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
       "tags": [
-        "Steam",
-        "游戏平台",
-        "空闲游戏"
+        "RPG",
+        "太空",
+        "pcgamer"
       ],
-      "summary": "Steam平台重新推出回放功能，旨在统计玩家在空闲和增量类游戏上的游玩时长。编辑自测发现，即使后台运行《Spirit City: Lofi Sessions》也被视作有效游玩时间，引发对‘高效生产力’与‘沉迷游戏’界限的思考。",
+      "summary": "pcgamer.com带来关于Exodus的全面介绍。这款太空RPG融合太空剧情、麦康纳格利的参与以及浪漫邂逅元素，是前Mass Effect团队的最新力作。",
       "highlights": [
-        "平台回归统计空闲游戏时长",
-        "后台运行游戏亦计入时长"
+        "前Mass Effect团队打造",
+        "太空RPG题材",
+        "包含浪漫情节"
       ],
-      "readingNote": "看似监控实则调侃，游戏时间统计的新玩法值得关注。",
-      "verifiedAt": "2026.12.16",
+      "readingNote": "前Bioware团队新作，期待值不低，值得关注其创新点与剧本质量。",
+      "verifiedAt": "2026.12.17",
       "verificationUrls": [
-        "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/"
+        "https://www.pcgamer.com/games/rpg/exodus-guide/"
       ]
     },
     {
-      "id": "20261216-game-02",
+      "id": "20261217-game-02",
       "category": "game",
-      "title": "1047工作室：分裂门2走错路 调整方向新项目",
-      "originalTitle": "'We seriously considered shutting the company down': 1047 Games founders lay out what went wrong with Splitgate 2, that 'Make FPS Great Again' hat, and where th",
+      "title": "Wow永恒版玩家发现精灵发型中隐藏 dwarf lips",
+      "originalTitle": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.16",
-      "url": "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/",
+      "sourceDate": "2026.12.17",
+      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
       "tags": [
-        "Splitgate",
-        "1047 Games",
-        "FPS"
+        "Wow",
+        "永恒版",
+        "玩家发现"
       ],
-      "summary": "Splitgate工作室1047 Games坦言曾考虑关闭公司。Splitgate 2的推出与‘让FPS再次伟大’帽子引发争议，现任命具匹配功能，并正原型化跨类型新作。工作室反思后决定调整方向，未来将如何重振旗鼓值得期待。",
+      "summary": "pcgamer.com报道一位永恒版玩家在精灵发型中发现类似 dwarf 的纹理，引发玩家哗然。这看似微小的纹理细节在游戏社区内快速传播并讨论。",
       "highlights": [
-        "曾考虑关闭公司",
-        "重新引入匹配功能"
+        "隐藏纹理发现",
+        "精灵发型争议",
+        "玩家社区讨论"
       ],
-      "readingNote": "工作室危机公开，行业内的生存之路值得借鉴。",
-      "verifiedAt": "2026.12.16",
+      "readingNote": "游戏细节之丰富令人惊叹，这类发现增加了游戏的趣味性与探索乐趣。",
+      "verifiedAt": "2026.12.17",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/fps/we-seriously-considered-shutting-the-company-down-1047-games-founders-lay-out-what-went-wrong-with-splitgate-2-that-make-fps-great-again-hat-and-where-they-go-from-here/"
+        "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/"
       ]
     },
     {
-      "id": "20261216-game-03",
+      "id": "20261217-game-03",
       "category": "game",
-      "title": "GTA6冲击下CDPR confident推出巫师4",
-      "originalTitle": "Between the recording-breaking launch of GTA 6 and a renewed love for single-player, CD Projekt Red feels confident in The Witcher 4",
+      "title": "Bungie宣布Marathon明年推出免费入门版",
+      "originalTitle": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.16",
-      "url": "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact",
+      "sourceDate": "2026.12.17",
+      "url": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
       "tags": [
-        "GTA 6",
-        "CD Projekt",
-        "巫师4"
+        "Marathon",
+        "Bungie",
+        "免费游戏"
       ],
-      "summary": "随着GTA 6横扫The Game Awards 2026，单玩游戏需求依然旺盛。CD Projekt Red表示，在Grand Theft Auto 6获奖主导的背景下，凭借单玩游戏的持久魅力，对《巫师4》充满信心。",
+      "summary": "eurogamer.net报道Bungie将推出Marathon的免费入门版，旨在作为新玩家的‘易入点’，帮助这款目前表现挣扎的提取式射击游戏获得第二春。",
       "highlights": [
-        "The Game Awards 2026见证单玩热潮",
-        "CDPR对巫师4信心十足"
+        "免费入门版",
+        "明年推出",
+        "Bungie策略调整"
       ],
-      "readingNote": "巨作林立下，单机游戏的生命力依然强劲。",
-      "verifiedAt": "2026.12.16",
+      "readingNote": "免费版是否能扩大玩家基数，有待市场验证，但对新玩家极具吸引力。",
+      "verifiedAt": "2026.12.17",
       "verificationUrls": [
-        "https://www.eurogamer.net/the-witcher-4-grand-theft-auto-6-impact"
+        "https://www.eurogamer.net/marathon-free-starter-edition-reveal"
       ]
     }
   ]
