@@ -1,7 +1,245 @@
 {
   "windowDays": 90,
-  "asOfDate": "2026.12.17",
+  "asOfDate": "2026.12.18",
   "issues": [
+    {
+      "edition": {
+        "date": "2026.12.17",
+        "weekday": "周四",
+        "label": "米米的AI日报",
+        "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+      },
+      "items": [
+        {
+          "id": "20261217-ai-01",
+          "category": "ai",
+          "title": "谷歌发布Gemini Titanium模型",
+          "originalTitle": "Gemini Titanium",
+          "source": "blog.google",
+          "sourceOrg": "blog.google",
+          "sourceDate": "2026.12.17",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "tags": [
+            "AI模型",
+            "网络安全",
+            "谷歌"
+          ],
+          "summary": "谷歌推出新模型Gemini Titanium，专注于前沿网络安全研究与防御能力，展示AI在网络防御领域的最新进展。",
+          "highlights": [
+            "聚焦前沿网络防御研究",
+            "展示AI安全防护新能力"
+          ],
+          "readingNote": "AI在网络安全领域的应用正加速，防御对抗双方竞争愈发激烈。",
+          "verifiedAt": "2026.12.17",
+          "verificationUrls": [
+            "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+          ]
+        },
+        {
+          "id": "20261217-ai-02",
+          "category": "ai",
+          "title": "开源替代OpenAI Skydive项目",
+          "originalTitle": "Opensky – Open-source alternative to OpenAI Skydive",
+          "source": "github.com",
+          "sourceOrg": "github.com",
+          "sourceDate": "2026.12.16",
+          "url": "https://github.com/saadkamal/opensky",
+          "tags": [
+            "开源项目",
+            "航空航天",
+            "GitHub"
+          ],
+          "summary": "GitHub上线OpenSky项目，旨在提供OpenAI Skydive的开源替代方案，满足开发者对可定制航空航天模型的需求。",
+          "highlights": [
+            "提供Skydive开源替代",
+            "满足航空航天模型定制需求"
+          ],
+          "readingNote": "开源社区持续丰富AI工具选项，促进技术生态多样化发展。",
+          "verifiedAt": "2026.12.17",
+          "verificationUrls": [
+            "https://github.com/saadkamal/opensky"
+          ]
+        },
+        {
+          "id": "20261217-ai-03",
+          "category": "ai",
+          "title": "Allstate持续遭AI工具攻击",
+          "originalTitle": "Allstate has been attacked almost continuously by AI tools",
+          "source": "allstate.com",
+          "sourceOrg": "allstate.com",
+          "sourceDate": "2026.12.17",
+          "url": "https://www.allstate.com/serviceupdate",
+          "tags": [
+            "网络安全",
+            "企业攻击",
+            "AI威胁"
+          ],
+          "summary": "保险巨头Allstate确认近期持续遭受AI工具自动化攻击，凸显企业面临的日益严峻的网络安全威胁。",
+          "highlights": [
+            "确认持续AI攻击",
+            "暴露企业网络安全挑战"
+          ],
+          "readingNote": "企业AI安全防护已成为当务之急，技术防御与管理并重。",
+          "verifiedAt": "2026.12.17",
+          "verificationUrls": [
+            "https://www.allstate.com/serviceupdate"
+          ]
+        },
+        {
+          "id": "20261217-hero-01",
+          "category": "hero",
+          "title": "漫威确认不看《复仇者联盟：黎明》IMAX版将漏看彩蛋",
+          "originalTitle": "Avengers: Doomsday's Exclusive Post-Credits Scene Is A Staggering Betrayal",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.17",
+          "url": "https://www.slashfilm.com/2348703/avengers-doomsday-exclusive-post-credits-scene-staggering-betrayal/",
+          "tags": [
+            "漫威",
+            "电影资讯",
+            "IMAX"
+          ],
+          "summary": "迪士尼确认，未购买《复仇者联盟：黎明》IMAX专属‘无限视界’票的观众，将无法在影院看到电影的彩蛋片段。",
+          "highlights": [
+            "票价分级影响观看彩蛋",
+            "引发观众对内容完整性的质疑"
+          ],
+          "readingNote": "彩蛋作为观影动力，其被‘分层’锁定颇具争议。",
+          "verifiedAt": "2026.12.17",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2348703/avengers-doomsday-exclusive-post-credits-scene-staggering-betrayal/"
+          ]
+        },
+        {
+          "id": "20261217-hero-02",
+          "category": "hero",
+          "title": "漫威暗黑大战已具备一大优势胜过《复仇者联盟：黎明》",
+          "originalTitle": "Marvel's Secret Wars Already Has One Big Advantage Over Avengers: Doomsday",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.17",
+          "url": "https://www.slashfilm.com/2348481/marvels-avengers-secret-wars-movie-advantage-over-doomsday-imax/",
+          "tags": [
+            "漫威",
+            "电影资讯",
+            "策略分析"
+          ],
+          "summary": "虽然《复仇者联盟：黎明》备受关注，但漫威此前的战略布局已让明年的《秘密战争》在阵容筹备上具备先天优势。",
+          "highlights": [
+            "Secret Wars阵容预先布局",
+            "Doomsday成为过渡性作品"
+          ],
+          "readingNote": "看似竞争实则互为垫脚石，漫威的宇宙规划愈发清晰。",
+          "verifiedAt": "2026.12.17",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2348481/marvels-avengers-secret-wars-movie-advantage-over-doomsday-imax/"
+          ]
+        },
+        {
+          "id": "20261217-hero-03",
+          "category": "hero",
+          "title": "Den of Geek举办Micronauts及Marvel电子现场拍卖",
+          "originalTitle": "Den of Geek Celebrates Micronauts and Marvel With eBay Live Auction",
+          "source": "denofgeek.com",
+          "sourceOrg": "denofgeek.com",
+          "sourceDate": "2026.12.17",
+          "url": "https://www.denofgeek.com/culture/den-of-geek-celebrates-micronauts-marvel-ebay-live-auction/",
+          "tags": [
+            "漫威",
+            "收藏拍卖",
+            "影迷活动"
+          ],
+          "summary": "本周末，粉丝们将涌向《复仇者联盟：黎明》，期待见证罗伯特·唐尼饰演的博士多克与前合作伙伴的对决，并捕捉深度彩蛋。同步举行的Micronauts及Marvel电子现场拍卖也备受期待。",
+          "highlights": [
+            "罗伯特·唐尼回归博士多克",
+            "深度彩蛋与Micronauts联动"
+          ],
+          "readingNote": "影展与拍卖结合，为粉丝提供了实物与影像的双重福利。",
+          "verifiedAt": "2026.12.17",
+          "verificationUrls": [
+            "https://www.denofgeek.com/culture/den-of-geek-celebrates-micronauts-marvel-ebay-live-auction/"
+          ]
+        },
+        {
+          "id": "20261217-game-01",
+          "category": "game",
+          "title": "前Mass Effect开发团队新作太空RPG Exodus 介绍",
+          "originalTitle": "Everything we know about Exodus, the space RPG from former Mass Effect devs",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.17",
+          "url": "https://www.pcgamer.com/games/rpg/exodus-guide/",
+          "tags": [
+            "RPG",
+            "太空",
+            "pcgamer"
+          ],
+          "summary": "pcgamer.com带来关于Exodus的全面介绍。这款太空RPG融合太空剧情、麦康纳格利的参与以及浪漫邂逅元素，是前Mass Effect团队的最新力作。",
+          "highlights": [
+            "前Mass Effect团队打造",
+            "太空RPG题材",
+            "包含浪漫情节"
+          ],
+          "readingNote": "前Bioware团队新作，期待值不低，值得关注其创新点与剧本质量。",
+          "verifiedAt": "2026.12.17",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/rpg/exodus-guide/"
+          ]
+        },
+        {
+          "id": "20261217-game-02",
+          "category": "game",
+          "title": "Wow永恒版玩家发现精灵发型中隐藏 dwarf lips",
+          "originalTitle": "WoW: Forever sleuth discovers 'Dwarf lips' hidden in elf hair texture, horrifying everyone",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.17",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/",
+          "tags": [
+            "Wow",
+            "永恒版",
+            "玩家发现"
+          ],
+          "summary": "pcgamer.com报道一位永恒版玩家在精灵发型中发现类似 dwarf 的纹理，引发玩家哗然。这看似微小的纹理细节在游戏社区内快速传播并讨论。",
+          "highlights": [
+            "隐藏纹理发现",
+            "精灵发型争议",
+            "玩家社区讨论"
+          ],
+          "readingNote": "游戏细节之丰富令人惊叹，这类发现增加了游戏的趣味性与探索乐趣。",
+          "verifiedAt": "2026.12.17",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-sleuth-discovers-dwarf-lips-hidden-in-elf-hair-texture-horrifying-everyone/"
+          ]
+        },
+        {
+          "id": "20261217-game-03",
+          "category": "game",
+          "title": "Bungie宣布Marathon明年推出免费入门版",
+          "originalTitle": "Marathon's Free Starter Edition launches next year and gives players an \"easy entry point,\" Bungie reveals",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.17",
+          "url": "https://www.eurogamer.net/marathon-free-starter-edition-reveal",
+          "tags": [
+            "Marathon",
+            "Bungie",
+            "免费游戏"
+          ],
+          "summary": "eurogamer.net报道Bungie将推出Marathon的免费入门版，旨在作为新玩家的‘易入点’，帮助这款目前表现挣扎的提取式射击游戏获得第二春。",
+          "highlights": [
+            "免费入门版",
+            "明年推出",
+            "Bungie策略调整"
+          ],
+          "readingNote": "免费版是否能扩大玩家基数，有待市场验证，但对新玩家极具吸引力。",
+          "verifiedAt": "2026.12.17",
+          "verificationUrls": [
+            "https://www.eurogamer.net/marathon-free-starter-edition-reveal"
+          ]
+        }
+      ]
+    },
     {
       "edition": {
         "date": "2026.12.16",
