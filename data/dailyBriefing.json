@@ -1,237 +1,222 @@
 {
   "edition": {
-    "date": "2026.12.18",
-    "weekday": "周五",
+    "date": "2026.12.19",
+    "weekday": "周六",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261218-ai-01",
+      "id": "20261219-ai-01",
       "category": "ai",
-      "title": "Anthropic发布 Claude 推测集",
-      "originalTitle": "Claude Conjectures",
-      "source": "anthropic.com",
-      "sourceOrg": "anthropic.com",
-      "sourceDate": "2026.12.18",
-      "url": "https://www.anthropic.com/conjectures",
+      "title": "谷歌推出新模型 Gemini Helium",
+      "originalTitle": "Gemini Helium",
+      "source": "blog.google",
+      "sourceOrg": "blog.google",
+      "sourceDate": "2026.12.19",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
       "tags": [
-        "AI模型",
+        "AI",
+        "谷歌",
+        "模型"
+      ],
+      "summary": "谷歌在博客上介绍了名为 Gemini Helium 的新 AI 模型，旨在提升模型性能与研究能力，具体技术细节在模型与研究板块发布。",
+      "highlights": [
+        "谷歌发布新 AI 模型",
+        "聚焦性能与研究提升"
+      ],
+      "readingNote": "新模型发布标志着 Gemini 系列的持续迭代与创新。",
+      "verifiedAt": "2026.12.19",
+      "verificationUrls": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      ]
+    },
+    {
+      "id": "20261219-ai-02",
+      "category": "ai",
+      "title": "Anthropic 发布 Rattle 编程语言",
+      "originalTitle": "Anthropic's Rattle Language",
+      "source": "github.com",
+      "sourceOrg": "github.com",
+      "sourceDate": "2026.12.19",
+      "url": "https://github.com/anthropics/rattle",
+      "tags": [
         "Anthropic",
-        "创意内容"
+        "编程语言",
+        "GitHub"
       ],
-      "summary": "Anthropic官方网站发布了一个名为「Claude Conjectures」的专栏或项目，内容暂无详细简介，可能涉及AI模型的创意输出或推测性分析。",
+      "summary": "GitHub 上出现 Anthropic 团队开源的 Rattle 编程语言项目，该语言旨在通过新的语法或特性支持 AI 相关的开发需求。",
       "highlights": [
-        "Anthropic官方发布新专栏",
-        "聚焦AI模型创意推测"
+        "Anthropic 开源新语言",
+        "支持 AI 开发需求"
       ],
-      "readingNote": "AI领域的创意探索往往意料之外，值得关注其独特视角。",
-      "verifiedAt": "2026.12.18",
+      "readingNote": "开源语言的发布丰富了 AI 生态中的工具选择。",
+      "verifiedAt": "2026.12.19",
       "verificationUrls": [
-        "https://www.anthropic.com/conjectures"
+        "https://github.com/anthropics/rattle"
       ]
     },
     {
-      "id": "20261218-ai-02",
+      "id": "20261219-ai-03",
       "category": "ai",
-      "title": "Sprites初创公司招聘AI训练工程师",
-      "originalTitle": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-      "source": "workatastartup.com",
-      "sourceOrg": "workatastartup.com",
+      "title": "AI 基准测试的误区与真相",
+      "originalTitle": "Lies, damned lies, and AI benchmarks",
+      "source": "hamel.dev",
+      "sourceOrg": "hamel.dev",
       "sourceDate": "2026.12.18",
-      "url": "https://www.workatastartup.com/jobs/131519",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
       "tags": [
-        "AI人才",
-        "初创公司",
-        "Sprites"
+        "AI",
+        "基准测试",
+        "评估"
       ],
-      "summary": "Y Combinator W22批次的Sprites公司在旧金山招聘AI训练工程师，负责通过人工干预和优化提升AI模型的安全性和有用性。",
+      "summary": "文章探讨了 AI 基准测试中常见的误导性数据与夸大手法，揭示了评估标准背后的真实情况与局限性。",
       "highlights": [
-        "AI训练工程师职位",
-        "旧金山地区招聘"
+        "揭示基准测试误区",
+        "分析评估真实性"
       ],
-      "readingNote": "AI安全与对齐人才依然稀缺，这类职位是行业风向标。",
-      "verifiedAt": "2026.12.18",
+      "readingNote": "在夸大宣传下，保持对测试数据的理性看待。",
+      "verifiedAt": "2026.12.19",
       "verificationUrls": [
-        "https://www.workatastartup.com/jobs/131519"
+        "https://hamel.dev/blog/posts/benchmarks/"
       ]
     },
     {
-      "id": "20261218-ai-03",
-      "category": "ai",
-      "title": "xkcd漫画：互联网好友",
-      "originalTitle": "Internet Friends",
-      "source": "xkcd.com",
-      "sourceOrg": "xkcd.com",
-      "sourceDate": "2026.12.17",
-      "url": "https://xkcd.com/3338/",
-      "tags": [
-        "xkcd",
-        "互联网文化",
-        "漫画"
-      ],
-      "summary": "知名网络漫画xkcd发布最新作品《Internet Friends》，通过幽默的画风探讨社交媒体时代人与人之间的连接与疏离。",
-      "highlights": [
-        "xkcd漫画新作",
-        "探讨网络社交主题"
-      ],
-      "readingNote": "用简笔画勾勒出现代社交的真实写照，深刻又有趣。",
-      "verifiedAt": "2026.12.18",
-      "verificationUrls": [
-        "https://xkcd.com/3338/"
-      ]
-    },
-    {
-      "id": "20261218-hero-01",
+      "id": "20261219-hero-01",
       "category": "hero",
-      "title": "Patrick Stewart教授X在复仇者大战：末日中结局解析",
-      "originalTitle": "What Happens To Patrick Stewart's Professor X In Avengers: Doomsday?",
+      "title": "漫威电影：Doctor Doom 囚禁所有英雄",
+      "originalTitle": "Every Marvel Character Held Captive By Doctor Doom In Avengers: Doomsday",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.18",
-      "url": "https://www.slashfilm.com/2347905/patrick-stewart-professor-x-avengers-doomsday-death-explained/",
-      "tags": [
-        "漫威",
-        "复仇者大战",
-        "Patrick St"
-      ],
-      "summary": "帕特里克·斯图尔特在《复仇者大战：末日》中送别角色，本文解释了他版教授X的命运走向。影迷期待已久的告别演出引发热议。",
+      "sourceDate": "2026.12.19",
+      "url": "https://www.slashfilm.com/2348720/marvel-characters-captive-doctor-doom-avengers-doomsday/",
+      "tags": [],
+      "summary": "文章列举了 Doctor Doom 在《复仇者联盟： Doom's Day》中囚禁的所有漫威角色。这些被囚禁的英雄将面临怎样的黑暗命运？",
       "highlights": [
-        "斯图尔特告别银幕",
-        "教授X命运揭晓"
+        "Doctor Doom 囚禁MCU英雄",
+        "列出全部被捕获角色"
       ],
-      "readingNote": "斯图尔特用真挚演技为教授X画上句号，粉丝感慨万千。",
-      "verifiedAt": "2026.12.18",
+      "readingNote": "Doom 的阴谋已展开，英雄命运堪忧。",
+      "verifiedAt": "2026.12.19",
       "verificationUrls": [
-        "https://www.slashfilm.com/2347905/patrick-stewart-professor-x-avengers-doomsday-death-explained/"
+        "https://www.slashfilm.com/2348720/marvel-characters-captive-doctor-doom-avengers-doomsday/"
       ]
     },
     {
-      "id": "20261218-hero-02",
+      "id": "20261219-hero-02",
       "category": "hero",
-      "title": "复仇者大战：末日如何处理惊奇四侠：初步剧后彩蛋",
-      "originalTitle": "How Avengers: Doomsday Resolves The Fantastic Four: First Steps Post-Credits Scene",
+      "title": "杰克逊不满：Fury 未入囊 Avengers: Doomsday",
+      "originalTitle": "Samuel L. Jackson Isn't Happy About Nick Fury's Avengers: Doomsday Absence",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.18",
-      "url": "https://www.slashfilm.com/2349012/avengers-doomsday-the-fantastic-four-first-steps-post-credits-scene-explained/",
-      "tags": [
-        "惊奇四侠",
-        "复仇者大战",
-        "Doctor Doo"
-      ],
-      "summary": "《惊奇四侠：初步》的剧后彩蛋出现了杜姆博士，本文解析《复仇者大战：末日》是如何回应并延续这一设定的。",
+      "sourceDate": "2026.12.19",
+      "url": "https://www.slashfilm.com/2351150/samuel-l-jackson-nick-fury-avengers-doomsday-absence/",
+      "tags": [],
+      "summary": "Samuel L. Jackson 饰演的 Nick Fury 从漫威电影宇宙出道以来首次被排除在《复仇者联盟：Doomsday》之外，演员表达了不满。",
       "highlights": [
-        "杜姆博士现身",
-        "剧情承接彩蛋"
+        "Samuel L. Jackson 表不满",
+        "Nick Fury 被遗漏 Doomsday"
       ],
-      "readingNote": "彩蛋呼应紧凑，串联起跨宇宙的剧情谜题。",
-      "verifiedAt": "2026.12.18",
+      "readingNote": "Fury 的缺席让粉丝意外，期待后续安排。",
+      "verifiedAt": "2026.12.19",
       "verificationUrls": [
-        "https://www.slashfilm.com/2349012/avengers-doomsday-the-fantastic-four-first-steps-post-credits-scene-explained/"
+        "https://www.slashfilm.com/2351150/samuel-l-jackson-nick-fury-avengers-doomsday-absence/"
       ]
     },
     {
-      "id": "20261218-hero-03",
+      "id": "20261219-hero-03",
       "category": "hero",
-      "title": "复仇者大战：末日终局解析：宇宙命运与Secret Wars走向",
-      "originalTitle": "Avengers: Doomsday Ending Explained &#8211; The Fate of the Multiverse and What’s Next for Secret Wars",
+      "title": "星际穿梭与 Wolverine 癒合因子：真实吗",
+      "originalTitle": "Star Trek&#8217;s Transporters, Wolverine&#8217;s Healing Factor, and More: Does it Fly? Explains it All",
       "source": "denofgeek.com",
       "sourceOrg": "denofgeek.com",
-      "sourceDate": "2026.12.18",
-      "url": "https://www.denofgeek.com/movies/avengers-doomsday-ending-explained-fate-of-multiverse-secret-wars/",
-      "tags": [
-        "漫威",
-        "复仇者大战",
-        "多元宇宙"
-      ],
-      "summary": "本文深度解析《复仇者大战：末日》的大结局，涉及多元宇宙的命运走向以及后续《Secret Wars》的剧情铺垫。",
+      "sourceDate": "2026.12.19",
+      "url": "https://www.denofgeek.com/culture/best-episodes-does-it-fly-podcast/",
+      "tags": [],
+      "summary": "《Does it Fly?》播客测试星际穿梭、 Wolverine 的癒合因子等流行文化概念是否合理，由 astrophysicist Dr. Hakeem Oluseyi 主持。",
       "highlights": [
-        "多元宇宙命运",
-        "Secret Wars铺垫"
+        "测试星际穿梭合理性",
+        "分析 Wolverine 癒合因子"
       ],
-      "readingNote": "大片落幕，宇宙版图重绘，期待后续发展。",
-      "verifiedAt": "2026.12.18",
+      "readingNote": "科普与娱乐结合，有趣又专业。",
+      "verifiedAt": "2026.12.19",
       "verificationUrls": [
-        "https://www.denofgeek.com/movies/avengers-doomsday-ending-explained-fate-of-multiverse-secret-wars/"
+        "https://www.denofgeek.com/culture/best-episodes-does-it-fly-podcast/"
       ]
     },
     {
-      "id": "20261218-game-01",
+      "id": "20261219-game-01",
       "category": "game",
-      "title": "Steam冬季促销：6款被低估的游戏推荐",
-      "originalTitle": "6 underappreciated games to buy in the Steam Winter Sale",
+      "title": "Dean Hall 发布潜水艇管理新作，进行为期九年的 Torpedia 抢先体",
+      "originalTitle": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.18",
-      "url": "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/",
+      "sourceDate": "2026.12.19",
+      "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
+      "tags": [
+        "独立游戏",
+        "抢先体验",
+        "潜水艇"
+      ],
+      "summary": "《Torpedia》正式进行为期九年开发的抢先体验，玩家可指挥潜水艇进行资源管理与生存。同时，该作也是全新游戏平台的首发作品，平台仅两个月历史。",
+      "highlights": [
+        "九年磨一剑，潜水艇管理进抢先体验",
+        "新平台首发作品，生态尚在起步阶段"
+      ],
+      "readingNote": "九年如一日的坚持值得尊重，但新平台的生存之路仍需市场验证。",
+      "verifiedAt": "2026.12.19",
+      "verificationUrls": [
+        "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/"
+      ]
+    },
+    {
+      "id": "20261219-game-02",
+      "category": "game",
+      "title": "Steam 修改规则禁止第三方活动代替 Next Fest",
+      "originalTitle": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to ",
+      "source": "pcgamer.com",
+      "sourceOrg": "pcgamer.com",
+      "sourceDate": "2026.12.19",
+      "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
       "tags": [
         "Steam",
-        "促销",
-        "游戏推荐"
+        "平台规则",
+        "Next Fest"
       ],
-      "summary": "Steam冬季促销期间，编辑推荐六款性价比高或玩法独特的游戏，帮助玩家在海量打折商品中做出选择。",
+      "summary": "因上一届 Next Fest 因「构建审核流程与积压」被取消，Steam 现更新规则，明确禁止第三方活动填补官方活动空缺，旨在避免同类问题再次发生。",
       "highlights": [
-        "挑选被低估佳作",
-        "助力促销购物车",
-        "性价比与独特性并存"
+        "规则调整源自上届 Next Fest 取消原因",
+        "旨在保障活动质量与组织者权益"
       ],
-      "readingNote": "在大作林立中寻找隐藏宝石，是促销购物的乐趣所在。",
-      "verifiedAt": "2026.12.18",
+      "readingNote": "规则收紧或将提升活动可控性，但可能限制部分创意活动的开展。",
+      "verifiedAt": "2026.12.19",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/6-underappreciated-games-to-buy-in-the-steam-winter-sale/"
+        "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/"
       ]
     },
     {
-      "id": "20261218-game-02",
+      "id": "20261219-game-03",
       "category": "game",
-      "title": "帕拉多克员工被强制拥抱AI 或面临问责",
-      "originalTitle": "Paradox employees told to embrace AI or else: 'Be ready to show where AI is part of your work and to explain where it is not'",
-      "source": "pcgamer.com",
-      "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.18",
-      "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/",
-      "tags": [
-        "帕拉多克",
-        "AI",
-        "工作政策"
-      ],
-      "summary": "策略游戏发行商帕拉多克公司内部强制员工使用AI工具，并要求员工证明AI在工作中的应用位置及局限性，引发行业对AI使用的争议。",
-      "highlights": [
-        "公司级AI使用令",
-        "员工需证明AI应用",
-        "引发行业争议"
-      ],
-      "readingNote": "强制拥抱AI的政策或将重塑游戏行业的创作流程与伦理边界。",
-      "verifiedAt": "2026.12.18",
-      "verificationUrls": [
-        "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/"
-      ]
-    },
-    {
-      "id": "20261218-game-03",
-      "category": "game",
-      "title": "《 injustice 3》公布后玩家回忆系列经典瞬间",
-      "originalTitle": "Following the reveal of Injustice 3, fighting game players are reminiscing about the series' best - and wackiest - moments",
+      "title": "Ken Levine 称 AI 可移除游戏开发中极其繁琐步骤",
+      "originalTitle": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.18",
-      "url": "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series",
+      "sourceDate": "2026.12.19",
+      "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
       "tags": [
-        "Injustice",
-        "格斗游戏",
-        "The Game A"
+        "AI",
+        "游戏开发",
+        "Ken Levine"
       ],
-      "summary": "在The Game Awards 2026大奖礼上正式公布《Injustice 3》后，格斗游戏玩家开始回顾该系列的高光与趣味瞬间。",
+      "summary": "《BioShock》联合创作者 Ken Levine 表示，AI 技术可用于绕过游戏开发中「极其繁琐」的环节，但他对 AI 作为创作工具的兴趣有限，更看重其辅助开发效率的作用。",
       "highlights": [
-        "Injustice 3官方公布",
-        "玩家回顾系列历史",
-        "致敬系列经典"
+        "AI 或将减轻开发繁琐工作",
+        "Levine 对 AI 作为创作工具持保留态度"
       ],
-      "readingNote": "系列新作公布瞬间，粉丝的怀旧情绪总是最为高涨。",
-      "verifiedAt": "2026.12.18",
+      "readingNote": "技术赋能开发效率是大势，但创作灵魂仍需人类把控。",
+      "verifiedAt": "2026.12.19",
       "verificationUrls": [
-        "https://www.eurogamer.net/injustice-3-fighting-game-players-look-back-at-series"
+        "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps"
       ]
     }
   ]
