@@ -98,7 +98,7 @@ export default function CyberCat() {
     setImageDataUrl(null);
     setShowInput(false);
     setIsThinking(true);
-    speak("让本喵想想喵...", 10000);
+    speak("让本喵想想喵...", 25000);
 
     try {
       const res = await fetch('/api/chat', {
@@ -110,12 +110,19 @@ export default function CyberCat() {
         }),
       });
 
-      if (!res.ok) throw new Error('API Error');
+      if (!res.ok) {
+        throw new Error(res.status === 429 || res.status >= 500 ? 'quota' : 'api');
+      }
 
       const data = await res.json();
       speak(data.reply, 8000);
     } catch (error) {
-      speak("铲屎官的网线被老鼠咬断了吧？喵！", 4000);
+      // 区分“模型额度用完”和“网络挂了”，免得用户以为小猫没反应
+      if (error instanceof Error && error.message === 'quota') {
+        speak("本喵今天的话说完了喵…（模型额度用光，明早 8 点就恢复）", 8000);
+      } else {
+        speak("铲屎官的网线被老鼠咬断了吧？喵！", 4000);
+      }
     } finally {
       setIsThinking(false);
     }
@@ -147,7 +154,7 @@ export default function CyberCat() {
       dragConstraints={{ left: 0, right: 0, top: 0, bottom: 0 }}
       dragElastic={0.1}
       whileDrag={{ scale: 1.1, cursor: "grabbing" }}
-      className="fixed bottom-20 right-20 z-[9999] flex flex-col items-center group cursor-grab active:cursor-grabbing"
+      className="fixed bottom-16 right-4 sm:bottom-20 sm:right-20 z-[9999] flex flex-col items-center group cursor-grab active:cursor-grabbing"
     >
       {/* 💬 聊天气泡 */}
       <div className="relative w-full flex justify-center mb-6">
@@ -265,7 +272,7 @@ export default function CyberCat() {
             animate={{ opacity: 1, y: 0, scale: 1 }}
             exit={{ opacity: 0, y: -10, scale: 0.9 }}
             onSubmit={handleChatSubmit}
-            className="absolute -bottom-14 bg-white dark:bg-slate-800 p-1.5 rounded-full shadow-lg flex items-center border border-gray-200 dark:border-slate-700 w-56 z-20"
+            className="absolute right-0 -bottom-14 bg-white dark:bg-slate-800 p-1.5 rounded-full shadow-lg flex items-center border border-gray-200 dark:border-slate-700 w-[13rem] sm:w-56 max-w-[calc(100vw-2rem)] z-20"
           >
             {imageDataUrl && (
               <span className="relative shrink-0 ml-1">
