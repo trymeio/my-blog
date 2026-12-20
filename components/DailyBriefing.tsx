@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import { ArrowUpRight, Bookmark, Check, ChevronDown, ChevronLeft, ChevronRight, History, Minus, Pause, Play, Plus, SlidersHorizontal, Sparkles, X } from 'lucide-react';
-import { briefingAsOfDate, briefingDisplay, briefingChannels, briefingIssues as publishedIssues, briefingTopics, type BriefingItem } from '../data/dailyBriefing';
+import { briefingAsOfDate, briefingDisplay, briefingChannels, briefingIssues as publishedIssues, briefingTopics, type BriefingIssue, type BriefingItem } from '../data/dailyBriefing';
 import { beijingCalendarDate, getBriefingWindow } from '../lib/briefingWindow';
 
 import { terraReadingNotes } from '../data/terraReadingNotes';
@@ -25,7 +25,11 @@ const categoryName = (category: string) => briefingChannels.find(channel => chan
 export default function DailyBriefing() {
   const [expanded, setExpanded] = useState(false);
   const [windowDate, setWindowDate] = useState(briefingAsOfDate);
-  const briefingIssues = useMemo(() => getBriefingWindow(publishedIssues, windowDate, briefingDisplay.archiveDays), [windowDate]);
+  // 构建时打包进来的数据先顶上，页面打开后再从 /api/briefing 拉最新一期（日更不再依赖重新构建）
+  const [feed, setFeed] = useState<BriefingIssue[]>(publishedIssues);
+  const feedRef = useRef<BriefingIssue[]>(publishedIssues);
+  const issueDateRef = useRef(publishedIssues[0]?.edition.date ?? briefingAsOfDate);
+  const briefingIssues = useMemo(() => getBriefingWindow(feed, windowDate, briefingDisplay.archiveDays), [feed, windowDate]);
   const [newsIndex, setNewsIndex] = useState(0);
   const [autoPlay, setAutoPlay] = useState(briefingDisplay.autoPlay);
   const [hovered, setHovered] = useState(false);
@@ -62,6 +66,36 @@ export default function DailyBriefing() {
     const timer = setInterval(refresh, 60000);
     document.addEventListener('visibilitychange', refresh);
     return () => { clearInterval(timer); document.removeEventListener('visibilitychange', refresh); };
+  }, []);
+
+  useEffect(() => {
+    issueDateRef.current = issueDate;
+  }, [issueDate]);
+
+  // 实时数据：打开页面就向 /api/briefing 要最新几期，有新一期就替换掉构建时打包的旧数据
+  useEffect(() => {
+    let alive = true;
+    const load = async () => {
+      try {
+        const res = await fetch('/api/briefing', { cache: 'no-store' });
+        if (!res.ok) return;
+        const data = await res.json();
+        const incoming: BriefingIssue[] = Array.isArray(data?.issues)
+          ? data.issues.filter((issue: BriefingIssue) => Array.isArray(issue?.items) && issue.items.length > 0)
+          : [];
+        if (!alive || incoming.length === 0) return;
+        const newest = incoming[0].edition.date;
+        const knownNewest = feedRef.current[0]?.edition.date ?? '';
+        if (newest <= knownNewest) return;
+        feedRef.current = incoming;
+        setFeed(incoming);
+        // 停在“最新一期”时自动跟随；正在翻旧刊则不打扰
+        if (issueDateRef.current === knownNewest) setIssueDate(newest);
+      } catch { /* 拉取失败就继续用构建时数据 */ }
+    };
+    load();
+    const timer = setInterval(load, 300000);
+    return () => { alive = false; clearInterval(timer); };
   }, []);
 
   useEffect(() => {

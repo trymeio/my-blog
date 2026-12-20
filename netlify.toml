@@ -1,6 +1,8 @@
 [build]
   command = "npm run build"
   publish = ".next"
+  # 只提交了日报数据（data/）就不重建：数据由 /api/briefing 实时读取，省下免费额度的部署次数
+  ignore = "node scripts/netlify-ignore.mjs"
 
 [[plugins]]
   package = "@netlify/plugin-nextjs"
