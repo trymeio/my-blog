@@ -4,18 +4,23 @@
 export const runtime = 'edge';
 
 const RAW_BASE = 'https://raw.githubusercontent.com/trymeio/my-blog/main/data';
+// raw.githubusercontent 偶发抽风时的备用源（jsDelivr 会缓存，通常几分钟内同步）
+const MIRROR_BASE = 'https://cdn.jsdelivr.net/gh/trymeio/my-blog@main/data';
 
 type Issue = { edition: { date: string }; items: unknown[] };
 type Archive = { asOfDate?: string; issues?: Issue[] };
 
-async function readJson(url: string): Promise<unknown | null> {
-  try {
-    const res = await fetch(url, { cache: 'no-store', headers: { 'User-Agent': 'mmzhw-blog' } });
-    if (!res.ok) return null;
-    return await res.json();
-  } catch {
-    return null;
+async function readJsonFile(name: string): Promise<unknown | null> {
+  for (const base of [RAW_BASE, MIRROR_BASE]) {
+    try {
+      const res = await fetch(`${base}/${name}`, { cache: 'no-store', headers: { 'User-Agent': 'mmzhw-blog' } });
+      if (!res.ok) continue;
+      return await res.json();
+    } catch {
+      /* 换下一个源 */
+    }
   }
+  return null;
 }
 
 function normalize(value: unknown): Issue | null {
@@ -28,8 +33,8 @@ function normalize(value: unknown): Issue | null {
 
 export async function GET() {
   const [current, archive] = await Promise.all([
-    readJson(`${RAW_BASE}/dailyBriefing.json`),
-    readJson(`${RAW_BASE}/dailyBriefingArchive.json`),
+    readJsonFile('dailyBriefing.json'),
+    readJsonFile('dailyBriefingArchive.json'),
   ]);
 
   const issues: Issue[] = [];
