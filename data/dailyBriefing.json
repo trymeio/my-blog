@@ -1,222 +1,231 @@
 {
   "edition": {
-    "date": "2026.12.19",
-    "weekday": "周六",
+    "date": "2026.12.20",
+    "weekday": "周日",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261219-ai-01",
+      "id": "20261220-ai-01",
       "category": "ai",
-      "title": "谷歌推出新模型 Gemini Helium",
-      "originalTitle": "Gemini Helium",
-      "source": "blog.google",
-      "sourceOrg": "blog.google",
+      "title": "Anthropic 成为威胁科学自由的主要力量",
+      "originalTitle": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "source": "twitter.com",
+      "sourceOrg": "twitter.com",
       "sourceDate": "2026.12.19",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "tags": [
         "AI",
-        "谷歌",
-        "模型"
+        "科技伦理",
+        "公司动态"
       ],
-      "summary": "谷歌在博客上介绍了名为 Gemini Helium 的新 AI 模型，旨在提升模型性能与研究能力，具体技术细节在模型与研究板块发布。",
+      "summary": "指责 Anthropic 公司的行为限制了学术研究的自由度，引发了科技界对 AI 公司在科研领域影响力过大的讨论。",
       "highlights": [
-        "谷歌发布新 AI 模型",
-        "聚焦性能与研究提升"
+        "指控 Anthropic 限制科研自由",
+        "引发 AI 公司权力边界争议"
       ],
-      "readingNote": "新模型发布标志着 Gemini 系列的持续迭代与创新。",
-      "verifiedAt": "2026.12.19",
+      "readingNote": "AI 公司的快速扩张是否已超越伦理红线？",
+      "verifiedAt": "2026.12.20",
       "verificationUrls": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        "https://twitter.com/mark_k/status/2134189805395120497"
       ]
     },
     {
-      "id": "20261219-ai-02",
+      "id": "20261220-ai-02",
       "category": "ai",
-      "title": "Anthropic 发布 Rattle 编程语言",
-      "originalTitle": "Anthropic's Rattle Language",
+      "title": "MIT 与 NO CLAUDE 许可证 MITNC-1.0 发布",
+      "originalTitle": "MIT + NO CLAUDE License (MITNC-1.0)",
       "source": "github.com",
       "sourceOrg": "github.com",
-      "sourceDate": "2026.12.19",
-      "url": "https://github.com/anthropics/rattle",
+      "sourceDate": "2026.12.20",
+      "url": "https://github.com/the-shop/mitnc",
       "tags": [
-        "Anthropic",
-        "编程语言",
-        "GitHub"
+        "开源",
+        "许可证",
+        "AI 安全"
       ],
-      "summary": "GitHub 上出现 Anthropic 团队开源的 Rattle 编程语言项目，该语言旨在通过新的语法或特性支持 AI 相关的开发需求。",
+      "summary": "在 GitHub 上发布新许可证，旨在限制 Claude 模型用于某些商业或敏感用途，体现开源社区对 AI 负责任使用的呼声。",
       "highlights": [
-        "Anthropic 开源新语言",
-        "支持 AI 开发需求"
+        "发布 MITNC-1.0 许可证",
+        "限制 Claude 商业化用途"
       ],
-      "readingNote": "开源语言的发布丰富了 AI 生态中的工具选择。",
-      "verifiedAt": "2026.12.19",
+      "readingNote": "开源许可证如何界定 AI 的使用边界？",
+      "verifiedAt": "2026.12.20",
       "verificationUrls": [
-        "https://github.com/anthropics/rattle"
+        "https://github.com/the-shop/mitnc"
       ]
     },
     {
-      "id": "20261219-ai-03",
+      "id": "20261220-ai-03",
       "category": "ai",
-      "title": "AI 基准测试的误区与真相",
-      "originalTitle": "Lies, damned lies, and AI benchmarks",
-      "source": "hamel.dev",
-      "sourceOrg": "hamel.dev",
-      "sourceDate": "2026.12.18",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "title": "警惕 Claude API 高额收费",
+      "originalTitle": "Don't pay Claude API rates",
+      "source": "lukasschwab.me",
+      "sourceOrg": "lukasschwab.me",
+      "sourceDate": "2026.12.20",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "tags": [
-        "AI",
-        "基准测试",
-        "评估"
+        "AI 开发",
+        "成本优化",
+        "API 费用"
       ],
-      "summary": "文章探讨了 AI 基准测试中常见的误导性数据与夸大手法，揭示了评估标准背后的真实情况与局限性。",
+      "summary": "提醒用户注意 Claude API 的计费标准，指导开发者寻找更具性价比的替代方案或优化使用成本的方法。",
       "highlights": [
-        "揭示基准测试误区",
-        "分析评估真实性"
+        "揭示 Claude API 收费细节",
+        "提供省钱使用建议"
       ],
-      "readingNote": "在夸大宣传下，保持对测试数据的理性看待。",
-      "verifiedAt": "2026.12.19",
+      "readingNote": "AI 服务费用日益成为开发者关注焦点。",
+      "verifiedAt": "2026.12.20",
       "verificationUrls": [
-        "https://hamel.dev/blog/posts/benchmarks/"
+        "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
       ]
     },
     {
-      "id": "20261219-hero-01",
+      "id": "20261220-hero-01",
       "category": "hero",
-      "title": "漫威电影：Doctor Doom 囚禁所有英雄",
-      "originalTitle": "Every Marvel Character Held Captive By Doctor Doom In Avengers: Doomsday",
+      "title": "《复仇者联盟：末日》明星确认删减大量打斗戏",
+      "originalTitle": "Avengers: Doomsday Star Confirms Deleted Scenes Amid Fan Concerns Over An Extended Cut",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.19",
-      "url": "https://www.slashfilm.com/2348720/marvel-characters-captive-doctor-doom-avengers-doomsday/",
-      "tags": [],
-      "summary": "文章列举了 Doctor Doom 在《复仇者联盟： Doom's Day》中囚禁的所有漫威角色。这些被囚禁的英雄将面临怎样的黑暗命运？",
-      "highlights": [
-        "Doctor Doom 囚禁MCU英雄",
-        "列出全部被捕获角色"
+      "sourceDate": "2026.12.20",
+      "url": "https://www.slashfilm.com/2351447/avengers-doomsday-star-deleted-scenes-fan-concerns-extended-cut/",
+      "tags": [
+        "漫威",
+        "电影",
+        "删减"
       ],
-      "readingNote": "Doom 的阴谋已展开，英雄命运堪忧。",
-      "verifiedAt": "2026.12.19",
+      "summary": "《复仇者联盟：末日》明星莱蒂希亚·莱特透露，她进行了剧组打斗训练，但最终未能在电影中使用，因为大量精彩的打斗场面被剪掉了。",
+      "highlights": [
+        "莱特受训未能上阵",
+        "大量‘hella fight scenes’被砍"
+      ],
+      "readingNote": "训练有素却未展现，删减引发观众期待与失落并存。",
+      "verifiedAt": "2026.12.20",
       "verificationUrls": [
-        "https://www.slashfilm.com/2348720/marvel-characters-captive-doctor-doom-avengers-doomsday/"
+        "https://www.slashfilm.com/2351447/avengers-doomsday-star-deleted-scenes-fan-concerns-extended-cut/"
       ]
     },
     {
-      "id": "20261219-hero-02",
+      "id": "20261220-hero-02",
       "category": "hero",
-      "title": "杰克逊不满：Fury 未入囊 Avengers: Doomsday",
-      "originalTitle": "Samuel L. Jackson Isn't Happy About Nick Fury's Avengers: Doomsday Absence",
+      "title": "《复仇者联盟：末日》重蹈覆辙，毁灭博士改编存疑",
+      "originalTitle": "Avengers: Doomsday Repeats Marvel's Biggest Thanos Mistake",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.19",
-      "url": "https://www.slashfilm.com/2351150/samuel-l-jackson-nick-fury-avengers-doomsday-absence/",
-      "tags": [],
-      "summary": "Samuel L. Jackson 饰演的 Nick Fury 从漫威电影宇宙出道以来首次被排除在《复仇者联盟：Doomsday》之外，演员表达了不满。",
-      "highlights": [
-        "Samuel L. Jackson 表不满",
-        "Nick Fury 被遗漏 Doomsday"
+      "sourceDate": "2026.12.20",
+      "url": "https://www.slashfilm.com/2351139/avengers-doomsday-repeat-marvel-thanos-mistake/",
+      "tags": [
+        "漫威",
+        "改编",
+        "剧情"
       ],
-      "readingNote": "Fury 的缺席让粉丝意外，期待后续安排。",
-      "verifiedAt": "2026.12.19",
+      "summary": "《复仇者联盟：末日》对毁灭博士的改编引发争议，类似于过去对无限宝石篇中灭霸改编的批评，改动过大可能破坏角色原本的魅力。",
+      "highlights": [
+        "改编博士起源",
+        "类似灭霸改编的误步"
+      ],
+      "readingNote": "原作党需警惕，改动是否会适得其反？",
+      "verifiedAt": "2026.12.20",
       "verificationUrls": [
-        "https://www.slashfilm.com/2351150/samuel-l-jackson-nick-fury-avengers-doomsday-absence/"
+        "https://www.slashfilm.com/2351139/avengers-doomsday-repeat-marvel-thanos-mistake/"
       ]
     },
     {
-      "id": "20261219-hero-03",
+      "id": "20261220-hero-03",
       "category": "hero",
-      "title": "星际穿梭与 Wolverine 癒合因子：真实吗",
+      "title": "《星际迷航》传送装置、金刚狼愈合因子：真实吗？",
       "originalTitle": "Star Trek&#8217;s Transporters, Wolverine&#8217;s Healing Factor, and More: Does it Fly? Explains it All",
       "source": "denofgeek.com",
       "sourceOrg": "denofgeek.com",
       "sourceDate": "2026.12.19",
       "url": "https://www.denofgeek.com/culture/best-episodes-does-it-fly-podcast/",
-      "tags": [],
-      "summary": "《Does it Fly?》播客测试星际穿梭、 Wolverine 的癒合因子等流行文化概念是否合理，由 astrophysicist Dr. Hakeem Oluseyi 主持。",
-      "highlights": [
-        "测试星际穿梭合理性",
-        "分析 Wolverine 癒合因子"
+      "tags": [
+        "星际迷航",
+        "播客",
+        "科普"
       ],
-      "readingNote": "科普与娱乐结合，有趣又专业。",
-      "verifiedAt": "2026.12.19",
+      "summary": "《Does it Fly?》播客邀请天体物理学家和流行文化专家，对《星际迷航》传送等科幻概念以及金刚狼的愈合能力进行科学与逻辑层面的深度解析。",
+      "highlights": [
+        "测试流行科幻设定",
+        "科学与娱乐的碰撞"
+      ],
+      "readingNote": "把虚构的科技推演成科学问题，很有趣。",
+      "verifiedAt": "2026.12.20",
       "verificationUrls": [
         "https://www.denofgeek.com/culture/best-episodes-does-it-fly-podcast/"
       ]
     },
     {
-      "id": "20261219-game-01",
+      "id": "20261220-game-01",
       "category": "game",
-      "title": "Dean Hall 发布潜水艇管理新作，进行为期九年的 Torpedia 抢先体",
-      "originalTitle": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+      "title": "肯 Levine 称未实质参与《生化奇兵》重制版",
+      "originalTitle": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.19",
-      "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
+      "sourceDate": "2026.12.20",
+      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
       "tags": [
-        "独立游戏",
-        "抢先体验",
-        "潜水艇"
+        "游戏资讯",
+        "生化奇兵"
       ],
-      "summary": "《Torpedia》正式进行为期九年开发的抢先体验，玩家可指挥潜水艇进行资源管理与生存。同时，该作也是全新游戏平台的首发作品，平台仅两个月历史。",
+      "summary": "肯 Levine 表示虽然被请求参与，但他并未实质卷入即将推出的《生化奇兵》重制项目。他表示期待去体验这款重制版的最终成品。",
       "highlights": [
-        "九年磨一剑，潜水艇管理进抢先体验",
-        "新平台首发作品，生态尚在起步阶段"
+        "肯 Levine 明确表示未参与重制",
+        "仍对重制版抱有期待"
       ],
-      "readingNote": "九年如一日的坚持值得尊重，但新平台的生存之路仍需市场验证。",
-      "verifiedAt": "2026.12.19",
+      "readingNote": "原班人马缺席重制项目，粉丝能否接受全新开发团队的作品仍是未知数。",
+      "verifiedAt": "2026.12.20",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/"
+        "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
       ]
     },
     {
-      "id": "20261219-game-02",
+      "id": "20261220-game-02",
       "category": "game",
-      "title": "Steam 修改规则禁止第三方活动代替 Next Fest",
-      "originalTitle": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to ",
+      "title": "Xbox 互换《战争机器》与《魔兽》项目",
+      "originalTitle": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.19",
-      "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+      "sourceDate": "2026.12.20",
+      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
       "tags": [
-        "Steam",
-        "平台规则",
-        "Next Fest"
+        "Xbox",
+        "影视改编"
       ],
-      "summary": "因上一届 Next Fest 因「构建审核流程与积压」被取消，Steam 现更新规则，明确禁止第三方活动填补官方活动空缺，旨在避免同类问题再次发生。",
+      "summary": "基于早期影视改编屡屡受挫的经验，Xbox 决定将《战争机器》改编为电影，将《魔兽》改编为剧集，试图打破之前的不祥预兆。",
       "highlights": [
-        "规则调整源自上届 Next Fest 取消原因",
-        "旨在保障活动质量与组织者权益"
+        "《战争机器》改电影",
+        "《魔兽》改剧集"
       ],
-      "readingNote": "规则收紧或将提升活动可控性，但可能限制部分创意活动的开展。",
-      "verifiedAt": "2026.12.19",
+      "readingNote": "此前影视改编屡遭批评，这次的互换安排能否带来新气象值得期待。",
+      "verifiedAt": "2026.12.20",
       "verificationUrls": [
-        "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/"
+        "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/"
       ]
     },
     {
-      "id": "20261219-game-03",
+      "id": "20261220-game-03",
       "category": "game",
-      "title": "Ken Levine 称 AI 可移除游戏开发中极其繁琐步骤",
-      "originalTitle": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
+      "title": "《生化奇兵》重制版破百万愿望清单",
+      "originalTitle": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.19",
-      "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+      "sourceDate": "2026.12.20",
+      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
       "tags": [
-        "AI",
-        "游戏开发",
-        "Ken Levine"
+        "生化奇兵",
+        "重制版"
       ],
-      "summary": "《BioShock》联合创作者 Ken Levine 表示，AI 技术可用于绕过游戏开发中「极其繁琐」的环节，但他对 AI 作为创作工具的兴趣有限，更看重其辅助开发效率的作用。",
+      "summary": "《生化奇兵》全新重制版在 The Game Awards 亮相不足一周，即突破一百万愿望清单里程碑，显示出玩家对该经典系列的高度关注。",
       "highlights": [
-        "AI 或将减轻开发繁琐工作",
-        "Levine 对 AI 作为创作工具持保留态度"
+        "破百万愿望清单",
+        "上周公布后热度飙升"
       ],
-      "readingNote": "技术赋能开发效率是大势，但创作灵魂仍需人类把控。",
-      "verifiedAt": "2026.12.19",
+      "readingNote": "强大的IP号召力下，重制版能否兑现玩家期待仍是关键。",
+      "verifiedAt": "2026.12.20",
       "verificationUrls": [
-        "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps"
+        "https://www.eurogamer.net/bioshock-remake-1-million-wishlists"
       ]
     }
   ]

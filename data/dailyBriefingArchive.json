@@ -1,7 +1,230 @@
 {
   "windowDays": 90,
-  "asOfDate": "2026.12.19",
+  "asOfDate": "2026.12.20",
   "issues": [
+    {
+      "edition": {
+        "date": "2026.12.19",
+        "weekday": "周六",
+        "label": "米米的AI日报",
+        "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+      },
+      "items": [
+        {
+          "id": "20261219-ai-01",
+          "category": "ai",
+          "title": "谷歌推出新模型 Gemini Helium",
+          "originalTitle": "Gemini Helium",
+          "source": "blog.google",
+          "sourceOrg": "blog.google",
+          "sourceDate": "2026.12.19",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "tags": [
+            "AI",
+            "谷歌",
+            "模型"
+          ],
+          "summary": "谷歌在博客上介绍了名为 Gemini Helium 的新 AI 模型，旨在提升模型性能与研究能力，具体技术细节在模型与研究板块发布。",
+          "highlights": [
+            "谷歌发布新 AI 模型",
+            "聚焦性能与研究提升"
+          ],
+          "readingNote": "新模型发布标志着 Gemini 系列的持续迭代与创新。",
+          "verifiedAt": "2026.12.19",
+          "verificationUrls": [
+            "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+          ]
+        },
+        {
+          "id": "20261219-ai-02",
+          "category": "ai",
+          "title": "Anthropic 发布 Rattle 编程语言",
+          "originalTitle": "Anthropic's Rattle Language",
+          "source": "github.com",
+          "sourceOrg": "github.com",
+          "sourceDate": "2026.12.19",
+          "url": "https://github.com/anthropics/rattle",
+          "tags": [
+            "Anthropic",
+            "编程语言",
+            "GitHub"
+          ],
+          "summary": "GitHub 上出现 Anthropic 团队开源的 Rattle 编程语言项目，该语言旨在通过新的语法或特性支持 AI 相关的开发需求。",
+          "highlights": [
+            "Anthropic 开源新语言",
+            "支持 AI 开发需求"
+          ],
+          "readingNote": "开源语言的发布丰富了 AI 生态中的工具选择。",
+          "verifiedAt": "2026.12.19",
+          "verificationUrls": [
+            "https://github.com/anthropics/rattle"
+          ]
+        },
+        {
+          "id": "20261219-ai-03",
+          "category": "ai",
+          "title": "AI 基准测试的误区与真相",
+          "originalTitle": "Lies, damned lies, and AI benchmarks",
+          "source": "hamel.dev",
+          "sourceOrg": "hamel.dev",
+          "sourceDate": "2026.12.18",
+          "url": "https://hamel.dev/blog/posts/benchmarks/",
+          "tags": [
+            "AI",
+            "基准测试",
+            "评估"
+          ],
+          "summary": "文章探讨了 AI 基准测试中常见的误导性数据与夸大手法，揭示了评估标准背后的真实情况与局限性。",
+          "highlights": [
+            "揭示基准测试误区",
+            "分析评估真实性"
+          ],
+          "readingNote": "在夸大宣传下，保持对测试数据的理性看待。",
+          "verifiedAt": "2026.12.19",
+          "verificationUrls": [
+            "https://hamel.dev/blog/posts/benchmarks/"
+          ]
+        },
+        {
+          "id": "20261219-hero-01",
+          "category": "hero",
+          "title": "漫威电影：Doctor Doom 囚禁所有英雄",
+          "originalTitle": "Every Marvel Character Held Captive By Doctor Doom In Avengers: Doomsday",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.19",
+          "url": "https://www.slashfilm.com/2348720/marvel-characters-captive-doctor-doom-avengers-doomsday/",
+          "tags": [],
+          "summary": "文章列举了 Doctor Doom 在《复仇者联盟： Doom's Day》中囚禁的所有漫威角色。这些被囚禁的英雄将面临怎样的黑暗命运？",
+          "highlights": [
+            "Doctor Doom 囚禁MCU英雄",
+            "列出全部被捕获角色"
+          ],
+          "readingNote": "Doom 的阴谋已展开，英雄命运堪忧。",
+          "verifiedAt": "2026.12.19",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2348720/marvel-characters-captive-doctor-doom-avengers-doomsday/"
+          ]
+        },
+        {
+          "id": "20261219-hero-02",
+          "category": "hero",
+          "title": "杰克逊不满：Fury 未入囊 Avengers: Doomsday",
+          "originalTitle": "Samuel L. Jackson Isn't Happy About Nick Fury's Avengers: Doomsday Absence",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.19",
+          "url": "https://www.slashfilm.com/2351150/samuel-l-jackson-nick-fury-avengers-doomsday-absence/",
+          "tags": [],
+          "summary": "Samuel L. Jackson 饰演的 Nick Fury 从漫威电影宇宙出道以来首次被排除在《复仇者联盟：Doomsday》之外，演员表达了不满。",
+          "highlights": [
+            "Samuel L. Jackson 表不满",
+            "Nick Fury 被遗漏 Doomsday"
+          ],
+          "readingNote": "Fury 的缺席让粉丝意外，期待后续安排。",
+          "verifiedAt": "2026.12.19",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2351150/samuel-l-jackson-nick-fury-avengers-doomsday-absence/"
+          ]
+        },
+        {
+          "id": "20261219-hero-03",
+          "category": "hero",
+          "title": "星际穿梭与 Wolverine 癒合因子：真实吗",
+          "originalTitle": "Star Trek&#8217;s Transporters, Wolverine&#8217;s Healing Factor, and More: Does it Fly? Explains it All",
+          "source": "denofgeek.com",
+          "sourceOrg": "denofgeek.com",
+          "sourceDate": "2026.12.19",
+          "url": "https://www.denofgeek.com/culture/best-episodes-does-it-fly-podcast/",
+          "tags": [],
+          "summary": "《Does it Fly?》播客测试星际穿梭、 Wolverine 的癒合因子等流行文化概念是否合理，由 astrophysicist Dr. Hakeem Oluseyi 主持。",
+          "highlights": [
+            "测试星际穿梭合理性",
+            "分析 Wolverine 癒合因子"
+          ],
+          "readingNote": "科普与娱乐结合，有趣又专业。",
+          "verifiedAt": "2026.12.19",
+          "verificationUrls": [
+            "https://www.denofgeek.com/culture/best-episodes-does-it-fly-podcast/"
+          ]
+        },
+        {
+          "id": "20261219-game-01",
+          "category": "game",
+          "title": "Dean Hall 发布潜水艇管理新作，进行为期九年的 Torpedia 抢先体",
+          "originalTitle": "Dean Hall has a new submarine management game out, and a new games platform to launch it on",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.19",
+          "url": "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/",
+          "tags": [
+            "独立游戏",
+            "抢先体验",
+            "潜水艇"
+          ],
+          "summary": "《Torpedia》正式进行为期九年开发的抢先体验，玩家可指挥潜水艇进行资源管理与生存。同时，该作也是全新游戏平台的首发作品，平台仅两个月历史。",
+          "highlights": [
+            "九年磨一剑，潜水艇管理进抢先体验",
+            "新平台首发作品，生态尚在起步阶段"
+          ],
+          "readingNote": "九年如一日的坚持值得尊重，但新平台的生存之路仍需市场验证。",
+          "verifiedAt": "2026.12.19",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/survival-crafting/dean-hall-has-a-new-submarine-management-game-out-and-a-new-games-platform-to-launch-it-on/"
+          ]
+        },
+        {
+          "id": "20261219-game-02",
+          "category": "game",
+          "title": "Steam 修改规则禁止第三方活动代替 Next Fest",
+          "originalTitle": "Steam won't allow third-party events to fill in for the cancelled Next Fest because of the same 'build review process and backlog' that caused the Next Fest to ",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.19",
+          "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/",
+          "tags": [
+            "Steam",
+            "平台规则",
+            "Next Fest"
+          ],
+          "summary": "因上一届 Next Fest 因「构建审核流程与积压」被取消，Steam 现更新规则，明确禁止第三方活动填补官方活动空缺，旨在避免同类问题再次发生。",
+          "highlights": [
+            "规则调整源自上届 Next Fest 取消原因",
+            "旨在保障活动质量与组织者权益"
+          ],
+          "readingNote": "规则收紧或将提升活动可控性，但可能限制部分创意活动的开展。",
+          "verifiedAt": "2026.12.19",
+          "verificationUrls": [
+            "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/"
+          ]
+        },
+        {
+          "id": "20261219-game-03",
+          "category": "game",
+          "title": "Ken Levine 称 AI 可移除游戏开发中极其繁琐步骤",
+          "originalTitle": "BioShock co-creator Ken Levine reckons AI can remove \"incredibly tedious steps\" of game dev, but is less interested in the tech as a creative tool",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.19",
+          "url": "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps",
+          "tags": [
+            "AI",
+            "游戏开发",
+            "Ken Levine"
+          ],
+          "summary": "《BioShock》联合创作者 Ken Levine 表示，AI 技术可用于绕过游戏开发中「极其繁琐」的环节，但他对 AI 作为创作工具的兴趣有限，更看重其辅助开发效率的作用。",
+          "highlights": [
+            "AI 或将减轻开发繁琐工作",
+            "Levine 对 AI 作为创作工具持保留态度"
+          ],
+          "readingNote": "技术赋能开发效率是大势，但创作灵魂仍需人类把控。",
+          "verifiedAt": "2026.12.19",
+          "verificationUrls": [
+            "https://www.eurogamer.net/bioshock-ken-levine-ai-remove-tedious-steps"
+          ]
+        }
+      ]
+    },
     {
       "edition": {
         "date": "2026.12.18",
