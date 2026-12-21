@@ -1,231 +1,236 @@
 {
   "edition": {
-    "date": "2026.12.20",
-    "weekday": "周日",
+    "date": "2026.12.21",
+    "weekday": "周一",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261220-ai-01",
+      "id": "20261221-ai-01",
       "category": "ai",
-      "title": "Anthropic 成为威胁科学自由的主要力量",
-      "originalTitle": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "source": "twitter.com",
-      "sourceOrg": "twitter.com",
-      "sourceDate": "2026.12.19",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "tags": [
-        "AI",
-        "科技伦理",
-        "公司动态"
-      ],
-      "summary": "指责 Anthropic 公司的行为限制了学术研究的自由度，引发了科技界对 AI 公司在科研领域影响力过大的讨论。",
-      "highlights": [
-        "指控 Anthropic 限制科研自由",
-        "引发 AI 公司权力边界争议"
-      ],
-      "readingNote": "AI 公司的快速扩张是否已超越伦理红线？",
-      "verifiedAt": "2026.12.20",
-      "verificationUrls": [
-        "https://twitter.com/mark_k/status/2134189805395120497"
-      ]
-    },
-    {
-      "id": "20261220-ai-02",
-      "category": "ai",
-      "title": "MIT 与 NO CLAUDE 许可证 MITNC-1.0 发布",
-      "originalTitle": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "title": "阻止 Anthropic 浏览器抓取网站流量",
+      "originalTitle": "Block Anthropic traffic from your websites",
       "source": "github.com",
       "sourceOrg": "github.com",
       "sourceDate": "2026.12.20",
-      "url": "https://github.com/the-shop/mitnc",
+      "url": "https://github.com/LEXUGE/robotic",
       "tags": [
-        "开源",
-        "许可证",
-        "AI 安全"
+        "AI",
+        "GitHub",
+        "网络爬虫"
       ],
-      "summary": "在 GitHub 上发布新许可证，旨在限制 Claude 模型用于某些商业或敏感用途，体现开源社区对 AI 负责任使用的呼声。",
+      "summary": "GitHub 用户发布工具，可屏蔽 Anthropic 公司的网络爬虫，防止其抓取个人或组织的网站内容。",
       "highlights": [
-        "发布 MITNC-1.0 许可证",
-        "限制 Claude 商业化用途"
+        "屏蔽 Anthropic 爬虫",
+        "保护网站内容不被抓取"
       ],
-      "readingNote": "开源许可证如何界定 AI 的使用边界？",
-      "verifiedAt": "2026.12.20",
+      "readingNote": "网站所有者主动防御，防止未授权数据抓取。",
+      "verifiedAt": "2026.12.21",
       "verificationUrls": [
-        "https://github.com/the-shop/mitnc"
+        "https://github.com/LEXUGE/robotic"
       ]
     },
     {
-      "id": "20261220-ai-03",
+      "id": "20261221-ai-02",
       "category": "ai",
-      "title": "警惕 Claude API 高额收费",
-      "originalTitle": "Don't pay Claude API rates",
-      "source": "lukasschwab.me",
-      "sourceOrg": "lukasschwab.me",
-      "sourceDate": "2026.12.20",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "title": "告别 Anthropic",
+      "originalTitle": "Goodbye, Anthropic",
+      "source": "verne.sh",
+      "sourceOrg": "verne.sh",
+      "sourceDate": "2026.12.21",
+      "url": "https://verne.sh/goodbye-anthropic/",
       "tags": [
-        "AI 开发",
-        "成本优化",
-        "API 费用"
+        "AI",
+        "服务转型"
       ],
-      "summary": "提醒用户注意 Claude API 的计费标准，指导开发者寻找更具性价比的替代方案或优化使用成本的方法。",
+      "summary": "Verne.sh 发布文章，探讨用户或开发者如何摆脱或转向其他 AI 服务的原因和方式。",
       "highlights": [
-        "揭示 Claude API 收费细节",
-        "提供省钱使用建议"
+        "告别 Anthropic 服务",
+        "寻找替代方案"
       ],
-      "readingNote": "AI 服务费用日益成为开发者关注焦点。",
-      "verifiedAt": "2026.12.20",
+      "readingNote": "反思依赖特定 AI 平台的可持续性。",
+      "verifiedAt": "2026.12.21",
       "verificationUrls": [
-        "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+        "https://verne.sh/goodbye-anthropic/"
       ]
     },
     {
-      "id": "20261220-hero-01",
+      "id": "20261221-ai-03",
+      "category": "ai",
+      "title": "获取所有人的 Gemini 聊天标题实时推送",
+      "originalTitle": "I got a live feed of everyone's Gemini chat titles",
+      "source": "paul.koeck.dev",
+      "sourceOrg": "paul.koeck.dev",
+      "sourceDate": "2026.12.21",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "tags": [
+        "AI",
+        "Gemini",
+        "演示项目"
+      ],
+      "summary": "Paul Koeck 的演示项目，展示了如何通过某种方式实时查看 Gemini 用户的聊天标题列表。",
+      "highlights": [
+        "实时查看聊天标题",
+        "Gemini 用户界面洞察"
+      ],
+      "readingNote": "展示了聊天数据的可视化可能性。",
+      "verifiedAt": "2026.12.21",
+      "verificationUrls": [
+        "https://paul.koeck.dev/writeups/gemini-chat-titles"
+      ]
+    },
+    {
+      "id": "20261221-hero-01",
       "category": "hero",
-      "title": "《复仇者联盟：末日》明星确认删减大量打斗戏",
-      "originalTitle": "Avengers: Doomsday Star Confirms Deleted Scenes Amid Fan Concerns Over An Extended Cut",
+      "title": "复仇者联盟：博士 Doom 终于登场了吗？",
+      "originalTitle": "Is Avengers: Doomsday The First Marvel Movie To Get Doctor Doom Right?",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.20",
-      "url": "https://www.slashfilm.com/2351447/avengers-doomsday-star-deleted-scenes-fan-concerns-extended-cut/",
+      "sourceDate": "2026.12.21",
+      "url": "https://www.slashfilm.com/2351711/avengers-doomsday-first-marvel-movie-doctor-doom-right/",
       "tags": [
         "漫威",
-        "电影",
-        "删减"
+        "博士 Doom",
+        "影评"
       ],
-      "summary": "《复仇者联盟：末日》明星莱蒂希亚·莱特透露，她进行了剧组打斗训练，但最终未能在电影中使用，因为大量精彩的打斗场面被剪掉了。",
+      "summary": "《复仇者联盟：博士 Doom》是漫威近期对经典反派的最新尝试。文章探讨影片是否真正驾驭好了这个标志性角色。",
       "highlights": [
-        "莱特受训未能上阵",
-        "大量‘hella fight scenes’被砍"
+        "博士登场是否成功？",
+        "漫威反派改编新尝试"
       ],
-      "readingNote": "训练有素却未展现，删减引发观众期待与失落并存。",
-      "verifiedAt": "2026.12.20",
+      "readingNote": "博士 Doom 的登陆意义重大，期待影片能否打破以往改编的魔咒。",
+      "verifiedAt": "2026.12.21",
       "verificationUrls": [
-        "https://www.slashfilm.com/2351447/avengers-doomsday-star-deleted-scenes-fan-concerns-extended-cut/"
+        "https://www.slashfilm.com/2351711/avengers-doomsday-first-marvel-movie-doctor-doom-right/"
       ]
     },
     {
-      "id": "20261220-hero-02",
+      "id": "20261221-hero-02",
       "category": "hero",
-      "title": "《复仇者联盟：末日》重蹈覆辙，毁灭博士改编存疑",
-      "originalTitle": "Avengers: Doomsday Repeats Marvel's Biggest Thanos Mistake",
+      "title": "美国队长在《复仇者联盟：博士 Doom》中真的不配拥有雷神之锤吗？",
+      "originalTitle": "Was Steve Rogers Really Unworthy Of Mjolnir In Avengers: Doomsday?",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.20",
-      "url": "https://www.slashfilm.com/2351139/avengers-doomsday-repeat-marvel-thanos-mistake/",
+      "sourceDate": "2026.12.21",
+      "url": "https://www.slashfilm.com/2350397/steve-rogers-unworthy-mjolnir-avengers-doomsday/",
       "tags": [
-        "漫威",
-        "改编",
-        "剧情"
+        "美国队长",
+        "雷神之锤",
+        "剧情解析"
       ],
-      "summary": "《复仇者联盟：末日》对毁灭博士的改编引发争议，类似于过去对无限宝石篇中灭霸改编的批评，改动过大可能破坏角色原本的魅力。",
+      "summary": "文章分析了《复仇者联盟：博士 Doom》中关键时刻，美国队长突然失去举起雷神之锤的能力，并探讨其背后的原因。",
       "highlights": [
-        "改编博士起源",
-        "类似灭霸改编的误步"
+        "美国队长失去举锤资格",
+        "剧情分析与探讨"
       ],
-      "readingNote": "原作党需警惕，改动是否会适得其反？",
-      "verifiedAt": "2026.12.20",
+      "readingNote": "这一设定若属实，将为角色关系带来新的戏剧张力。",
+      "verifiedAt": "2026.12.21",
       "verificationUrls": [
-        "https://www.slashfilm.com/2351139/avengers-doomsday-repeat-marvel-thanos-mistake/"
+        "https://www.slashfilm.com/2350397/steve-rogers-unworthy-mjolnir-avengers-doomsday/"
       ]
     },
     {
-      "id": "20261220-hero-03",
+      "id": "20261221-hero-03",
       "category": "hero",
-      "title": "《星际迷航》传送装置、金刚狼愈合因子：真实吗？",
+      "title": "《星际穿越》主播检验：传送、金刚狼愈合因子等能否说得通？",
       "originalTitle": "Star Trek&#8217;s Transporters, Wolverine&#8217;s Healing Factor, and More: Does it Fly? Explains it All",
       "source": "denofgeek.com",
       "sourceOrg": "denofgeek.com",
       "sourceDate": "2026.12.19",
       "url": "https://www.denofgeek.com/culture/best-episodes-does-it-fly-podcast/",
       "tags": [
-        "星际迷航",
+        "科幻",
         "播客",
         "科普"
       ],
-      "summary": "《Does it Fly?》播客邀请天体物理学家和流行文化专家，对《星际迷航》传送等科幻概念以及金刚狼的愈合能力进行科学与逻辑层面的深度解析。",
+      "summary": "《Does it Fly?》播客由罗德尼伯里娱乐出品，主持人结合天体物理学与流行文化，测试《星际穿越》等概念的科学合理性。",
       "highlights": [
-        "测试流行科幻设定",
-        "科学与娱乐的碰撞"
+        "播客科普向内容",
+        "测试科幻设定合理性"
       ],
-      "readingNote": "把虚构的科技推演成科学问题，很有趣。",
-      "verifiedAt": "2026.12.20",
+      "readingNote": "将科幻概念与物理学结合，既有趣又能启发思考。",
+      "verifiedAt": "2026.12.21",
       "verificationUrls": [
         "https://www.denofgeek.com/culture/best-episodes-does-it-fly-podcast/"
       ]
     },
     {
-      "id": "20261220-game-01",
+      "id": "20261221-game-01",
       "category": "game",
-      "title": "肯 Levine 称未实质参与《生化奇兵》重制版",
-      "originalTitle": "Ken Levine says he's 'not meaningfully involved' with the BioShock remake, 'But I'm psyched to check it out'",
+      "title": "Steam现身PS1经典游戏，玩家指责低劣移植缺乏原作者信息",
+      "originalTitle": "PS1 classics show up on Steam without mention of their original creators, players accuse them of being 'low effort vibe coded' ports",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.20",
-      "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/",
+      "sourceDate": "2026.12.21",
+      "url": "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/",
       "tags": [
-        "游戏资讯",
-        "生化奇兵"
+        "Steam",
+        "PlayStatio",
+        "移植"
       ],
-      "summary": "肯 Levine 表示虽然被请求参与，但他并未实质卷入即将推出的《生化奇兵》重制项目。他表示期待去体验这款重制版的最终成品。",
+      "summary": "Alundra和Team Buddies两款PS1经典游戏意外出现在Steam平台，但未有官方宣传。玩家发现这些移植版缺乏原创作者署名，并批评其为低质量的「低劲 vibe coded」移植，质疑其真实性与完整性。",
       "highlights": [
-        "肯 Levine 明确表示未参与重制",
-        "仍对重制版抱有期待"
+        "PS1经典意外登Steam",
+        "玩家指责低劣移植",
+        "缺乏原作者署名"
       ],
-      "readingNote": "原班人马缺席重制项目，粉丝能否接受全新开发团队的作品仍是未知数。",
-      "verifiedAt": "2026.12.20",
+      "readingNote": "经典IP移植需尊重原创，缺乏署名严重违背玩家信任。",
+      "verifiedAt": "2026.12.21",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+        "https://www.pcgamer.com/software/ai/ps1-classics-show-up-on-steam-without-mention-of-their-original-creators-players-accuse-them-of-being-low-effort-vibe-coded-ports/"
       ]
     },
     {
-      "id": "20261220-game-02",
+      "id": "20261221-game-02",
       "category": "game",
-      "title": "Xbox 互换《战争机器》与《魔兽》项目",
-      "originalTitle": "The Halo show and Warcraft movie went nowhere, so Xbox announces a Halo movie and Warcraft show instead",
+      "title": "巫师4总监承诺Ciri将与新角色Zayin并肩作战",
+      "originalTitle": "Witcher 4 director says there is 'a promise' to the shot of Ciri fighting alongside newcomer Zayin: 'There is some light and hope in the people that we are copi",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.20",
-      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/",
+      "sourceDate": "2026.12.21",
+      "url": "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/",
       "tags": [
-        "Xbox",
-        "影视改编"
+        "巫师4",
+        "Ciri",
+        "Zayin"
       ],
-      "summary": "基于早期影视改编屡屡受挫的经验，Xbox 决定将《战争机器》改编为电影，将《魔兽》改编为剧集，试图打破之前的不祥预兆。",
+      "summary": "《巫师4》总监确认剧情中存在Ciri与新角色Zayin共同作战的画面，并表示这代表了「光与希望」，预示着团队正努力应对当前困境，玩家期待感随之提升。",
       "highlights": [
-        "《战争机器》改电影",
-        "《魔兽》改剧集"
+        "Ciri确认联手Zayin",
+        "总监谈光与希望",
+        "剧情团队正努力应对"
       ],
-      "readingNote": "此前影视改编屡遭批评，这次的互换安排能否带来新气象值得期待。",
-      "verifiedAt": "2026.12.20",
+      "readingNote": "新角色加入或为系列注入新鲜血液，值得期待后续细节。",
+      "verifiedAt": "2026.12.21",
       "verificationUrls": [
-        "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/"
+        "https://www.pcgamer.com/games/the-witcher/witcher-4-director-says-there-is-a-promise-to-the-shot-of-ciri-fighting-alongside-newcomer-zayin-there-is-some-light-and-hope-in-the-people-that-we-are-coping-with/"
       ]
     },
     {
-      "id": "20261220-game-03",
+      "id": "20261221-game-03",
       "category": "game",
-      "title": "《生化奇兵》重制版破百万愿望清单",
-      "originalTitle": "BioShock remake passes 1 million wishlists less than a week after its Game Awards reveal",
+      "title": "2026年Steam玩家多留恋老游戏",
+      "originalTitle": "Just 10 percent of Steam playtime in 2026 went to new releases, as players stick with older games",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.20",
-      "url": "https://www.eurogamer.net/bioshock-remake-1-million-wishlists",
+      "sourceDate": "2026.12.21",
+      "url": "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime",
       "tags": [
-        "生化奇兵",
-        "重制版"
+        "Steam",
+        "玩家行为",
+        "市场趋势"
       ],
-      "summary": "《生化奇兵》全新重制版在 The Game Awards 亮相不足一周，即突破一百万愿望清单里程碑，显示出玩家对该经典系列的高度关注。",
+      "summary": "据Eurogamer报道，2026年仅有10%的Steam总玩时归属于新发行游戏。玩家普遍倾向于回归《巫师3》等老作品，新游发行面临留存挑战，市场格局呈现明显的「老游戏为王」趋势。",
       "highlights": [
-        "破百万愿望清单",
-        "上周公布后热度飙升"
+        "2026新游仅10%玩时",
+        "玩家回归老游戏",
+        "新游发行面临留存挑战"
       ],
-      "readingNote": "强大的IP号召力下，重制版能否兑现玩家期待仍是关键。",
-      "verifiedAt": "2026.12.20",
+      "readingNote": "老游戏的持久魅力凸显，新作需更具竞争力才能分得蛋糕。",
+      "verifiedAt": "2026.12.21",
       "verificationUrls": [
-        "https://www.eurogamer.net/bioshock-remake-1-million-wishlists"
+        "https://www.eurogamer.net/steam-replay-2026-new-releases-10-percent-playtime"
       ]
     }
   ]
