@@ -1,7 +1,245 @@
 {
   "windowDays": 90,
-  "asOfDate": "2026.12.22",
+  "asOfDate": "2026.12.23",
   "issues": [
+    {
+      "edition": {
+        "date": "2026.12.22",
+        "weekday": "周二",
+        "label": "米米的AI日报",
+        "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+      },
+      "items": [
+        {
+          "id": "20261222-ai-01",
+          "category": "ai",
+          "title": "上传代理日志助力开源大模型研究",
+          "originalTitle": "Upload your agent logs to accelerate open-source LLM research",
+          "source": "commontraces.org",
+          "sourceOrg": "commontraces.org",
+          "sourceDate": "2026.12.22",
+          "url": "https://commontraces.org/",
+          "tags": [
+            "AI",
+            "开源",
+            "大模型"
+          ],
+          "summary": "Commons Traces 网站上线，鼓励用户上传 Agent 日志。旨在通过收集真实交互数据，加速开源大模型的训练与优化研究。",
+          "highlights": [
+            "平台聚集 Agent 交互数据",
+            "助力开源大模型迭代"
+          ],
+          "readingNote": "数据是模型进步的关键，开源社区的主动数据贡献值得鼓励。",
+          "verifiedAt": "2026.12.22",
+          "verificationUrls": [
+            "https://commontraces.org/"
+          ]
+        },
+        {
+          "id": "20261222-ai-02",
+          "category": "ai",
+          "title": "OpenAI 发布 Voyager 智能体",
+          "originalTitle": "OpenAI Voyager",
+          "source": "openai.com",
+          "sourceOrg": "openai.com",
+          "sourceDate": "2026.12.21",
+          "url": "https://openai.com/index/voyager/",
+          "tags": [
+            "AI",
+            "OpenAI",
+            "智能体"
+          ],
+          "summary": "OpenAI 官方发布 Voyager 项目，这是一个旨在通过大模型能力实现持续学习和任务自动化的智能体系统，展示了AI代理的新可能性。",
+          "highlights": [
+            "OpenAI 官方发布",
+            "实现持续学习"
+          ],
+          "readingNote": "Voyager 的出现再次证明了大模型在自主任务执行方面的突破能力。",
+          "verifiedAt": "2026.12.22",
+          "verificationUrls": [
+            "https://openai.com/index/voyager/"
+          ]
+        },
+        {
+          "id": "20261222-ai-03",
+          "category": "ai",
+          "title": "DeepSeek 价格竞争影响 Anthropic 政策",
+          "originalTitle": "DeepSeek prices may be causing Anthropic to influence government regulations",
+          "source": "mutable.cc",
+          "sourceOrg": "mutable.cc",
+          "sourceDate": "2026.12.22",
+          "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+          "tags": [
+            "AI",
+            "商业",
+            "DeepSeek"
+          ],
+          "summary": "DeepSeek 的低价策略被指正在迫使 Anthropic 等竞争者去影响或寻求政府监管介入，以维持市场定位和商业可持续性。",
+          "highlights": [
+            "价格战引关注",
+            "可能影响监管方向"
+          ],
+          "readingNote": "AI 赛道的价格战已波及政策层面，市场竞争的深度令人关注。",
+          "verifiedAt": "2026.12.22",
+          "verificationUrls": [
+            "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+          ]
+        },
+        {
+          "id": "20261222-hero-01",
+          "category": "hero",
+          "title": "看完漫威末日大片，这5本漫画必读",
+          "originalTitle": "5 Marvel Comics You Have To Read After Avengers: Doomsday",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.22",
+          "url": "https://www.slashfilm.com/2353374/marvel-comics-read-after-avengers-doomsday/",
+          "tags": [
+            "漫威",
+            "漫画推荐",
+            "复仇者联盟"
+          ],
+          "summary": "《复仇者联盟：末日》上映后，想继续探索漫威宇宙的读者有了五本推荐漫画。这些作品或聚焦角色命运，或拓展世界观，是连接电影与更深层故事的桥梁。",
+          "highlights": [
+            "5本必读漫威漫画推荐",
+            "连接电影与原作故事",
+            "涵盖角色命运与世界观"
+          ],
+          "readingNote": "这些漫画是了解电影后续剧情、深入喜爱角色的绝佳切入点。",
+          "verifiedAt": "2026.12.22",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2353374/marvel-comics-read-after-avengers-doomsday/"
+          ]
+        },
+        {
+          "id": "20261222-hero-02",
+          "category": "hero",
+          "title": "漫威官方确认：雷神洛基末日后状态",
+          "originalTitle": "Marvel Officially Confirms Thor And Loki's Status After Avengers: Doomsday",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.22",
+          "url": "https://www.slashfilm.com/2353578/marvel-thor-loki-status-avengers-doomsday-valhalla/",
+          "tags": [
+            "漫威",
+            "雷神",
+            "洛基"
+          ],
+          "summary": "随着《复仇者联盟：末日》上映，漫威社交媒体账号开始频繁预告电影后的影响。文章确认了雷神和洛基在剧情中的去向，并提及相关的电影宇宙发展方向。",
+          "highlights": [
+            "官方确认雷神洛基去向",
+            "末日后剧情影响",
+            "社交媒体预告续集"
+          ],
+          "readingNote": "漫威正逐步铺开‘末日’后的故事版图，角色命运值得持续关注。",
+          "verifiedAt": "2026.12.22",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2353578/marvel-thor-loki-status-avengers-doomsday-valhalla/"
+          ]
+        },
+        {
+          "id": "20261222-hero-03",
+          "category": "hero",
+          "title": "漫威电影全 ranking：最佳与最差MCU影片",
+          "originalTitle": "Marvel Movies Ranked: The Best and Worst MCU Films",
+          "source": "denofgeek.com",
+          "sourceOrg": "denofgeek.com",
+          "sourceDate": "2026.12.22",
+          "url": "https://www.denofgeek.com/movies/marvel-movies-ranked-best-and-worst-mcu-films/",
+          "tags": [
+            "漫威",
+            "MCU",
+            "影片评级"
+          ],
+          "summary": "这篇文章对整个漫威电影宇宙进行了全面评级，包含剧透内容。尽管在《复仇者联盟：终局之战》后势头有所减缓，但MCU的规模依然庞大，文章对每部影片的优劣进行了排行与解析。",
+          "highlights": [
+            "全MCU影片排名",
+            "含全剧透解析",
+            "评估最佳与最差"
+          ],
+          "readingNote": "一部影片的排名往往见仁见智，这份榜单是粉丝热议的焦点。",
+          "verifiedAt": "2026.12.22",
+          "verificationUrls": [
+            "https://www.denofgeek.com/movies/marvel-movies-ranked-best-and-worst-mcu-films/"
+          ]
+        },
+        {
+          "id": "20261222-game-01",
+          "category": "game",
+          "title": "Half-Life 3 吧主因缺乏官方消息沦为‘疯人院’",
+          "originalTitle": "The Half-Life 3 subreddit has gone feral",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.22",
+          "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
+          "tags": [
+            "Half-Life",
+            "Reddit",
+            "游戏社区"
+          ],
+          "summary": "The Game Awards 再度未公布 Half-Life 消息，r/HalfLife3 吧务失控，玩家开始说方言、发布混乱内容，社区氛围变得‘狂野’。",
+          "highlights": [
+            "Game Awards 缺席引发玩家不满",
+            "Reddit 吧务及玩家行为异常"
+          ],
+          "readingNote": "系列长期未见踪影，玩家情绪宣泄的典型案例。",
+          "verifiedAt": "2026.12.22",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/"
+          ]
+        },
+        {
+          "id": "20261222-game-02",
+          "category": "game",
+          "title": "Bungie 高管展望明年：命运未来将成现实",
+          "originalTitle": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.22",
+          "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+          "tags": [
+            "Bungie",
+            "命运",
+            "Marathon"
+          ],
+          "summary": "Bungie 产品负责人 Josh Deane 表示粉丝 frustation 合理，但对明年的命运更新和 Marathon 项目持乐观态度，公司正努力扭转局面。",
+          "highlights": [
+            "Josh Deane 承认粉丝不满合理",
+            "明年将推动命运与 Marathon 项目"
+          ],
+          "readingNote": "在经历挫折后，工作室试图重燃玩家信心。",
+          "verifiedAt": "2026.12.22",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/"
+          ]
+        },
+        {
+          "id": "20261222-game-03",
+          "category": "game",
+          "title": "id Software 负责人否认 Fallout FPS，确认曾构思新 Per",
+          "originalTitle": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.22",
+          "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+          "tags": [
+            "id Softwar",
+            "Doom",
+            "Perfect Da"
+          ],
+          "summary": "在近期大规模裁员后，Doom 总监澄清不开发 Fallout FPS，但透露 id Software 曾在内部探讨过新 Perfect Dark 的可能性。",
+          "highlights": [
+            "否认开发 Fallout 第一人称射击游戏",
+            "确认曾有新 Perfect Dark 计划"
+          ],
+          "readingNote": "工作室在动荡中试图保持核心IP的活力。",
+          "verifiedAt": "2026.12.22",
+          "verificationUrls": [
+            "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark"
+          ]
+        }
+      ]
+    },
     {
       "edition": {
         "date": "2026.12.21",

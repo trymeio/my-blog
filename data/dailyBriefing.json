@@ -1,237 +1,211 @@
 {
   "edition": {
-    "date": "2026.12.22",
-    "weekday": "周二",
+    "date": "2026.12.23",
+    "weekday": "周三",
     "label": "米米的AI日报",
-    "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+    "notice": "本期由 AI 整理自公开资讯，共 8 则（AI科技 3 / 超英 2 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261222-ai-01",
+      "id": "20261223-ai-01",
       "category": "ai",
-      "title": "上传代理日志助力开源大模型研究",
-      "originalTitle": "Upload your agent logs to accelerate open-source LLM research",
-      "source": "commontraces.org",
-      "sourceOrg": "commontraces.org",
+      "title": "Mistral发布Discovery：科学家手中的前沿AI",
+      "originalTitle": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "source": "mistral.ai",
+      "sourceOrg": "mistral.ai",
       "sourceDate": "2026.12.22",
-      "url": "https://commontraces.org/",
+      "url": "https://mistral.ai/news/mistral-discovery/",
       "tags": [
         "AI",
-        "开源",
-        "大模型"
+        "科技资讯",
+        "Mistral"
       ],
-      "summary": "Commons Traces 网站上线，鼓励用户上传 Agent 日志。旨在通过收集真实交互数据，加速开源大模型的训练与优化研究。",
+      "summary": "Mistral公司推出Discovery平台，旨在将前沿AI模型开放给科研人员使用，降低科研门槛。该平台提供先进的AI工具，支持科学研究中的各类计算与分析任务。",
       "highlights": [
-        "平台聚集 Agent 交互数据",
-        "助力开源大模型迭代"
+        "平台面向科学研究社区开放",
+        "提供先进AI模型与工具支持"
       ],
-      "readingNote": "数据是模型进步的关键，开源社区的主动数据贡献值得鼓励。",
-      "verifiedAt": "2026.12.22",
+      "readingNote": "开源与闭源的竞争中，Mistral试图通过开放平台占据科研领域的制高点。",
+      "verifiedAt": "2026.12.23",
       "verificationUrls": [
-        "https://commontraces.org/"
+        "https://mistral.ai/news/mistral-discovery/"
       ]
     },
     {
-      "id": "20261222-ai-02",
+      "id": "20261223-ai-02",
       "category": "ai",
-      "title": "OpenAI 发布 Voyager 智能体",
-      "originalTitle": "OpenAI Voyager",
-      "source": "openai.com",
-      "sourceOrg": "openai.com",
-      "sourceDate": "2026.12.21",
-      "url": "https://openai.com/index/voyager/",
+      "title": "Google重新将Gemini推向前沿",
+      "originalTitle": "Google got Gemini back to the frontier",
+      "source": "blog.google",
+      "sourceOrg": "blog.google",
+      "sourceDate": "2026.12.23",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "tags": [
         "AI",
-        "OpenAI",
-        "智能体"
+        "Google",
+        "Gemini"
       ],
-      "summary": "OpenAI 官方发布 Voyager 项目，这是一个旨在通过大模型能力实现持续学习和任务自动化的智能体系统，展示了AI代理的新可能性。",
+      "summary": "Google宣布Gemini模型重返AI前沿，通过后训练优化提升性能。此次更新旨在解决之前的性能瓶颈，重新在大模型竞争中占据有利位置。",
       "highlights": [
-        "OpenAI 官方发布",
-        "实现持续学习"
+        "Gemini模型进行后训练优化",
+        "重新夺回AI前沿位置"
       ],
-      "readingNote": "Voyager 的出现再次证明了大模型在自主任务执行方面的突破能力。",
-      "verifiedAt": "2026.12.22",
+      "readingNote": "Google在大模型赛道上的反击，能否扭转市场颓势仍待观察。",
+      "verifiedAt": "2026.12.23",
       "verificationUrls": [
-        "https://openai.com/index/voyager/"
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"
       ]
     },
     {
-      "id": "20261222-ai-03",
+      "id": "20261223-ai-03",
       "category": "ai",
-      "title": "DeepSeek 价格竞争影响 Anthropic 政策",
-      "originalTitle": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "source": "mutable.cc",
-      "sourceOrg": "mutable.cc",
-      "sourceDate": "2026.12.22",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "title": "Cloudflare修改页脚：不再声明不训练LLM",
+      "originalTitle": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "source": "news.ycombinator.com",
+      "sourceOrg": "news.ycombinator.com",
+      "sourceDate": "2026.12.23",
+      "url": "https://news.ycombinator.com/item?id=51016411",
       "tags": [
-        "AI",
-        "商业",
-        "DeepSeek"
+        "Cloudflare",
+        "AI政策",
+        "技术资讯"
       ],
-      "summary": "DeepSeek 的低价策略被指正在迫使 Anthropic 等竞争者去影响或寻求政府监管介入，以维持市场定位和商业可持续性。",
+      "summary": "Cloudflare的 Responsible AI 页面更新内容，移除了之前声明‘不使用用户数据训练大模型’的表述。这一变化引起了社区对平台AI训练政策的关注与讨论。",
       "highlights": [
-        "价格战引关注",
-        "可能影响监管方向"
+        "页面内容被修改",
+        "移除之前的数据使用声明"
       ],
-      "readingNote": "AI 赛道的价格战已波及政策层面，市场竞争的深度令人关注。",
-      "verifiedAt": "2026.12.22",
+      "readingNote": "大厂AI政策的微调往往预示着业务模型的微妙变化。",
+      "verifiedAt": "2026.12.23",
       "verificationUrls": [
-        "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+        "https://news.ycombinator.com/item?id=51016411"
       ]
     },
     {
-      "id": "20261222-hero-01",
+      "id": "20261223-hero-01",
       "category": "hero",
-      "title": "看完漫威末日大片，这5本漫画必读",
-      "originalTitle": "5 Marvel Comics You Have To Read After Avengers: Doomsday",
-      "source": "slashfilm.com",
-      "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.22",
-      "url": "https://www.slashfilm.com/2353374/marvel-comics-read-after-avengers-doomsday/",
-      "tags": [
-        "漫威",
-        "漫画推荐",
-        "复仇者联盟"
-      ],
-      "summary": "《复仇者联盟：末日》上映后，想继续探索漫威宇宙的读者有了五本推荐漫画。这些作品或聚焦角色命运，或拓展世界观，是连接电影与更深层故事的桥梁。",
-      "highlights": [
-        "5本必读漫威漫画推荐",
-        "连接电影与原作故事",
-        "涵盖角色命运与世界观"
-      ],
-      "readingNote": "这些漫画是了解电影后续剧情、深入喜爱角色的绝佳切入点。",
-      "verifiedAt": "2026.12.22",
-      "verificationUrls": [
-        "https://www.slashfilm.com/2353374/marvel-comics-read-after-avengers-doomsday/"
-      ]
-    },
-    {
-      "id": "20261222-hero-02",
-      "category": "hero",
-      "title": "漫威官方确认：雷神洛基末日后状态",
-      "originalTitle": "Marvel Officially Confirms Thor And Loki's Status After Avengers: Doomsday",
-      "source": "slashfilm.com",
-      "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.22",
-      "url": "https://www.slashfilm.com/2353578/marvel-thor-loki-status-avengers-doomsday-valhalla/",
-      "tags": [
-        "漫威",
-        "雷神",
-        "洛基"
-      ],
-      "summary": "随着《复仇者联盟：末日》上映，漫威社交媒体账号开始频繁预告电影后的影响。文章确认了雷神和洛基在剧情中的去向，并提及相关的电影宇宙发展方向。",
-      "highlights": [
-        "官方确认雷神洛基去向",
-        "末日后剧情影响",
-        "社交媒体预告续集"
-      ],
-      "readingNote": "漫威正逐步铺开‘末日’后的故事版图，角色命运值得持续关注。",
-      "verifiedAt": "2026.12.22",
-      "verificationUrls": [
-        "https://www.slashfilm.com/2353578/marvel-thor-loki-status-avengers-doomsday-valhalla/"
-      ]
-    },
-    {
-      "id": "20261222-hero-03",
-      "category": "hero",
-      "title": "漫威电影全 ranking：最佳与最差MCU影片",
-      "originalTitle": "Marvel Movies Ranked: The Best and Worst MCU Films",
+      "title": "漫威《秘密战争》想看的世界设想",
+      "originalTitle": "The Marvel Worlds We Want to See in Avengers: Secret Wars",
       "source": "denofgeek.com",
       "sourceOrg": "denofgeek.com",
       "sourceDate": "2026.12.22",
-      "url": "https://www.denofgeek.com/movies/marvel-movies-ranked-best-and-worst-mcu-films/",
+      "url": "https://www.denofgeek.com/movies/marvel-worlds-we-want-to-see-avengers-secret-wars/",
       "tags": [
         "漫威",
-        "MCU",
-        "影片评级"
+        "复仇者",
+        "博士"
       ],
-      "summary": "这篇文章对整个漫威电影宇宙进行了全面评级，包含剧透内容。尽管在《复仇者联盟：终局之战》后势头有所减缓，但MCU的规模依然庞大，文章对每部影片的优劣进行了排行与解析。",
+      "summary": "文中全是《复仇者：博士大战博士》剧透。博士在片尾展现神一般的统治力，创造出新星球。文章探讨了粉丝期待在《秘密战争》中出现的各类漫威宇宙与角色。",
       "highlights": [
-        "全MCU影片排名",
-        "含全剧透解析",
-        "评估最佳与最差"
+        "博士胜利创建新星球",
+        "全文含《博士大战博士》剧透",
+        "粉丝期待的漫威世界"
       ],
-      "readingNote": "一部影片的排名往往见仁见智，这份榜单是粉丝热议的焦点。",
-      "verifiedAt": "2026.12.22",
+      "readingNote": "博士的神王形象极具冲击力，本期内容或将成为《秘密战争》的重要铺垫。",
+      "verifiedAt": "2026.12.23",
       "verificationUrls": [
-        "https://www.denofgeek.com/movies/marvel-movies-ranked-best-and-worst-mcu-films/"
+        "https://www.denofgeek.com/movies/marvel-worlds-we-want-to-see-avengers-secret-wars/"
       ]
     },
     {
-      "id": "20261222-game-01",
+      "id": "20261223-hero-02",
+      "category": "hero",
+      "title": "《 injustice 3》罗杰·克雷格·史密斯 配音蝙蝠侠",
+      "originalTitle": "Injustice 3's new Batman, Roger Craig Smith, will reportedly voice the Dark Knight in Rocksteady's next Arkham game, too",
+      "source": "eurogamer.net",
+      "sourceOrg": "eurogamer.net",
+      "sourceDate": "2026.12.13",
+      "url": "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3",
+      "tags": [
+        "蝙蝠侠",
+        "Rocksteady",
+        "游戏配音"
+      ],
+      "summary": "罗杰·克雷格·史密斯确认将在《 injustice 3》中饰演蝙蝠侠，据报他也将在 Rocksteady 工作室即将推出的《蝙蝠侠：阿卡姆》新作中继续担任该角色。",
+      "highlights": [
+        "史密斯确认出演《 injustice 3》蝙蝠侠",
+        "或将出演 Rocksteady 新作",
+        "延续阿卡姆系列传统"
+      ],
+      "readingNote": "史密斯的加入让粉丝对新作蝙蝠侠角色充满期待，继承了经典语境。",
+      "verifiedAt": "2026.12.23",
+      "verificationUrls": [
+        "https://www.eurogamer.net/roger-craig-smith-batman-arkham-rocksteady-injustice-3"
+      ]
+    },
+    {
+      "id": "20261223-game-01",
       "category": "game",
-      "title": "Half-Life 3 吧主因缺乏官方消息沦为‘疯人院’",
-      "originalTitle": "The Half-Life 3 subreddit has gone feral",
+      "title": "今年最爱游戏：及时提醒人类情感连接的重要性",
+      "originalTitle": "My favorite game this year is a timely reminder about the importance of human connection",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.22",
-      "url": "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/",
+      "sourceDate": "2026.12.23",
+      "url": "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/",
       "tags": [
-        "Half-Life",
-        "Reddit",
-        "游戏社区"
+        "视觉小说",
+        "人文情怀",
+        "年度游戏"
       ],
-      "summary": "The Game Awards 再度未公布 Half-Life 消息，r/HalfLife3 吧务失控，玩家开始说方言、发布混乱内容，社区氛围变得‘狂野’。",
+      "summary": "文章探讨了艺术连接人心的主题，作者感谢回应了 Schrödinger 的召唤，引发了对游戏中人类情感连接的深度思考。",
       "highlights": [
-        "Game Awards 缺席引发玩家不满",
-        "Reddit 吧务及玩家行为异常"
+        "艺术即连接人心",
+        "作者个人感悟与感谢"
       ],
-      "readingNote": "系列长期未见踪影，玩家情绪宣泄的典型案例。",
-      "verifiedAt": "2026.12.22",
+      "readingNote": "在数字时代，这款游戏如同一股清流，提醒我们珍视真实的人与人之间的连接。",
+      "verifiedAt": "2026.12.23",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/fps/the-half-life-3-subreddit-has-gone-feral/"
+        "https://www.pcgamer.com/games/visual-novel/my-favorite-game-this-year-is-a-timely-reminder-about-the-importance-of-human-connection/"
       ]
     },
     {
-      "id": "20261222-game-02",
+      "id": "20261223-game-02",
       "category": "game",
-      "title": "Bungie 高管展望明年：命运未来将成现实",
-      "originalTitle": "'Next year begins the journey to bring Destiny's future into reality,' Bungie head of product says, and he's pretty upbeat about Marathon too",
+      "title": "Steam 迷你热游：FPS 主机谈判配合软体 ragdoll",
+      "originalTitle": "Steam mini-hit Standard Procedures is a hostage negotiation FPS with floppy ragdolls",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.22",
-      "url": "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/",
+      "sourceDate": "2026.12.23",
+      "url": "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/",
       "tags": [
-        "Bungie",
-        "命运",
-        "Marathon"
+        "FPS",
+        "Steam",
+        "迷你游戏"
       ],
-      "summary": "Bungie 产品负责人 Josh Deane 表示粉丝 frustation 合理，但对明年的命运更新和 Marathon 项目持乐观态度，公司正努力扭转局面。",
+      "summary": "这款游戏提供了少见的休闲 FPS 体验，玩家需进行人质谈判，独特的软体 ragdoll 物理效果增加了幽默和混乱的乐趣。",
       "highlights": [
-        "Josh Deane 承认粉丝不满合理",
-        "明年将推动命运与 Marathon 项目"
+        "主机谈判玩法",
+        "独特的软体物理效果"
       ],
-      "readingNote": "在经历挫折后，工作室试图重燃玩家信心。",
-      "verifiedAt": "2026.12.22",
+      "readingNote": "如果你厌倦了沉重的射击游戏，这款游戏以轻松有趣的方式带来了全新的体验。",
+      "verifiedAt": "2026.12.23",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/fps/next-year-begins-the-journey-to-bring-destinys-future-into-reality-bungie-head-of-product-says-and-hes-pretty-upbeat-about-marathon-too/"
+        "https://www.pcgamer.com/games/fps/steam-mini-hit-standard-procedures-is-a-hostage-negotiation-fps-with-floppy-ragdolls/"
       ]
     },
     {
-      "id": "20261222-game-03",
+      "id": "20261223-game-03",
       "category": "game",
-      "title": "id Software 负责人否认 Fallout FPS，确认曾构思新 Per",
-      "originalTitle": "Doom studio head shoots down talk of a Fallout FPS, but confirms id Software once toyed with ideas for a new Perfect Dark game",
+      "title": "传说对决电影公开预告片，阵容揭晓，宫崎骏致敬演员山姆·尼尔",
+      "originalTitle": "Legend of Zelda movie gets a proper trailer, cast reveals, and Nintendo's Miyamoto pays tribute to actor Sam Neill",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
       "sourceDate": "2026.12.22",
-      "url": "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark",
+      "url": "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill",
       "tags": [
-        "id Softwar",
-        "Doom",
-        "Perfect Da"
+        "电影",
+        "传说对决",
+        "Nintendo"
       ],
-      "summary": "在近期大规模裁员后，Doom 总监澄清不开发 Fallout FPS，但透露 id Software 曾在内部探讨过新 Perfect Dark 的可能性。",
+      "summary": "《传说对决》电影正式公开预告片，并公布了更多阵容成员。著名演员山姆·尼尔的参与也让人振奋，Nintendo 的宫崎骏特别致敬了这位演员。",
       "highlights": [
-        "否认开发 Fallout 第一人称射击游戏",
-        "确认曾有新 Perfect Dark 计划"
+        "正式预告片发布",
+        "阵容与致敬环节"
       ],
-      "readingNote": "工作室在动荡中试图保持核心IP的活力。",
-      "verifiedAt": "2026.12.22",
+      "readingNote": "漫迷们的期待终于有了实质性进展，山姆·尼尔的加入为电影增色不少。",
+      "verifiedAt": "2026.12.23",
       "verificationUrls": [
-        "https://www.eurogamer.net/doom-studio-head-fallout-fps-perfect-dark"
+        "https://www.eurogamer.net/legend-of-zelda-movie-trailer-nintendo-direct-sam-neill"
       ]
     }
   ]
