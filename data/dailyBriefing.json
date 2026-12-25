@@ -1,232 +1,231 @@
 {
   "edition": {
-    "date": "2026.12.24",
-    "weekday": "周四",
+    "date": "2026.12.25",
+    "weekday": "周五",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261224-ai-01",
+      "id": "20261225-ai-01",
       "category": "ai",
-      "title": "追踪 Hacker News 对 AI 实验室与模型的情绪",
-      "originalTitle": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "source": "adriankrebs.ch",
-      "sourceOrg": "adriankrebs.ch",
+      "title": "开源AI支持者在华盛顿集结备战",
+      "originalTitle": "Open-source AI backers are organizing for a Washington fight",
+      "source": "semafor.com",
+      "sourceOrg": "semafor.com",
       "sourceDate": "2026.12.24",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "tags": [
-        "AI",
-        "Hacker New",
-        "舆情分析"
+        "AI政策",
+        "开源技术"
       ],
-      "summary": "该项目监控 Hacker News 上对 AI 实验室及其发布模型的讨论与情绪变化，帮助读者了解社区对 AI 进展的实时看法。",
+      "summary": "美国政界与产业界的开源AI阵营正加强游说与组织，准备在华盛顿展开政策博弈与立法防御。",
       "highlights": [
-        "实时追踪 AI 实验室舆情",
-        "关注热门模型社区反响"
+        "开源AI阵营组织华盛顿行动",
+        "面对政策与立法挑战"
       ],
-      "readingNote": "科技社区的风向标，值得关注 AI 趋势的变化。",
-      "verifiedAt": "2026.12.24",
+      "readingNote": "开源阵营的政治布局凸显技术治理的重要性。",
+      "verifiedAt": "2026.12.25",
       "verificationUrls": [
-        "https://www.adriankrebs.ch/hn-lab-sentiment/"
+        "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
       ]
     },
     {
-      "id": "20261224-ai-02",
+      "id": "20261225-ai-02",
       "category": "ai",
-      "title": "Opus 5.6 被识别为最居高临下的模型",
-      "originalTitle": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "source": "micjm.com",
-      "sourceOrg": "micjm.com",
+      "title": "黄仁勋：NVIDIA将成为前沿AI模型公司",
+      "originalTitle": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "source": "vectorwire.ai",
+      "sourceOrg": "vectorwire.ai",
       "sourceDate": "2026.12.24",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "tags": [
-        "AI 模型",
-        "人格测试"
+        "NVIDIA",
+        "AI模型"
       ],
-      "summary": "最新测试显示 Opus 5.6 在‘最居高临下’这一人格属性测试中击败前版本 5.5，展现出更强的傲慢倾向。",
+      "summary": "NVIDIA创始人黄仁勋宣称公司将转型专注前沿AI模型开发，强化在生成式AI领域的核心竞争力。",
       "highlights": [
-        "测试显示性格转变",
-        "5.6 版超越 5.5"
+        "黄仁勋宣布转型方向",
+        "聚焦前沿AI模型开发"
       ],
-      "readingNote": "模型性格测试的新发现，反映了对 AI 交互方式的关注。",
-      "verifiedAt": "2026.12.24",
+      "readingNote": "标志着NVIDIA在AI产业链中的关键角色再度确立。",
+      "verifiedAt": "2026.12.25",
       "verificationUrls": [
-        "https://micjm.com/blog/opus-5.6-most-condescending/"
+        "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
       ]
     },
     {
-      "id": "20261224-ai-03",
+      "id": "20261225-ai-03",
       "category": "ai",
-      "title": "Firecracker 与 GVisor 在 AI 代理沙箱的对决",
-      "originalTitle": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "source": "e2b.dev",
-      "sourceOrg": "e2b.dev",
-      "sourceDate": "2026.12.24",
-      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "title": "入门指南：开源AI模型实战",
+      "originalTitle": "Getting Started with Open Models",
+      "source": "gist.github.com",
+      "sourceOrg": "gist.github.com",
+      "sourceDate": "2026.12.21",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
       "tags": [
-        "AI 代理",
-        "沙箱技术"
+        "开源AI",
+        "开发教程"
       ],
-      "summary": "对比 Firecracker 与 GVisor 两种虚拟化技术在 AI 代理沙箱环境中的性能与安全性差异，帮助开发者选择更适合的方案。",
+      "summary": "提供Open Models入门教程，指导开发者如何获取、部署和使用开源大模型进行实际应用。",
       "highlights": [
-        "对比两大沙箱技术",
-        "关注安全与性能平衡"
+        "Open Models入门指南",
+        "部署与实战应用"
       ],
-      "readingNote": "AI 部署安全的技术选型参考。",
-      "verifiedAt": "2026.12.24",
+      "readingNote": "降低门槛助力开发者快速拥抱AI技术。",
+      "verifiedAt": "2026.12.25",
       "verificationUrls": [
-        "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes"
+        "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
       ]
     },
     {
-      "id": "20261224-hero-01",
+      "id": "20261225-hero-01",
       "category": "hero",
-      "title": "《复仇者联盟：末日》红色浩克中后戏份解析",
-      "originalTitle": "Avengers: Doomsday's Red Hulk Post-Credits Scene Explained By Directors",
+      "title": "漫威电影《复仇者大乱斗》中为什么叫史蒂夫·罗杰斯“流浪者”",
+      "originalTitle": "Why Steve Rogers Is Called Nomad In Avengers: Doomsday",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.24",
-      "url": "https://www.slashfilm.com/2355813/avengers-doomsday-red-hulk-post-credits-scene-explained-directors/",
+      "sourceDate": "2026.12.25",
+      "url": "https://www.slashfilm.com/2356207/why-steve-rogers-called-nomad-avengers-doomsday/",
       "tags": [
         "漫威",
-        "电影",
-        "复仇者联盟"
+        "复仇者大乱斗",
+        "史蒂夫·罗杰斯"
       ],
-      "summary": "《复仇者联盟：末日》的中后戏份被指为MCU最奇怪的预告之一。导演安东尼和乔·russo坦言，这种出人意料的设计正是他们想要的效果，旨在制造话题与悬念。",
+      "summary": "克里斯·伊万斯饰演的史蒂夫·罗杰斯在《复仇者大乱斗》中被简称为‘流浪者’。这在漫威漫画设定中有特殊含义，引发粉丝对角色命运的猜测。",
       "highlights": [
-        "导演有意为之制造奇效",
-        "中后戏成为MCU最离奇预告"
+        "史蒂夫·罗杰斯在片中被叫流浪者",
+        "该称号在漫画中有重要背景"
       ],
-      "readingNote": "中后戏虽短，却暗流涌动，引发粉丝对新角色与剧情的无限遐想。",
-      "verifiedAt": "2026.12.24",
+      "readingNote": "这可能暗示罗杰斯暂时放弃了盾牌和队长身份，期待剧情后续发展。",
+      "verifiedAt": "2026.12.25",
       "verificationUrls": [
-        "https://www.slashfilm.com/2355813/avengers-doomsday-red-hulk-post-credits-scene-explained-directors/"
+        "https://www.slashfilm.com/2356207/why-steve-rogers-called-nomad-avengers-doomsday/"
       ]
     },
     {
-      "id": "20261224-hero-02",
+      "id": "20261225-hero-02",
       "category": "hero",
-      "title": "《复仇者联盟：末日》托尼·斯塔克结局场景解析",
-      "originalTitle": "Avengers: Doomsday's Tony Stark Ending Scene Explained By The Directors",
+      "title": "《复仇者大乱斗》联合导演乔·鲁索称粉丝忘了漫威是给孩子看的",
+      "originalTitle": "Avengers: Doomsday Co-Director Joe Russo Thinks Fans Forget Marvel Makes Movies For Kids",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.24",
-      "url": "https://www.slashfilm.com/2355780/avengers-doomsday-tony-stark-ending-scene-explained-directors/",
+      "sourceDate": "2026.12.25",
+      "url": "https://www.slashfilm.com/2355895/avengers-doomsday-fans-forget-marvel-movies-kids/",
       "tags": [
-        "漫威",
-        "电影",
-        "复仇者联盟"
+        "复仇者大乱斗",
+        "乔·鲁索",
+        "电影定位"
       ],
-      "summary": "剧透警告！《复仇者联盟：末日》引入另一个托尼·斯塔克，导演安东尼和乔·russo正聊论这一情节的深远意义。该场景可能暗示多元宇宙下的角色命运与替代方案。",
+      "summary": "《复仇者大乱斗》联合导演乔·鲁索提醒观众该电影是为儿童设计的，但这似乎是对批评的辩解，且与他 earlier 的表态形成矛盾。",
       "highlights": [
-        "引入替代版托尼·斯塔克",
-        "探讨多元宇宙命运意义"
+        "乔·鲁索称电影是给孩子看的",
+        "引发关于电影定位的讨论"
       ],
-      "readingNote": "多元宇宙设定下，托尼的归来不再是简单的复活，而是命运的重塑。",
-      "verifiedAt": "2026.12.24",
+      "readingNote": "成人向的深度与儿童向的娱乐之间的平衡始终是漫威讨论的热点。",
+      "verifiedAt": "2026.12.25",
       "verificationUrls": [
-        "https://www.slashfilm.com/2355780/avengers-doomsday-tony-stark-ending-scene-explained-directors/"
+        "https://www.slashfilm.com/2355895/avengers-doomsday-fans-forget-marvel-movies-kids/"
       ]
     },
     {
-      "id": "20261224-hero-03",
+      "id": "20261225-hero-03",
       "category": "hero",
-      "title": "漫威确认关于《秘密战争》的长期粉丝理论",
-      "originalTitle": "Marvel Just Confirmed A Long-Running Fan Theory About Avengers: Secret Wars",
-      "source": "denofgeek.com",
-      "sourceOrg": "denofgeek.com",
-      "sourceDate": "2026.12.24",
-      "url": "https://www.denofgeek.com/movies/marvel-confirmed-long-running-fan-theory-about-avengers-secret-wars/",
+      "title": "PlatinumGames暂停开发超级英雄游戏项目G.G",
+      "originalTitle": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
+      "source": "eurogamer.net",
+      "sourceOrg": "eurogamer.net",
+      "sourceDate": "2026.12.23",
+      "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
       "tags": [
-        "漫威",
-        "理论",
-        "秘密战争"
+        "PlatinumGa",
+        "项目G.G",
+        "超级英雄游戏"
       ],
-      "summary": "文章含《末日》剧透。早前乔和安东尼·russo接受Omelete访谈时提及，他们对《末日》和《秘密战争》的处理方式证实了粉丝间长期流传的某些设想，官方正式回应了这些猜测。",
+      "summary": "日本工作室PlatinumGames暂停了自2020年公布以来一直未动静的超级英雄游戏项目‘项目G.G’。工作室表示进行了‘根本性思考’以改变制作游戏的方式。",
       "highlights": [
-        "确认粉丝长期理论",
-        "官方回应设定细节"
+        "项目G.G暂停开发",
+        "工作室进行根本性思考"
       ],
-      "readingNote": "官方终结了粉丝的推测游戏，为大结局定下了某种既定基调。",
-      "verifiedAt": "2026.12.24",
+      "readingNote": "这款游戏的前景备受关注，暂停可能是工作室调整策略的结果。",
+      "verifiedAt": "2026.12.25",
       "verificationUrls": [
-        "https://www.denofgeek.com/movies/marvel-confirmed-long-running-fan-theory-about-avengers-secret-wars/"
+        "https://www.eurogamer.net/platinum-games-project-gg-suspended-development"
       ]
     },
     {
-      "id": "20261224-game-01",
+      "id": "20261225-game-01",
       "category": "game",
-      "title": "System Shock 2 敌人枪械动画怪因开发者忘记录入动作捕捉",
-      "originalTitle": "System Shock 2's NPCs had such unusual shooting animations because the developers forgot to record mocap for enemies with guns",
+      "title": "《流亡之路2》卡鲁派系将于周末开启大规模腐蚀攻势",
+      "originalTitle": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.24",
-      "url": "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/",
+      "sourceDate": "2026.12.25",
+      "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
       "tags": [
-        "System Sho",
-        "游戏开发",
-        "动作捕捉"
+        "流亡之路2",
+        "更新活动",
+        "PvE"
       ],
-      "summary": "PC游戏《System Shock 2》敌人枪械射击动画异常，原因是开发者未录入敌方角色的动作捕捉数据，导致射击动作显得生硬诡异。",
+      "summary": "pcgamer报道，游戏将在周末推出‘武器级腐蚀’新内容，玩家需小心这股强大力量可能带来的意外后果。",
       "highlights": [
-        "敌人枪械动画异常",
-        "归因于开发者遗漏动作捕捉"
+        "Karui派系将登场",
+        "新增‘武器级腐蚀’内容"
       ],
-      "readingNote": "原本恐怖氛围的破坏，提醒我们技术细节对游戏体验的关键作用。",
-      "verifiedAt": "2026.12.24",
+      "readingNote": "这波‘武器级’的腐蚀力量，玩家准备好了吗？",
+      "verifiedAt": "2026.12.25",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/fps/system-shock-2s-npcs-had-such-unusual-shooting-animations-because-the-developers-forgot-to-record-mocap-for-enemies-with-guns/"
+        "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/"
       ]
     },
     {
-      "id": "20261224-game-02",
+      "id": "20261225-game-02",
       "category": "game",
-      "title": "《乐高 incredibles》在 95% 大促中从 Steam 下架",
-      "originalTitle": "Lego Incredibles game delisted from Steam in the middle of a 95% off sale",
+      "title": "《寄生兽》四代开发商：玩家只想‘破坏东西’很有趣",
+      "originalTitle": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.24",
-      "url": "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/",
+      "sourceDate": "2026.12.25",
+      "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
       "tags": [
-        "Steam",
-        "乐高 Incredi",
-        "游戏下架"
+        "Fable 4",
+        "开发日志",
+        "玩法设计"
       ],
-      "summary": "《乐高 Incredibles》在 Steam 上进行 95% 折扣促销期间被下架，原有 87% 的好评用户评价似乎未能阻止其下架命运。",
+      "summary": "pcgamer报道，Fable 4团队支持玩家破坏行为，认为这本质有趣，就像拿掉模拟人生的泳池梯子一样。",
       "highlights": [
-        "95%大促期间下架",
-        "原有好评用户评价 87%"
+        "支持‘破坏玩法’",
+        "设计理念：有趣即是正义"
       ],
-      "readingNote": "大促期间下架引发玩家好奇，数字版游戏的流通性仍有悬念。",
-      "verifiedAt": "2026.12.24",
+      "readingNote": "想破坏点啥？这游戏大概允许你肆无忌惮。",
+      "verifiedAt": "2026.12.25",
       "verificationUrls": [
-        "https://www.pcgamer.com/software/platforms/lego-incredibles-game-delisted-from-steam-in-the-middle-of-a-95-percent-off-sale/"
+        "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/"
       ]
     },
     {
-      "id": "20261224-game-03",
+      "id": "20261225-game-03",
       "category": "game",
-      "title": "《最终幻想 7 重生》终章让玩家自选 Chadley 提示频率",
-      "originalTitle": "After suffering through two RPGs worth of Chadley, Final Fantasy 7 Revelation is finally letting players choose \"how frequently they receive guidance\"",
+      "title": "卡普空称近期成功秘诀是优质QA",
+      "originalTitle": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
       "sourceDate": "2026.12.24",
-      "url": "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance",
+      "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
       "tags": [
-        "最终幻想 7 重生",
-        "Chadley",
-        "玩家体验"
+        "卡普空",
+        "游戏质量",
+        "行业新闻"
       ],
-      "summary": "经历两部 RPG 量级的 Chadley 后，《最终幻想 7 重生》三部曲终章将允许玩家自行选择接收指引的频率，以减轻玩家负担。",
+      "summary": "eurogamer报道，卡普空高管表示优秀的质量保证团队是其能发布多款精良游戏的‘巨大因素’。",
       "highlights": [
-        "Chadley 提示频率可调",
-        "回应长期玩家吐槽"
+        "QA团队功不可没",
+        "是成功的关键因素"
       ],
-      "readingNote": "开发商对玩家反馈的回应，体现了游戏服务的迭代性。",
-      "verifiedAt": "2026.12.24",
+      "readingNote": "幕后英雄终获赞誉，品质源于细节。",
+      "verifiedAt": "2026.12.25",
       "verificationUrls": [
-        "https://www.eurogamer.net/final-fantasy-7-revelation-chadley-how-frequently-they-receive-guidance"
+        "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success"
       ]
     }
   ]
