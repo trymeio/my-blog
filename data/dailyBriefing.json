@@ -1,87 +1,112 @@
 {
   "edition": {
-    "date": "2026.12.25",
-    "weekday": "周五",
+    "date": "2026.12.26",
+    "weekday": "周六",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261225-ai-01",
+      "id": "20261226-ai-01",
       "category": "ai",
-      "title": "开源AI支持者在华盛顿集结备战",
-      "originalTitle": "Open-source AI backers are organizing for a Washington fight",
-      "source": "semafor.com",
-      "sourceOrg": "semafor.com",
-      "sourceDate": "2026.12.24",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "title": "Inference Coop 官方文档发布",
+      "originalTitle": "Inference Cooperative",
+      "source": "docs.inference.coop",
+      "sourceOrg": "docs.inference.coop",
+      "sourceDate": "2026.12.25",
+      "url": "https://docs.inference.coop/",
       "tags": [
-        "AI政策",
-        "开源技术"
+        "AI",
+        "技术文档"
       ],
-      "summary": "美国政界与产业界的开源AI阵营正加强游说与组织，准备在华盛顿展开政策博弈与立法防御。",
+      "summary": "Inference Coop 发布官方文档网站，旨在为用户提供关于其推理服务的技术指南与资源。",
       "highlights": [
-        "开源AI阵营组织华盛顿行动",
-        "面对政策与立法挑战"
+        "官方文档上线",
+        "提供技术资源"
       ],
-      "readingNote": "开源阵营的政治布局凸显技术治理的重要性。",
-      "verifiedAt": "2026.12.25",
+      "readingNote": "开源社区常见的文档发布行为，关注其服务定位。",
+      "verifiedAt": "2026.12.26",
       "verificationUrls": [
-        "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+        "https://docs.inference.coop/"
       ]
     },
     {
-      "id": "20261225-ai-02",
+      "id": "20261226-ai-02",
       "category": "ai",
-      "title": "黄仁勋：NVIDIA将成为前沿AI模型公司",
-      "originalTitle": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "source": "vectorwire.ai",
-      "sourceOrg": "vectorwire.ai",
-      "sourceDate": "2026.12.24",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "title": "Anthropic 员工确认 Opus 5.6 规则偏执",
+      "originalTitle": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "source": "twitter.com",
+      "sourceOrg": "twitter.com",
+      "sourceDate": "2026.12.26",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "tags": [
-        "NVIDIA",
-        "AI模型"
+        "AI",
+        "模型行为"
       ],
-      "summary": "NVIDIA创始人黄仁勋宣称公司将转型专注前沿AI模型开发，强化在生成式AI领域的核心竞争力。",
+      "summary": "Anthropic 员工在社交媒体确认 Opus 5.6 模型对规则和防护机制表现出过度谨慎的‘偏执’行为，引发讨论。",
       "highlights": [
-        "黄仁勋宣布转型方向",
-        "聚焦前沿AI模型开发"
+        "员工确认规则偏执",
+        "Opus 5.6 表现"
       ],
-      "readingNote": "标志着NVIDIA在AI产业链中的关键角色再度确立。",
-      "verifiedAt": "2026.12.25",
+      "readingNote": "模型安全性与可控性的典型争议点，值得持续关注。",
+      "verifiedAt": "2026.12.26",
       "verificationUrls": [
-        "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+        "https://twitter.com/_sholtodouglas/status/2136543791209455758"
       ]
     },
     {
-      "id": "20261225-ai-03",
+      "id": "20261226-ai-03",
       "category": "ai",
-      "title": "入门指南：开源AI模型实战",
-      "originalTitle": "Getting Started with Open Models",
-      "source": "gist.github.com",
-      "sourceOrg": "gist.github.com",
-      "sourceDate": "2026.12.21",
-      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "title": "Anthropic 是否使用被退出的 Claude 轨迹",
+      "originalTitle": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "source": "news.ycombinator.com",
+      "sourceOrg": "news.ycombinator.com",
+      "sourceDate": "2026.12.25",
+      "url": "https://news.ycombinator.com/item?id=51050528",
       "tags": [
-        "开源AI",
-        "开发教程"
+        "AI",
+        "数据隐私"
       ],
-      "summary": "提供Open Models入门教程，指导开发者如何获取、部署和使用开源大模型进行实际应用。",
+      "summary": "Hacker News 讨论 Anthropic 是否利用用户标记为‘退出’的 Claude 数据来构建强化学习环境。",
       "highlights": [
-        "Open Models入门指南",
-        "部署与实战应用"
+        "数据使用争议",
+        "RL 环境构建"
       ],
-      "readingNote": "降低门槛助力开发者快速拥抱AI技术。",
-      "verifiedAt": "2026.12.25",
+      "readingNote": "涉及用户数据使用伦理的热点话题，需谨慎对待。",
+      "verifiedAt": "2026.12.26",
       "verificationUrls": [
-        "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0"
+        "https://news.ycombinator.com/item?id=51050528"
       ]
     },
     {
-      "id": "20261225-hero-01",
+      "id": "20261226-hero-01",
       "category": "hero",
-      "title": "漫威电影《复仇者大乱斗》中为什么叫史蒂夫·罗杰斯“流浪者”",
+      "title": "为什么《复仇者联盟：末日》不聚焦奇异博士与女巫",
+      "originalTitle": "Why Avengers: Doomsday Didn't Focus On Doctor Strange And Scarlet Witch",
+      "source": "slashfilm.com",
+      "sourceOrg": "slashfilm.com",
+      "sourceDate": "2026.12.25",
+      "url": "https://www.slashfilm.com/2356251/why-avengers-doomsday-not-focus-doctor-strange-scarlet-witch/",
+      "tags": [
+        "漫威",
+        "电影改编",
+        "奇异博士"
+      ],
+      "summary": "《复仇者联盟：末日》电影聚焦主线剧情，但其原著漫画中奇异博士与女巫扮演关键角色，两者差异引发讨论。",
+      "highlights": [
+        "原著漫画设定与电影剧情显著不同",
+        "影片主线优先于角色深度探索"
+      ],
+      "readingNote": "改编时牺牲角色深度换取主线聚焦，漫威电影常见取舍。",
+      "verifiedAt": "2026.12.26",
+      "verificationUrls": [
+        "https://www.slashfilm.com/2356251/why-avengers-doomsday-not-focus-doctor-strange-scarlet-witch/"
+      ]
+    },
+    {
+      "id": "20261226-hero-02",
+      "category": "hero",
+      "title": "为什么史蒂夫·罗杰斯在《复仇者联盟：末日》被叫作‘流浪者’",
       "originalTitle": "Why Steve Rogers Is Called Nomad In Avengers: Doomsday",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
@@ -89,143 +114,116 @@
       "url": "https://www.slashfilm.com/2356207/why-steve-rogers-called-nomad-avengers-doomsday/",
       "tags": [
         "漫威",
-        "复仇者大乱斗",
-        "史蒂夫·罗杰斯"
+        "史蒂夫·罗杰斯",
+        "角色称号"
       ],
-      "summary": "克里斯·伊万斯饰演的史蒂夫·罗杰斯在《复仇者大乱斗》中被简称为‘流浪者’。这在漫威漫画设定中有特殊含义，引发粉丝对角色命运的猜测。",
+      "summary": "克里斯·伊万斯饰演的史蒂夫·罗杰斯在《复仇者联盟：末日》中被称呼为‘流浪者’，这是一个在漫威漫画中具有深远意义的称号。",
       "highlights": [
-        "史蒂夫·罗杰斯在片中被叫流浪者",
-        "该称号在漫画中有重要背景"
+        "史蒂夫·罗杰斯获流浪者称号",
+        "称号源自漫威漫画设定"
       ],
-      "readingNote": "这可能暗示罗杰斯暂时放弃了盾牌和队长身份，期待剧情后续发展。",
-      "verifiedAt": "2026.12.25",
+      "readingNote": "流浪者称号暗示角色命运转折或身份隐喻，值得关注。",
+      "verifiedAt": "2026.12.26",
       "verificationUrls": [
         "https://www.slashfilm.com/2356207/why-steve-rogers-called-nomad-avengers-doomsday/"
       ]
     },
     {
-      "id": "20261225-hero-02",
+      "id": "20261226-hero-03",
       "category": "hero",
-      "title": "《复仇者大乱斗》联合导演乔·鲁索称粉丝忘了漫威是给孩子看的",
-      "originalTitle": "Avengers: Doomsday Co-Director Joe Russo Thinks Fans Forget Marvel Makes Movies For Kids",
-      "source": "slashfilm.com",
-      "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.25",
-      "url": "https://www.slashfilm.com/2355895/avengers-doomsday-fans-forget-marvel-movies-kids/",
+      "title": "《复仇者联盟：末日》圣诞前夕票房领跑，预售2420万美元",
+      "originalTitle": "Christmas Eve Box Office: &#8216;Avengers: Doomsday&#8217; Leads With Sizable $24 Million, &#8216;Jumanji 3&#8217; Scores $5.6 Million in Previews",
+      "source": "variety.com",
+      "sourceOrg": "variety.com",
+      "sourceDate": "2026.12.26",
+      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
       "tags": [
-        "复仇者大乱斗",
-        "乔·鲁索",
-        "电影定位"
+        "票房",
+        "漫威",
+        "圣诞档"
       ],
-      "summary": "《复仇者大乱斗》联合导演乔·鲁索提醒观众该电影是为儿童设计的，但这似乎是对批评的辩解，且与他 earlier 的表态形成矛盾。",
+      "summary": "《复仇者联盟：末日》在圣诞前夕北美票房领跑，首日预售票房2420万美元，领先于《Jumanji 3》。",
       "highlights": [
-        "乔·鲁索称电影是给孩子看的",
-        "引发关于电影定位的讨论"
+        "圣诞前夕北美预售2420万美元",
+        "领先《Jumanji 3》获得560万美元预售"
       ],
-      "readingNote": "成人向的深度与儿童向的娱乐之间的平衡始终是漫威讨论的热点。",
-      "verifiedAt": "2026.12.25",
+      "readingNote": "漫威圣诞档开局强劲，续映表现值得期待。",
+      "verifiedAt": "2026.12.26",
       "verificationUrls": [
-        "https://www.slashfilm.com/2355895/avengers-doomsday-fans-forget-marvel-movies-kids/"
+        "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/"
       ]
     },
     {
-      "id": "20261225-hero-03",
-      "category": "hero",
-      "title": "PlatinumGames暂停开发超级英雄游戏项目G.G",
-      "originalTitle": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
-      "source": "eurogamer.net",
-      "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.23",
-      "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
-      "tags": [
-        "PlatinumGa",
-        "项目G.G",
-        "超级英雄游戏"
-      ],
-      "summary": "日本工作室PlatinumGames暂停了自2020年公布以来一直未动静的超级英雄游戏项目‘项目G.G’。工作室表示进行了‘根本性思考’以改变制作游戏的方式。",
-      "highlights": [
-        "项目G.G暂停开发",
-        "工作室进行根本性思考"
-      ],
-      "readingNote": "这款游戏的前景备受关注，暂停可能是工作室调整策略的结果。",
-      "verifiedAt": "2026.12.25",
-      "verificationUrls": [
-        "https://www.eurogamer.net/platinum-games-project-gg-suspended-development"
-      ]
-    },
-    {
-      "id": "20261225-game-01",
+      "id": "20261226-game-01",
       "category": "game",
-      "title": "《流亡之路2》卡鲁派系将于周末开启大规模腐蚀攻势",
-      "originalTitle": "On Saturday, Path of Exile 2's Karui faction is set to unleash a 'weapon of mass corruption' on its foes",
+      "title": "2026年圣诞节PC游戏促销活动",
+      "originalTitle": "Boxing Day PC gaming deals 2026",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.25",
-      "url": "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/",
+      "sourceDate": "2026.12.26",
+      "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
       "tags": [
-        "流亡之路2",
-        "更新活动",
-        "PvE"
+        "促销",
+        "PC硬件",
+        "折扣"
       ],
-      "summary": "pcgamer报道，游戏将在周末推出‘武器级腐蚀’新内容，玩家需小心这股强大力量可能带来的意外后果。",
+      "summary": "一年一度的圣诞促销已开启，PC游戏硬件和装备迎来年底最大折扣，玩家可以优惠价购买心仪的游戏周边与设备。",
       "highlights": [
-        "Karui派系将登场",
-        "新增‘武器级腐蚀’内容"
+        "年度末大促销来袭",
+        "游戏硬件装备大幅降价"
       ],
-      "readingNote": "这波‘武器级’的腐蚀力量，玩家准备好了吗？",
-      "verifiedAt": "2026.12.25",
+      "readingNote": "年末购物好时机，不容错过的性价比之选。",
+      "verifiedAt": "2026.12.26",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/rpg/on-saturday-path-of-exile-2s-karui-faction-is-set-to-unleash-a-weapon-of-mass-corruption-on-its-foes/"
+        "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/"
       ]
     },
     {
-      "id": "20261225-game-02",
+      "id": "20261226-game-02",
       "category": "game",
-      "title": "《寄生兽》四代开发商：玩家只想‘破坏东西’很有趣",
-      "originalTitle": "Fable 4 devs support 'players who just want to break shit' because it's 'inherently funny': 'It's like taking away the swimming pool steps from your Sims'",
+      "title": "DLSS 5：是否仍值得关注？",
+      "originalTitle": "Genuine question: does anyone really care about DLSS 5 now?",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.25",
-      "url": "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/",
+      "sourceDate": "2026.12.26",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
       "tags": [
-        "Fable 4",
-        "开发日志",
-        "玩法设计"
+        "显卡技术",
+        "AI渲染"
       ],
-      "summary": "pcgamer报道，Fable 4团队支持玩家破坏行为，认为这本质有趣，就像拿掉模拟人生的泳池梯子一样。",
+      "summary": "DLSS 5从AI争议焦点转变为默默运行的图形功能，大多数玩家或将长期忽略这项技术的更新与变化。",
       "highlights": [
-        "支持‘破坏玩法’",
-        "设计理念：有趣即是正义"
+        "从热议到默默",
+        "图形功能常被忽视"
       ],
-      "readingNote": "想破坏点啥？这游戏大概允许你肆无忌惮。",
-      "verifiedAt": "2026.12.25",
+      "readingNote": "技术迭代快，玩家关注度已下降。",
+      "verifiedAt": "2026.12.26",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/rpg/fable-4-devs-support-players-who-just-want-to-break-shit-because-its-inherently-funny-its-like-taking-away-the-swimming-pool-steps-from-your-sims/"
+        "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/"
       ]
     },
     {
-      "id": "20261225-game-03",
+      "id": "20261226-game-03",
       "category": "game",
-      "title": "卡普空称近期成功秘诀是优质QA",
-      "originalTitle": "What's the secret of Capcom's recent success? Good QA, company says - it's \"a huge factor enabling Capcom to do what it's been able to do\"",
+      "title": "节日期间值得一玩的游戏推荐",
+      "originalTitle": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.24",
-      "url": "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success",
+      "sourceDate": "2026.12.25",
+      "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
       "tags": [
-        "卡普空",
-        "游戏质量",
-        "行业新闻"
+        "游戏推荐",
+        "节日"
       ],
-      "summary": "eurogamer报道，卡普空高管表示优秀的质量保证团队是其能发布多款精良游戏的‘巨大因素’。",
+      "summary": "Eurogamer发布节日特辑，推荐了数款在假期中值得尝试的游戏，内容足够有趣引人入胜，不容错过。",
       "highlights": [
-        "QA团队功不可没",
-        "是成功的关键因素"
+        "节日特辑推荐",
+        "好玩游戏不容忽"
       ],
-      "readingNote": "幕后英雄终获赞誉，品质源于细节。",
-      "verifiedAt": "2026.12.25",
+      "readingNote": "假期游戏清单，值得一试。",
+      "verifiedAt": "2026.12.26",
       "verificationUrls": [
-        "https://www.eurogamer.net/capcom-producer-praises-qa-team-secret-to-success"
+        "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026"
       ]
     }
   ]
