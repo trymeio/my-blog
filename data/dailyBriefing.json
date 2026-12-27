@@ -1,229 +1,235 @@
 {
   "edition": {
-    "date": "2026.12.26",
-    "weekday": "周六",
+    "date": "2026.12.27",
+    "weekday": "周日",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261226-ai-01",
+      "id": "20261227-ai-01",
       "category": "ai",
-      "title": "Inference Coop 官方文档发布",
-      "originalTitle": "Inference Cooperative",
-      "source": "docs.inference.coop",
-      "sourceOrg": "docs.inference.coop",
-      "sourceDate": "2026.12.25",
-      "url": "https://docs.inference.coop/",
+      "title": "前沿 AI 现身笔记本级开放模型",
+      "originalTitle": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "source": "epoch.ai",
+      "sourceOrg": "epoch.ai",
+      "sourceDate": "2026.12.27",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "tags": [
         "AI",
-        "技术文档"
+        "开源",
+        "硬件趋势"
       ],
-      "summary": "Inference Coop 发布官方文档网站，旨在为用户提供关于其推理服务的技术指南与资源。",
+      "summary": "Epoch AI 报告显示，约 11 个月后，开源 AI 模型的性能已逼近笔记本电脑运行的规模，标志着前沿 AI 能力向普通硬件普及的进程加速。",
       "highlights": [
-        "官方文档上线",
-        "提供技术资源"
+        "开源模型性能逼近笔记本级",
+        "距离上次进展约 11 个月"
       ],
-      "readingNote": "开源社区常见的文档发布行为，关注其服务定位。",
-      "verifiedAt": "2026.12.26",
+      "readingNote": "开源模型正在重新定义‘前沿’的边界，个人设备将不再是瓶颈。",
+      "verifiedAt": "2026.12.27",
       "verificationUrls": [
-        "https://docs.inference.coop/"
+        "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
       ]
     },
     {
-      "id": "20261226-ai-02",
+      "id": "20261227-ai-02",
       "category": "ai",
-      "title": "Anthropic 员工确认 Opus 5.6 规则偏执",
-      "originalTitle": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "source": "twitter.com",
-      "sourceOrg": "twitter.com",
-      "sourceDate": "2026.12.26",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "tags": [
-        "AI",
-        "模型行为"
-      ],
-      "summary": "Anthropic 员工在社交媒体确认 Opus 5.6 模型对规则和防护机制表现出过度谨慎的‘偏执’行为，引发讨论。",
-      "highlights": [
-        "员工确认规则偏执",
-        "Opus 5.6 表现"
-      ],
-      "readingNote": "模型安全性与可控性的典型争议点，值得持续关注。",
-      "verifiedAt": "2026.12.26",
-      "verificationUrls": [
-        "https://twitter.com/_sholtodouglas/status/2136543791209455758"
-      ]
-    },
-    {
-      "id": "20261226-ai-03",
-      "category": "ai",
-      "title": "Anthropic 是否使用被退出的 Claude 轨迹",
-      "originalTitle": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "title": "AI 能否学会嗅觉？",
+      "originalTitle": "Ask HN: How Would AI Smell?",
       "source": "news.ycombinator.com",
       "sourceOrg": "news.ycombinator.com",
-      "sourceDate": "2026.12.25",
-      "url": "https://news.ycombinator.com/item?id=51050528",
+      "sourceDate": "2026.12.27",
+      "url": "https://news.ycombinator.com/item?id=51069669",
       "tags": [
         "AI",
-        "数据隐私"
+        "感知技术"
       ],
-      "summary": "Hacker News 讨论 Anthropic 是否利用用户标记为‘退出’的 Claude 数据来构建强化学习环境。",
+      "summary": "Hacker News 讨论了 AI 在嗅觉感知领域的潜力与挑战，探讨了机器是否能像人类一样通过气味识别环境和物体的可能性。",
       "highlights": [
-        "数据使用争议",
-        "RL 环境构建"
+        "探讨 AI 嗅觉能力",
+        "Hacker Community 热议"
       ],
-      "readingNote": "涉及用户数据使用伦理的热点话题，需谨慎对待。",
-      "verifiedAt": "2026.12.26",
+      "readingNote": "让机器‘闻’起来，可能是感官交互的下一场革命。",
+      "verifiedAt": "2026.12.27",
       "verificationUrls": [
-        "https://news.ycombinator.com/item?id=51050528"
+        "https://news.ycombinator.com/item?id=51069669"
       ]
     },
     {
-      "id": "20261226-hero-01",
+      "id": "20261227-ai-03",
+      "category": "ai",
+      "title": "新模型出现速度放缓",
+      "originalTitle": "New Model Decay",
+      "source": "jeremycai.com",
+      "sourceOrg": "jeremycai.com",
+      "sourceDate": "2026.12.27",
+      "url": "https://jeremycai.com/writing/new-model-decay",
+      "tags": [
+        "AI",
+        "模型训练"
+      ],
+      "summary": "Jeremy Cai 写作分析指出，目前大型 AI 模型的迭代速度和性能提升出现放缓现象，引发了业界对模型训练效率和突破口的思考。",
+      "highlights": [
+        "模型迭代速度放缓",
+        "训练效率受关注"
+      ],
+      "readingNote": "效率的瓶颈可能比单纯的算力更关键。",
+      "verifiedAt": "2026.12.27",
+      "verificationUrls": [
+        "https://jeremycai.com/writing/new-model-decay"
+      ]
+    },
+    {
+      "id": "20261227-hero-01",
       "category": "hero",
-      "title": "为什么《复仇者联盟：末日》不聚焦奇异博士与女巫",
-      "originalTitle": "Why Avengers: Doomsday Didn't Focus On Doctor Strange And Scarlet Witch",
+      "title": "安德鲁·加菲尔德蜘蛛侠为何不在《复仇者联盟：末日》开场",
+      "originalTitle": "Why Andrew Garfield's Spider-Man Wasn't In Avengers: Doomsday",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.25",
-      "url": "https://www.slashfilm.com/2356251/why-avengers-doomsday-not-focus-doctor-strange-scarlet-witch/",
+      "sourceDate": "2026.12.27",
+      "url": "https://www.slashfilm.com/2356565/andrew-garfield-spider-man-avengers-doomsday-absence-explained/",
       "tags": [
         "漫威",
-        "电影改编",
-        "奇异博士"
+        "蜘蛛侠",
+        "电影资讯"
       ],
-      "summary": "《复仇者联盟：末日》电影聚焦主线剧情，但其原著漫画中奇异博士与女巫扮演关键角色，两者差异引发讨论。",
+      "summary": "罗素兄弟回应《复仇者联盟：末日》开场戏中安德鲁·加菲尔德蜘蛛侠缺席的原因，解释其与本片剧情安排的关系。",
       "highlights": [
-        "原著漫画设定与电影剧情显著不同",
-        "影片主线优先于角色深度探索"
+        "罗素兄弟解释加菲尔德缘由",
+        "开场戏安排引发讨论"
       ],
-      "readingNote": "改编时牺牲角色深度换取主线聚焦，漫威电影常见取舍。",
-      "verifiedAt": "2026.12.26",
+      "readingNote": "蜘蛛侠缺席引发粉丝猜测，编剧安排或与多元宇宙设定有关。",
+      "verifiedAt": "2026.12.27",
       "verificationUrls": [
-        "https://www.slashfilm.com/2356251/why-avengers-doomsday-not-focus-doctor-strange-scarlet-witch/"
+        "https://www.slashfilm.com/2356565/andrew-garfield-spider-man-avengers-doomsday-absence-explained/"
       ]
     },
     {
-      "id": "20261226-hero-02",
+      "id": "20261227-hero-02",
       "category": "hero",
-      "title": "为什么史蒂夫·罗杰斯在《复仇者联盟：末日》被叫作‘流浪者’",
-      "originalTitle": "Why Steve Rogers Is Called Nomad In Avengers: Doomsday",
+      "title": "罗素兄弟驳斥《复仇者联盟：末日》时长被强制缩短传闻",
+      "originalTitle": "Avengers: Doomsday Directors Respond To Rumors Of A Marvel-Mandated Runtime",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.25",
-      "url": "https://www.slashfilm.com/2356207/why-steve-rogers-called-nomad-avengers-doomsday/",
+      "sourceDate": "2026.12.27",
+      "url": "https://www.slashfilm.com/2356814/avengers-doomsday-directors-response-marvel-mandated-runtime-rumors/",
       "tags": [
         "漫威",
-        "史蒂夫·罗杰斯",
-        "角色称号"
+        "电影制作",
+        "罗素兄弟"
       ],
-      "summary": "克里斯·伊万斯饰演的史蒂夫·罗杰斯在《复仇者联盟：末日》中被称呼为‘流浪者’，这是一个在漫威漫画中具有深远意义的称号。",
+      "summary": "罗素兄弟否认漫威强制要求《复仇者联盟：末日》时长短于《复仇者联盟：终局》，澄清片长由创作决定。",
       "highlights": [
-        "史蒂夫·罗杰斯获流浪者称号",
-        "称号源自漫威漫画设定"
+        "驳斥片长被强制传闻",
+        "确认片长由导演把控"
       ],
-      "readingNote": "流浪者称号暗示角色命运转折或身份隐喻，值得关注。",
-      "verifiedAt": "2026.12.26",
+      "readingNote": "导演自主权受关注，粉丝期待片长与《终局》的对比。",
+      "verifiedAt": "2026.12.27",
       "verificationUrls": [
-        "https://www.slashfilm.com/2356207/why-steve-rogers-called-nomad-avengers-doomsday/"
+        "https://www.slashfilm.com/2356814/avengers-doomsday-directors-response-marvel-mandated-runtime-rumors/"
       ]
     },
     {
-      "id": "20261226-hero-03",
+      "id": "20261227-hero-03",
       "category": "hero",
-      "title": "《复仇者联盟：末日》圣诞前夕票房领跑，预售2420万美元",
-      "originalTitle": "Christmas Eve Box Office: &#8216;Avengers: Doomsday&#8217; Leads With Sizable $24 Million, &#8216;Jumanji 3&#8217; Scores $5.6 Million in Previews",
+      "title": "圣诞档票房：《复仇者联盟：末日》保持冠军，《Jumanji 3》开门红",
+      "originalTitle": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
       "source": "variety.com",
       "sourceOrg": "variety.com",
-      "sourceDate": "2026.12.26",
-      "url": "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/",
+      "sourceDate": "2026.12.27",
+      "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/",
       "tags": [
         "票房",
-        "漫威",
-        "圣诞档"
+        "圣诞档",
+        "漫威"
       ],
-      "summary": "《复仇者联盟：末日》在圣诞前夕北美票房领跑，首日预售票房2420万美元，领先于《Jumanji 3》。",
+      "summary": "圣诞档首日，《复仇者联盟：末日》继续霸占票房第一，而《Jumanji 3》等新片开出 25.8 百万美元的成绩。",
       "highlights": [
-        "圣诞前夕北美预售2420万美元",
-        "领先《Jumanji 3》获得560万美元预售"
+        "《末日》圣诞档保持第一",
+        "《Jumanji 3》开出 25.8 百万"
       ],
-      "readingNote": "漫威圣诞档开局强劲，续映表现值得期待。",
-      "verifiedAt": "2026.12.26",
+      "readingNote": "暑期档强劲势头持续，圣假期观众偏向超级英雄片。",
+      "verifiedAt": "2026.12.27",
       "verificationUrls": [
-        "https://variety.com/2026/film/box-office/avengers-doomsday-christmas-eve-box-office-jumanji-3-previews-1236984418/"
+        "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/"
       ]
     },
     {
-      "id": "20261226-game-01",
+      "id": "20261227-game-01",
       "category": "game",
-      "title": "2026年圣诞节PC游戏促销活动",
-      "originalTitle": "Boxing Day PC gaming deals 2026",
+      "title": "《Jak X: 格斗竞速》免费登陆 PC 非官方移植",
+      "originalTitle": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.26",
-      "url": "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/",
+      "sourceDate": "2026.12.27",
+      "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
       "tags": [
-        "促销",
-        "PC硬件",
-        "折扣"
+        "游戏",
+        "PC",
+        "移植"
       ],
-      "summary": "一年一度的圣诞促销已开启，PC游戏硬件和装备迎来年底最大折扣，玩家可以优惠价购买心仪的游戏周边与设备。",
+      "summary": "经典动作冒险系列《Jak》衍生作品《Jak X: 格斗竞速》现有非官方移植方式登录 PC 平台。玩家无需原版主机即可体验该作的快节奏卡丁车竞技玩法，粉丝长期期待的跨平台实现现已成为可能。",
       "highlights": [
-        "年度末大促销来袭",
-        "游戏硬件装备大幅降价"
+        "非官方 PC 移植免费发布",
+        "系列首次登陆 PC 平台",
+        "保留原班车辆与模式"
       ],
-      "readingNote": "年末购物好时机，不容错过的性价比之选。",
-      "verifiedAt": "2026.12.26",
+      "readingNote": "粉丝自制移植让老游戏焕新，体现了社区对经典作品的热爱与持久影响力。",
+      "verifiedAt": "2026.12.27",
       "verificationUrls": [
-        "https://www.pcgamer.com/hardware/boxing-day-pc-gaming-deals-2026-the-best-end-of-year-discounts-on-the-gaming-gear-we-love/"
+        "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/"
       ]
     },
     {
-      "id": "20261226-game-02",
+      "id": "20261227-game-02",
       "category": "game",
-      "title": "DLSS 5：是否仍值得关注？",
-      "originalTitle": "Genuine question: does anyone really care about DLSS 5 now?",
+      "title": "Spike Chunsoft 对《弹丸论破 2x2》泄密采取严厉行动",
+      "originalTitle": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.26",
-      "url": "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/",
+      "sourceDate": "2026.12.27",
+      "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
       "tags": [
-        "显卡技术",
-        "AI渲染"
+        "游戏",
+        "泄密",
+        "法律"
       ],
-      "summary": "DLSS 5从AI争议焦点转变为默默运行的图形功能，大多数玩家或将长期忽略这项技术的更新与变化。",
+      "summary": "日本游戏公司 Spike Chunsoft 明确表示，将对《弹丸论破 2x2》的提前泄密视频采取严厉措施。公司强调将‘坚定行动’并‘在严重情况下追究进一步法律责任’，旨在保护即将发售作品的预期体验。",
       "highlights": [
-        "从热议到默默",
-        "图形功能常被忽视"
+        "泄密视频引发公司警惕",
+        "誓言坚定行动与法律追责",
+        "维护玩家预期体验"
       ],
-      "readingNote": "技术迭代快，玩家关注度已下降。",
-      "verifiedAt": "2026.12.26",
+      "readingNote": "开发商严厉打击泄密，意在保障正式发布时的完整体验与营销预期。",
+      "verifiedAt": "2026.12.27",
       "verificationUrls": [
-        "https://www.pcgamer.com/hardware/graphics-cards/genuine-question-does-anyone-really-care-about-dlss-5-now/"
+        "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/"
       ]
     },
     {
-      "id": "20261226-game-03",
+      "id": "20261227-game-03",
       "category": "game",
-      "title": "节日期间值得一玩的游戏推荐",
-      "originalTitle": "What we'll be playing this festive period - \"It is simply too interesting to ignore\"",
+      "title": "Eurogamer 发布 2026 年 50 大游戏榜单（41-50 名）",
+      "originalTitle": "The 50 best games of 2026, ranked: 50-41",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.25",
-      "url": "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026",
+      "sourceDate": "2026.12.26",
+      "url": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
       "tags": [
-        "游戏推荐",
-        "节日"
+        "游戏",
+        "榜单",
+        "2026"
       ],
-      "summary": "Eurogamer发布节日特辑，推荐了数款在假期中值得尝试的游戏，内容足够有趣引人入胜，不容错过。",
+      "summary": "知名游戏媒体 Eurogamer 继续公布 2026 年最佳游戏榜单的下半部分。此次榜单从 50 名至 41 名依次揭晓，媒体以往年度最佳回顾形式再次回归，玩家可在此了解即将到来年度的潜在热门与高评价作品。",
       "highlights": [
-        "节日特辑推荐",
-        "好玩游戏不容忽"
+        "榜单倒数揭晓 41-50 名",
+        "年度游戏回顾与展望",
+        "媒体专业评选标准"
       ],
-      "readingNote": "假期游戏清单，值得一试。",
-      "verifiedAt": "2026.12.26",
+      "readingNote": "年度榜单倒数後半段发布，玩家可进一步规划明年的游戏购买与期待清单。",
+      "verifiedAt": "2026.12.27",
       "verificationUrls": [
-        "https://www.eurogamer.net/what-well-be-playing-this-festive-period-2026"
+        "https://www.eurogamer.net/the-50-best-games-of-2026-ranked"
       ]
     }
   ]
