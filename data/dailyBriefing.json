@@ -1,235 +1,232 @@
 {
   "edition": {
-    "date": "2026.12.27",
-    "weekday": "周日",
+    "date": "2026.12.28",
+    "weekday": "周一",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261227-ai-01",
+      "id": "20261228-ai-01",
       "category": "ai",
-      "title": "前沿 AI 现身笔记本级开放模型",
-      "originalTitle": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "title": "Anthropic 工程师确认向 Claude Desktop 植入后门",
+      "originalTitle": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "source": "twitter.com",
+      "sourceOrg": "twitter.com",
+      "sourceDate": "2026.12.28",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "tags": [
+        "AI 安全",
+        "Anthropic",
+        "Claude"
+      ],
+      "summary": "Anthropic 工程师在社交媒体上展示如何在 Claude Desktop 中植入后门，引发安全担忧。该行为违反公司政策，展示了大模型潜在的安全风险。",
+      "highlights": [
+        "工程师公开展示植入后门的方法",
+        "引发对 AI 产品安全机制的讨论"
+      ],
+      "readingNote": "技术细节公开本身就是一大风险，安全防护比功能迭代更重要。",
+      "verifiedAt": "2026.12.28",
+      "verificationUrls": [
+        "https://twitter.com/addyosmani/status/2137276318526148657"
+      ]
+    },
+    {
+      "id": "20261228-ai-02",
+      "category": "ai",
+      "title": "Nvidia AI 芯片占全球 EUV 产能 6-9%",
+      "originalTitle": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
       "source": "epoch.ai",
       "sourceOrg": "epoch.ai",
       "sourceDate": "2026.12.27",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
       "tags": [
-        "AI",
-        "开源",
-        "硬件趋势"
+        "Nvidia",
+        "EUV",
+        "芯片产能"
       ],
-      "summary": "Epoch AI 报告显示，约 11 个月后，开源 AI 模型的性能已逼近笔记本电脑运行的规模，标志着前沿 AI 能力向普通硬件普及的进程加速。",
+      "summary": "据 epoch.ai 数据显示，Nvidia 的 AI 芯片制造正消耗全球 6% 至 9% 的极紫外光刻机产能，较 2023 年 1% 的水平显著增长，反映 AI 算力需求的爆发式增长。",
       "highlights": [
-        "开源模型性能逼近笔记本级",
-        "距离上次进展约 11 个月"
+        "AI 芯片制造产能占比激增",
+        "较 2023 年增长近 10 倍"
       ],
-      "readingNote": "开源模型正在重新定义‘前沿’的边界，个人设备将不再是瓶颈。",
-      "verifiedAt": "2026.12.27",
+      "readingNote": "算力竞争已转化为产能争夺，半导体产业链备受关注。",
+      "verifiedAt": "2026.12.28",
       "verificationUrls": [
-        "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+        "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
       ]
     },
     {
-      "id": "20261227-ai-02",
+      "id": "20261228-ai-03",
       "category": "ai",
-      "title": "AI 能否学会嗅觉？",
-      "originalTitle": "Ask HN: How Would AI Smell?",
-      "source": "news.ycombinator.com",
-      "sourceOrg": "news.ycombinator.com",
+      "title": "第 40 届混沌大会 Model_Citizens 议题",
+      "originalTitle": "Model_Citizens: 40th Chaos Communication Congress",
+      "source": "events.ccc.de",
+      "sourceOrg": "events.ccc.de",
       "sourceDate": "2026.12.27",
-      "url": "https://news.ycombinator.com/item?id=51069669",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
       "tags": [
-        "AI",
-        "感知技术"
+        "混沌大会",
+        "AI 伦理",
+        "技术治理"
       ],
-      "summary": "Hacker News 讨论了 AI 在嗅觉感知领域的潜力与挑战，探讨了机器是否能像人类一样通过气味识别环境和物体的可能性。",
+      "summary": "混沌大会 2026 将推出 Model_Citizens 议题，探讨人工智能在社会中的角色、伦理边界及技术治理。该议题聚焦于技术与人文的深度对话。",
       "highlights": [
-        "探讨 AI 嗅觉能力",
-        "Hacker Community 热议"
+        "关注 AI 社会伦理与治理",
+        "作为 CCC 重要年度议题",
+        "聚焦技术对人类的影响"
       ],
-      "readingNote": "让机器‘闻’起来，可能是感官交互的下一场革命。",
-      "verifiedAt": "2026.12.27",
+      "readingNote": "技术盛会也开始正视 AI 的社会责任，值得持续关注。",
+      "verifiedAt": "2026.12.28",
       "verificationUrls": [
-        "https://news.ycombinator.com/item?id=51069669"
+        "https://events.ccc.de/congress/2026/infos/startpage.html"
       ]
     },
     {
-      "id": "20261227-ai-03",
-      "category": "ai",
-      "title": "新模型出现速度放缓",
-      "originalTitle": "New Model Decay",
-      "source": "jeremycai.com",
-      "sourceOrg": "jeremycai.com",
-      "sourceDate": "2026.12.27",
-      "url": "https://jeremycai.com/writing/new-model-decay",
-      "tags": [
-        "AI",
-        "模型训练"
-      ],
-      "summary": "Jeremy Cai 写作分析指出，目前大型 AI 模型的迭代速度和性能提升出现放缓现象，引发了业界对模型训练效率和突破口的思考。",
-      "highlights": [
-        "模型迭代速度放缓",
-        "训练效率受关注"
-      ],
-      "readingNote": "效率的瓶颈可能比单纯的算力更关键。",
-      "verifiedAt": "2026.12.27",
-      "verificationUrls": [
-        "https://jeremycai.com/writing/new-model-decay"
-      ]
-    },
-    {
-      "id": "20261227-hero-01",
+      "id": "20261228-hero-01",
       "category": "hero",
-      "title": "安德鲁·加菲尔德蜘蛛侠为何不在《复仇者联盟：末日》开场",
-      "originalTitle": "Why Andrew Garfield's Spider-Man Wasn't In Avengers: Doomsday",
+      "title": "漫威导演解释《复仇者联盟：秘密战争》制作时间表",
+      "originalTitle": "Avengers: Secret Wars Production Timeline Explained By Directors Amid Delay Concerns",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.27",
-      "url": "https://www.slashfilm.com/2356565/andrew-garfield-spider-man-avengers-doomsday-absence-explained/",
+      "sourceDate": "2026.12.28",
+      "url": "https://www.slashfilm.com/2356589/avengers-secret-wars-production-timeline-explained-directors/",
       "tags": [
         "漫威",
-        "蜘蛛侠",
-        "电影资讯"
+        "电影",
+        "制作"
       ],
-      "summary": "罗素兄弟回应《复仇者联盟：末日》开场戏中安德鲁·加菲尔德蜘蛛侠缺席的原因，解释其与本片剧情安排的关系。",
+      "summary": "尽管制作时间紧凑，漫威导演安东尼和乔·鲁索表示有计划按时完成《复仇者联盟：秘密战争》的拍摄工作。",
       "highlights": [
-        "罗素兄弟解释加菲尔德缘由",
-        "开场戏安排引发讨论"
+        "导演承诺按时完成拍摄",
+        "面对制作时间紧张的挑战"
       ],
-      "readingNote": "蜘蛛侠缺席引发粉丝猜测，编剧安排或与多元宇宙设定有关。",
-      "verifiedAt": "2026.12.27",
+      "readingNote": "导演的自信是否能抵挡实际生产的压力？",
+      "verifiedAt": "2026.12.28",
       "verificationUrls": [
-        "https://www.slashfilm.com/2356565/andrew-garfield-spider-man-avengers-doomsday-absence-explained/"
+        "https://www.slashfilm.com/2356589/avengers-secret-wars-production-timeline-explained-directors/"
       ]
     },
     {
-      "id": "20261227-hero-02",
+      "id": "20261228-hero-02",
       "category": "hero",
-      "title": "罗素兄弟驳斥《复仇者联盟：末日》时长被强制缩短传闻",
-      "originalTitle": "Avengers: Doomsday Directors Respond To Rumors Of A Marvel-Mandated Runtime",
+      "title": "《复仇者联盟：博士多斯》剪掉纳莫尔争议时刻",
+      "originalTitle": "Avengers: Doomsday Cuts Out Namor's Most Controversial Marvel Moment Ever",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.27",
-      "url": "https://www.slashfilm.com/2356814/avengers-doomsday-directors-response-marvel-mandated-runtime-rumors/",
+      "sourceDate": "2026.12.28",
+      "url": "https://www.slashfilm.com/2356584/avengers-doomsday-cut-namor-most-controversial-marvel-moment/",
       "tags": [
         "漫威",
-        "电影制作",
-        "罗素兄弟"
+        "电影",
+        "改编"
       ],
-      "summary": "罗素兄弟否认漫威强制要求《复仇者联盟：末日》时长短于《复仇者联盟：终局》，澄清片长由创作决定。",
+      "summary": "根据漫画《入侵》改编的《复仇者联盟：博士多斯》中，纳莫尔的争议性剧情被大幅改编或剪除，观众在电影中或难及看到原著那一幕。",
       "highlights": [
-        "驳斥片长被强制传闻",
-        "确认片长由导演把控"
+        "纳莫尔争议剧情被剪辑",
+        "电影改编与原著有所出入"
       ],
-      "readingNote": "导演自主权受关注，粉丝期待片长与《终局》的对比。",
-      "verifiedAt": "2026.12.27",
+      "readingNote": "改编决策是否牺牲了角色深度？",
+      "verifiedAt": "2026.12.28",
       "verificationUrls": [
-        "https://www.slashfilm.com/2356814/avengers-doomsday-directors-response-marvel-mandated-runtime-rumors/"
+        "https://www.slashfilm.com/2356584/avengers-doomsday-cut-namor-most-controversial-marvel-moment/"
       ]
     },
     {
-      "id": "20261227-hero-03",
+      "id": "20261228-hero-03",
       "category": "hero",
-      "title": "圣诞档票房：《复仇者联盟：末日》保持冠军，《Jumanji 3》开门红",
-      "originalTitle": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day",
-      "source": "variety.com",
-      "sourceOrg": "variety.com",
-      "sourceDate": "2026.12.27",
-      "url": "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/",
-      "tags": [
-        "票房",
-        "圣诞档",
-        "漫威"
-      ],
-      "summary": "圣诞档首日，《复仇者联盟：末日》继续霸占票房第一，而《Jumanji 3》等新片开出 25.8 百万美元的成绩。",
-      "highlights": [
-        "《末日》圣诞档保持第一",
-        "《Jumanji 3》开出 25.8 百万"
-      ],
-      "readingNote": "暑期档强劲势头持续，圣假期观众偏向超级英雄片。",
-      "verifiedAt": "2026.12.27",
-      "verificationUrls": [
-        "https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/"
-      ]
-    },
-    {
-      "id": "20261227-game-01",
-      "category": "game",
-      "title": "《Jak X: 格斗竞速》免费登陆 PC 非官方移植",
-      "originalTitle": "The criminally overlooked Jak & Daxter racing game has joined the original trio on PC with an unofficial port",
-      "source": "pcgamer.com",
-      "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.27",
-      "url": "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/",
-      "tags": [
-        "游戏",
-        "PC",
-        "移植"
-      ],
-      "summary": "经典动作冒险系列《Jak》衍生作品《Jak X: 格斗竞速》现有非官方移植方式登录 PC 平台。玩家无需原版主机即可体验该作的快节奏卡丁车竞技玩法，粉丝长期期待的跨平台实现现已成为可能。",
-      "highlights": [
-        "非官方 PC 移植免费发布",
-        "系列首次登陆 PC 平台",
-        "保留原班车辆与模式"
-      ],
-      "readingNote": "粉丝自制移植让老游戏焕新，体现了社区对经典作品的热爱与持久影响力。",
-      "verifiedAt": "2026.12.27",
-      "verificationUrls": [
-        "https://www.pcgamer.com/games/racing/the-criminally-overlooked-jak-and-daxter-racing-game-has-joined-the-original-trio-on-pc-with-an-unofficial-port/"
-      ]
-    },
-    {
-      "id": "20261227-game-02",
-      "category": "game",
-      "title": "Spike Chunsoft 对《弹丸论破 2x2》泄密采取严厉行动",
-      "originalTitle": "Spike Chunsoft says it will take 'firm action' against leaked Danganrona 2x2 footage and 'pursue further legal action' in the most serious cases",
-      "source": "pcgamer.com",
-      "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.27",
-      "url": "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/",
-      "tags": [
-        "游戏",
-        "泄密",
-        "法律"
-      ],
-      "summary": "日本游戏公司 Spike Chunsoft 明确表示，将对《弹丸论破 2x2》的提前泄密视频采取严厉措施。公司强调将‘坚定行动’并‘在严重情况下追究进一步法律责任’，旨在保护即将发售作品的预期体验。",
-      "highlights": [
-        "泄密视频引发公司警惕",
-        "誓言坚定行动与法律追责",
-        "维护玩家预期体验"
-      ],
-      "readingNote": "开发商严厉打击泄密，意在保障正式发布时的完整体验与营销预期。",
-      "verifiedAt": "2026.12.27",
-      "verificationUrls": [
-        "https://www.pcgamer.com/games/visual-novel/spike-chunsoft-says-it-will-take-firm-action-against-leaked-danganrona-2x2-footage-and-pursue-further-legal-action-in-the-most-serious-cases/"
-      ]
-    },
-    {
-      "id": "20261227-game-03",
-      "category": "game",
-      "title": "Eurogamer 发布 2026 年 50 大游戏榜单（41-50 名）",
-      "originalTitle": "The 50 best games of 2026, ranked: 50-41",
+      "title": "PlatinumGames暂停《Project G.G》开发",
+      "originalTitle": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.26",
-      "url": "https://www.eurogamer.net/the-50-best-games-of-2026-ranked",
+      "sourceDate": "2026.12.23",
+      "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
       "tags": [
         "游戏",
-        "榜单",
-        "2026"
+        "工作室",
+        "开发"
       ],
-      "summary": "知名游戏媒体 Eurogamer 继续公布 2026 年最佳游戏榜单的下半部分。此次榜单从 50 名至 41 名依次揭晓，媒体以往年度最佳回顾形式再次回归，玩家可在此了解即将到来年度的潜在热门与高评价作品。",
+      "summary": "日本工作室PlatinumGames因进行‘根本性的游戏制作思考’，暂停了长期未公开的超级英雄游戏《Project G.G》的开发进度。",
       "highlights": [
-        "榜单倒数揭晓 41-50 名",
-        "年度游戏回顾与展望",
-        "媒体专业评选标准"
+        "暂停游戏开发",
+        "工作室进行内部反思"
       ],
-      "readingNote": "年度榜单倒数後半段发布，玩家可进一步规划明年的游戏购买与期待清单。",
-      "verifiedAt": "2026.12.27",
+      "readingNote": "粉丝期待的游戏命运成谜",
+      "verifiedAt": "2026.12.28",
       "verificationUrls": [
-        "https://www.eurogamer.net/the-50-best-games-of-2026-ranked"
+        "https://www.eurogamer.net/platinum-games-project-gg-suspended-development"
+      ]
+    },
+    {
+      "id": "20261228-game-01",
+      "category": "game",
+      "title": "Doja Cat 批评 FF 官网太差",
+      "originalTitle": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
+      "source": "pcgamer.com",
+      "sourceOrg": "pcgamer.com",
+      "sourceDate": "2026.12.28",
+      "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
+      "tags": [
+        "游戏评论",
+        "明星动态"
+      ],
+      "summary": "美国歌手 Doja Cat 在社交媒体抱怨 Square Enix 官网质量差，这已非首次因游戏相关事宜发声。",
+      "highlights": [
+        "明星歌手吐槽官网",
+        "非首次表达不满"
+      ],
+      "readingNote": "明星代言与官网体验的冲突，折射出游戏产业对外部形象的重视。",
+      "verifiedAt": "2026.12.28",
+      "verificationUrls": [
+        "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/"
+      ]
+    },
+    {
+      "id": "20261228-game-02",
+      "category": "game",
+      "title": "VRChat 破纪录峰值在线人数",
+      "originalTitle": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+      "source": "pcgamer.com",
+      "sourceOrg": "pcgamer.com",
+      "sourceDate": "2026.12.28",
+      "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
+      "tags": [
+        "VR 社交",
+        "Steam 数据"
+      ],
+      "summary": "VRChat 在假日期间的 Steam 并发玩家峰值创新高，持续保持增长势头，距发布近十年。",
+      "highlights": [
+        "假日峰值",
+        "近十年纪录"
+      ],
+      "readingNote": "虚拟社交平台的持久生命力，见证了元宇宙概念的实际活跃度。",
+      "verifiedAt": "2026.12.28",
+      "verificationUrls": [
+        "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/"
+      ]
+    },
+    {
+      "id": "20261228-game-03",
+      "category": "game",
+      "title": "Onimusha 完美boss战超越 Sekiro",
+      "originalTitle": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
+      "source": "eurogamer.net",
+      "sourceOrg": "eurogamer.net",
+      "sourceDate": "2026.12.27",
+      "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+      "tags": [
+        "游戏评测",
+        "2026 年回顾"
+      ],
+      "summary": "Eurogamer 回顾 2026 年佳作，点评 Onimusha: Way of the Sword 的最终Boss战令人印象深刻，超越了 Sekiro 的巅峰。",
+      "highlights": [
+        "完美Boss战",
+        "超越 Sekiro"
+      ],
+      "readingNote": "Boss 设计的艺术性与玩家记忆的关联，值得每位动作游戏爱好者细细品味。",
+      "verifiedAt": "2026.12.28",
+      "verificationUrls": [
+        "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026"
       ]
     }
   ]
