@@ -1,141 +1,140 @@
 {
   "edition": {
-    "date": "2026.12.28",
-    "weekday": "周一",
+    "date": "2026.12.29",
+    "weekday": "周二",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261228-ai-01",
+      "id": "20261229-ai-01",
       "category": "ai",
-      "title": "Anthropic 工程师确认向 Claude Desktop 植入后门",
-      "originalTitle": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "source": "twitter.com",
-      "sourceOrg": "twitter.com",
-      "sourceDate": "2026.12.28",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "title": "去 Claude 网站卸载 Claude Desktop",
+      "originalTitle": "Time to DeClaude",
+      "source": "de-claude.net",
+      "sourceOrg": "de-claude.net",
+      "sourceDate": "2026.12.29",
+      "url": "https://de-claude.net/",
       "tags": [
-        "AI 安全",
-        "Anthropic",
+        "AI",
+        "软件安全",
         "Claude"
       ],
-      "summary": "Anthropic 工程师在社交媒体上展示如何在 Claude Desktop 中植入后门，引发安全担忧。该行为违反公司政策，展示了大模型潜在的安全风险。",
+      "summary": "提供一个工具，帮助用户检查并卸载 Claude Desktop 中可能存在的隐藏设备检查组件，保护用户隐私与安全。",
       "highlights": [
-        "工程师公开展示植入后门的方法",
-        "引发对 AI 产品安全机制的讨论"
+        "一键检测隐藏组件",
+        "卸载相关设备记录"
       ],
-      "readingNote": "技术细节公开本身就是一大风险，安全防护比功能迭代更重要。",
-      "verifiedAt": "2026.12.28",
+      "readingNote": "关注 AI 客户端的安全细节，保护个人隐私。",
+      "verifiedAt": "2026.12.29",
       "verificationUrls": [
-        "https://twitter.com/addyosmani/status/2137276318526148657"
+        "https://de-claude.net/"
       ]
     },
     {
-      "id": "20261228-ai-02",
+      "id": "20261229-ai-02",
       "category": "ai",
-      "title": "Nvidia AI 芯片占全球 EUV 产能 6-9%",
-      "originalTitle": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "source": "epoch.ai",
-      "sourceOrg": "epoch.ai",
-      "sourceDate": "2026.12.27",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "title": "美国对古巴发动空袭",
+      "originalTitle": "US launches airstrikes on Cuba",
+      "source": "apnews.com",
+      "sourceOrg": "apnews.com",
+      "sourceDate": "2026.12.28",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
       "tags": [
-        "Nvidia",
-        "EUV",
-        "芯片产能"
+        "国际",
+        "军事",
+        "美古关系"
       ],
-      "summary": "据 epoch.ai 数据显示，Nvidia 的 AI 芯片制造正消耗全球 6% 至 9% 的极紫外光刻机产能，较 2023 年 1% 的水平显著增长，反映 AI 算力需求的爆发式增长。",
+      "summary": "美国对古巴发动军事空袭，引发国际关注。具体目标与后果尚需进一步确认，建议关注官方后续通报。",
       "highlights": [
-        "AI 芯片制造产能占比激增",
-        "较 2023 年增长近 10 倍"
+        "美军空袭古巴",
+        "国际局势紧张"
       ],
-      "readingNote": "算力竞争已转化为产能争夺，半导体产业链备受关注。",
-      "verifiedAt": "2026.12.28",
+      "readingNote": "此类军事行动影响深远，需保持关注。",
+      "verifiedAt": "2026.12.29",
       "verificationUrls": [
-        "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+        "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
       ]
     },
     {
-      "id": "20261228-ai-03",
+      "id": "20261229-ai-03",
       "category": "ai",
-      "title": "第 40 届混沌大会 Model_Citizens 议题",
-      "originalTitle": "Model_Citizens: 40th Chaos Communication Congress",
-      "source": "events.ccc.de",
-      "sourceOrg": "events.ccc.de",
-      "sourceDate": "2026.12.27",
-      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "title": "检查 Claude Desktop 隐藏设备检查是否运行",
+      "originalTitle": "Check if Claude Desktop's hidden device check ran on your computer",
+      "source": "github.com",
+      "sourceOrg": "github.com",
+      "sourceDate": "2026.12.29",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "tags": [
-        "混沌大会",
-        "AI 伦理",
-        "技术治理"
+        "AI",
+        "电脑安全",
+        "GitHub"
       ],
-      "summary": "混沌大会 2026 将推出 Model_Citizens 议题，探讨人工智能在社会中的角色、伦理边界及技术治理。该议题聚焦于技术与人文的深度对话。",
+      "summary": "GitHub 上的项目提供脚本，帮助用户检查自己的电脑是否运行了 Claude Desktop 隐藏的设备检查功能。",
       "highlights": [
-        "关注 AI 社会伦理与治理",
-        "作为 CCC 重要年度议题",
-        "聚焦技术对人类的影响"
+        "查电脑是否受影响",
+        "GitHub 开源工具"
       ],
-      "readingNote": "技术盛会也开始正视 AI 的社会责任，值得持续关注。",
-      "verifiedAt": "2026.12.28",
+      "readingNote": "提醒用户检查本地软件行为，维护个人安全。",
+      "verifiedAt": "2026.12.29",
       "verificationUrls": [
-        "https://events.ccc.de/congress/2026/infos/startpage.html"
+        "https://github.com/LayoutXML/Umber-Finch-check"
       ]
     },
     {
-      "id": "20261228-hero-01",
+      "id": "20261229-hero-01",
       "category": "hero",
-      "title": "漫威导演解释《复仇者联盟：秘密战争》制作时间表",
-      "originalTitle": "Avengers: Secret Wars Production Timeline Explained By Directors Amid Delay Concerns",
+      "title": "《复仇者联盟：秘密战争》导演透露将回答洛基疑问",
+      "originalTitle": "Avengers: Secret Wars Directors Tease The Doomsday Questions The Sequel Will Answer",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.28",
-      "url": "https://www.slashfilm.com/2356589/avengers-secret-wars-production-timeline-explained-directors/",
+      "sourceDate": "2026.12.29",
+      "url": "https://www.slashfilm.com/2357421/avengers-secret-wars-directors-doomsday-questions-sequel-answer/",
       "tags": [
         "漫威",
         "电影",
-        "制作"
+        "秘密战争"
       ],
-      "summary": "尽管制作时间紧凑，漫威导演安东尼和乔·鲁索表示有计划按时完成《复仇者联盟：秘密战争》的拍摄工作。",
+      "summary": "罗素兄弟表示，该片将解答关于美国队长与 Doom 博士的重大疑问，引发粉丝对剧情走向的期待。",
       "highlights": [
-        "导演承诺按时完成拍摄",
-        "面对制作时间紧张的挑战"
+        "罗素兄弟确认剧情关键",
+        "涉及美国队长与 Doom 博士"
       ],
-      "readingNote": "导演的自信是否能抵挡实际生产的压力？",
-      "verifiedAt": "2026.12.28",
+      "readingNote": "期待这部大片如何串联起多元宇宙的核心谜题。",
+      "verifiedAt": "2026.12.29",
       "verificationUrls": [
-        "https://www.slashfilm.com/2356589/avengers-secret-wars-production-timeline-explained-directors/"
+        "https://www.slashfilm.com/2357421/avengers-secret-wars-directors-doomsday-questions-sequel-answer/"
       ]
     },
     {
-      "id": "20261228-hero-02",
+      "id": "20261229-hero-02",
       "category": "hero",
-      "title": "《复仇者联盟：博士多斯》剪掉纳莫尔争议时刻",
-      "originalTitle": "Avengers: Doomsday Cuts Out Namor's Most Controversial Marvel Moment Ever",
+      "title": "阿尔弗雷德·莫利纳谈饰演博士奥克塔斯前景",
+      "originalTitle": "Spider-Man's Doctor Octopus Actor Alfred Molina Gives Update On His Marvel Future",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.28",
-      "url": "https://www.slashfilm.com/2356584/avengers-doomsday-cut-namor-most-controversial-marvel-moment/",
+      "sourceDate": "2026.12.29",
+      "url": "https://www.slashfilm.com/2358244/spider-man-doctor-octopus-actor-alfred-molina-marvel-future/",
       "tags": [
         "漫威",
         "电影",
-        "改编"
+        "博士奥克塔斯"
       ],
-      "summary": "根据漫画《入侵》改编的《复仇者联盟：博士多斯》中，纳莫尔的争议性剧情被大幅改编或剪除，观众在电影中或难及看到原著那一幕。",
+      "summary": "该资深演员对回归饰演该角色持保留态度，但其他迹象显示可能性存在，粉丝热议中。",
       "highlights": [
-        "纳莫尔争议剧情被剪辑",
-        "电影改编与原著有所出入"
+        "莫利纳持保留态度",
+        "或有回归可能性"
       ],
-      "readingNote": "改编决策是否牺牲了角色深度？",
-      "verifiedAt": "2026.12.28",
+      "readingNote": "看好角色在其他形式下的延续与演变。",
+      "verifiedAt": "2026.12.29",
       "verificationUrls": [
-        "https://www.slashfilm.com/2356584/avengers-doomsday-cut-namor-most-controversial-marvel-moment/"
+        "https://www.slashfilm.com/2358244/spider-man-doctor-octopus-actor-alfred-molina-marvel-future/"
       ]
     },
     {
-      "id": "20261228-hero-03",
+      "id": "20261229-hero-03",
       "category": "hero",
-      "title": "PlatinumGames暂停《Project G.G》开发",
+      "title": "PlatinumGames暂停《项目G.G》开发",
       "originalTitle": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
@@ -143,90 +142,93 @@
       "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
       "tags": [
         "游戏",
-        "工作室",
-        "开发"
+        "PlatinumGa",
+        "项目G.G"
       ],
-      "summary": "日本工作室PlatinumGames因进行‘根本性的游戏制作思考’，暂停了长期未公开的超级英雄游戏《Project G.G》的开发进度。",
+      "summary": "工作室对游戏制作模式进行根本反思后，悬置该超级英雄游戏的开发，状态备受关注。",
       "highlights": [
-        "暂停游戏开发",
-        "工作室进行内部反思"
+        "暂停开发状态",
+        "工作室进行反思"
       ],
-      "readingNote": "粉丝期待的游戏命运成谜",
-      "verifiedAt": "2026.12.28",
+      "readingNote": "工作室的转型决定或将影响未来超级英雄游戏格局。",
+      "verifiedAt": "2026.12.29",
       "verificationUrls": [
         "https://www.eurogamer.net/platinum-games-project-gg-suspended-development"
       ]
     },
     {
-      "id": "20261228-game-01",
+      "id": "20261229-game-01",
       "category": "game",
-      "title": "Doja Cat 批评 FF 官网太差",
-      "originalTitle": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
+      "title": "桌面模拟器开发者使用 AI 辅助编程 否认使用 AI 生成艺术",
+      "originalTitle": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.28",
-      "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
+      "sourceDate": "2026.12.29",
+      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
       "tags": [
-        "游戏评论",
-        "明星动态"
+        "游戏开发",
+        "AI",
+        "社区争议"
       ],
-      "summary": "美国歌手 Doja Cat 在社交媒体抱怨 Square Enix 官网质量差，这已非首次因游戏相关事宜发声。",
+      "summary": "Berserk Games 发布声明回应社区疑虑，澄清使用了 AI 辅助编程但未使用 AI 生成艺术，旨在解决最大的争议点。",
       "highlights": [
-        "明星歌手吐槽官网",
-        "非首次表达不满"
+        "明确区分编程与艺术创作",
+        "回应社区对 AI 的主要担忧"
       ],
-      "readingNote": "明星代言与官网体验的冲突，折射出游戏产业对外部形象的重视。",
-      "verifiedAt": "2026.12.28",
+      "readingNote": "开发者的诚意与否仍待社区检验，透明度是化解争议的关键。",
+      "verifiedAt": "2026.12.29",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/"
+        "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/"
       ]
     },
     {
-      "id": "20261228-game-02",
+      "id": "20261229-game-02",
       "category": "game",
-      "title": "VRChat 破纪录峰值在线人数",
-      "originalTitle": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+      "title": "Creature Kitchen：短小精悍却充实有趣",
+      "originalTitle": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.28",
-      "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
+      "sourceDate": "2026.12.29",
+      "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
       "tags": [
-        "VR 社交",
-        "Steam 数据"
+        "独立游戏",
+        "简短体验",
+        "解压游戏"
       ],
-      "summary": "VRChat 在假日期间的 Steam 并发玩家峰值创新高，持续保持增长势头，距发布近十年。",
+      "summary": "在许多游戏都追求八十小时游戏时长的当下，Creature Kitchen 提供了短小的单次游玩体验，却能在其中玩出满足感。",
       "highlights": [
-        "假日峰值",
-        "近十年纪录"
+        "提供短时段的游戏体验",
+        "在有限时间内实现充实设计"
       ],
-      "readingNote": "虚拟社交平台的持久生命力，见证了元宇宙概念的实际活跃度。",
-      "verifiedAt": "2026.12.28",
+      "readingNote": "有时候短小的游戏比冗长的更能抓住玩家心。",
+      "verifiedAt": "2026.12.29",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/"
+        "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/"
       ]
     },
     {
-      "id": "20261228-game-03",
+      "id": "20261229-game-03",
       "category": "game",
-      "title": "Onimusha 完美boss战超越 Sekiro",
-      "originalTitle": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
+      "title": "PlayStation UK 建议扔盒子 被自身退换货政策纠正",
+      "originalTitle": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.27",
-      "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+      "sourceDate": "2026.12.28",
+      "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
       "tags": [
-        "游戏评测",
-        "2026 年回顾"
+        "PlayStatio",
+        "政策提醒",
+        "硬件保养"
       ],
-      "summary": "Eurogamer 回顾 2026 年佳作，点评 Onimusha: Way of the Sword 的最终Boss战令人印象深刻，超越了 Sekiro 的巅峰。",
+      "summary": "PlayStation UK 曾建议粉丝可以扔掉 PS5 盒子，但随即被其自身的退换货政策反驳，提醒粉丝保留包装以便退货。",
       "highlights": [
-        "完美Boss战",
-        "超越 Sekiro"
+        "官方建议与政策冲突",
+        "提醒玩家保留盒子以便退货"
       ],
-      "readingNote": "Boss 设计的艺术性与玩家记忆的关联，值得每位动作游戏爱好者细细品味。",
-      "verifiedAt": "2026.12.28",
+      "readingNote": "官方通知需谨慎，政策细节往往比公告更可靠。",
+      "verifiedAt": "2026.12.29",
       "verificationUrls": [
-        "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026"
+        "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy"
       ]
     }
   ]

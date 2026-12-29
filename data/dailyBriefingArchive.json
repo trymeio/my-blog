@@ -1,7 +1,240 @@
 {
   "windowDays": 90,
-  "asOfDate": "2026.12.28",
+  "asOfDate": "2026.12.29",
   "issues": [
+    {
+      "edition": {
+        "date": "2026.12.28",
+        "weekday": "周一",
+        "label": "米米的AI日报",
+        "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+      },
+      "items": [
+        {
+          "id": "20261228-ai-01",
+          "category": "ai",
+          "title": "Anthropic 工程师确认向 Claude Desktop 植入后门",
+          "originalTitle": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+          "source": "twitter.com",
+          "sourceOrg": "twitter.com",
+          "sourceDate": "2026.12.28",
+          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "tags": [
+            "AI 安全",
+            "Anthropic",
+            "Claude"
+          ],
+          "summary": "Anthropic 工程师在社交媒体上展示如何在 Claude Desktop 中植入后门，引发安全担忧。该行为违反公司政策，展示了大模型潜在的安全风险。",
+          "highlights": [
+            "工程师公开展示植入后门的方法",
+            "引发对 AI 产品安全机制的讨论"
+          ],
+          "readingNote": "技术细节公开本身就是一大风险，安全防护比功能迭代更重要。",
+          "verifiedAt": "2026.12.28",
+          "verificationUrls": [
+            "https://twitter.com/addyosmani/status/2137276318526148657"
+          ]
+        },
+        {
+          "id": "20261228-ai-02",
+          "category": "ai",
+          "title": "Nvidia AI 芯片占全球 EUV 产能 6-9%",
+          "originalTitle": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+          "source": "epoch.ai",
+          "sourceOrg": "epoch.ai",
+          "sourceDate": "2026.12.27",
+          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+          "tags": [
+            "Nvidia",
+            "EUV",
+            "芯片产能"
+          ],
+          "summary": "据 epoch.ai 数据显示，Nvidia 的 AI 芯片制造正消耗全球 6% 至 9% 的极紫外光刻机产能，较 2023 年 1% 的水平显著增长，反映 AI 算力需求的爆发式增长。",
+          "highlights": [
+            "AI 芯片制造产能占比激增",
+            "较 2023 年增长近 10 倍"
+          ],
+          "readingNote": "算力竞争已转化为产能争夺，半导体产业链备受关注。",
+          "verifiedAt": "2026.12.28",
+          "verificationUrls": [
+            "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+          ]
+        },
+        {
+          "id": "20261228-ai-03",
+          "category": "ai",
+          "title": "第 40 届混沌大会 Model_Citizens 议题",
+          "originalTitle": "Model_Citizens: 40th Chaos Communication Congress",
+          "source": "events.ccc.de",
+          "sourceOrg": "events.ccc.de",
+          "sourceDate": "2026.12.27",
+          "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+          "tags": [
+            "混沌大会",
+            "AI 伦理",
+            "技术治理"
+          ],
+          "summary": "混沌大会 2026 将推出 Model_Citizens 议题，探讨人工智能在社会中的角色、伦理边界及技术治理。该议题聚焦于技术与人文的深度对话。",
+          "highlights": [
+            "关注 AI 社会伦理与治理",
+            "作为 CCC 重要年度议题",
+            "聚焦技术对人类的影响"
+          ],
+          "readingNote": "技术盛会也开始正视 AI 的社会责任，值得持续关注。",
+          "verifiedAt": "2026.12.28",
+          "verificationUrls": [
+            "https://events.ccc.de/congress/2026/infos/startpage.html"
+          ]
+        },
+        {
+          "id": "20261228-hero-01",
+          "category": "hero",
+          "title": "漫威导演解释《复仇者联盟：秘密战争》制作时间表",
+          "originalTitle": "Avengers: Secret Wars Production Timeline Explained By Directors Amid Delay Concerns",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.28",
+          "url": "https://www.slashfilm.com/2356589/avengers-secret-wars-production-timeline-explained-directors/",
+          "tags": [
+            "漫威",
+            "电影",
+            "制作"
+          ],
+          "summary": "尽管制作时间紧凑，漫威导演安东尼和乔·鲁索表示有计划按时完成《复仇者联盟：秘密战争》的拍摄工作。",
+          "highlights": [
+            "导演承诺按时完成拍摄",
+            "面对制作时间紧张的挑战"
+          ],
+          "readingNote": "导演的自信是否能抵挡实际生产的压力？",
+          "verifiedAt": "2026.12.28",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2356589/avengers-secret-wars-production-timeline-explained-directors/"
+          ]
+        },
+        {
+          "id": "20261228-hero-02",
+          "category": "hero",
+          "title": "《复仇者联盟：博士多斯》剪掉纳莫尔争议时刻",
+          "originalTitle": "Avengers: Doomsday Cuts Out Namor's Most Controversial Marvel Moment Ever",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.28",
+          "url": "https://www.slashfilm.com/2356584/avengers-doomsday-cut-namor-most-controversial-marvel-moment/",
+          "tags": [
+            "漫威",
+            "电影",
+            "改编"
+          ],
+          "summary": "根据漫画《入侵》改编的《复仇者联盟：博士多斯》中，纳莫尔的争议性剧情被大幅改编或剪除，观众在电影中或难及看到原著那一幕。",
+          "highlights": [
+            "纳莫尔争议剧情被剪辑",
+            "电影改编与原著有所出入"
+          ],
+          "readingNote": "改编决策是否牺牲了角色深度？",
+          "verifiedAt": "2026.12.28",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2356584/avengers-doomsday-cut-namor-most-controversial-marvel-moment/"
+          ]
+        },
+        {
+          "id": "20261228-hero-03",
+          "category": "hero",
+          "title": "PlatinumGames暂停《Project G.G》开发",
+          "originalTitle": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.23",
+          "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
+          "tags": [
+            "游戏",
+            "工作室",
+            "开发"
+          ],
+          "summary": "日本工作室PlatinumGames因进行‘根本性的游戏制作思考’，暂停了长期未公开的超级英雄游戏《Project G.G》的开发进度。",
+          "highlights": [
+            "暂停游戏开发",
+            "工作室进行内部反思"
+          ],
+          "readingNote": "粉丝期待的游戏命运成谜",
+          "verifiedAt": "2026.12.28",
+          "verificationUrls": [
+            "https://www.eurogamer.net/platinum-games-project-gg-suspended-development"
+          ]
+        },
+        {
+          "id": "20261228-game-01",
+          "category": "game",
+          "title": "Doja Cat 批评 FF 官网太差",
+          "originalTitle": "Doja Cat has spoken: 'Square Enix your website is so garbage'",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.28",
+          "url": "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/",
+          "tags": [
+            "游戏评论",
+            "明星动态"
+          ],
+          "summary": "美国歌手 Doja Cat 在社交媒体抱怨 Square Enix 官网质量差，这已非首次因游戏相关事宜发声。",
+          "highlights": [
+            "明星歌手吐槽官网",
+            "非首次表达不满"
+          ],
+          "readingNote": "明星代言与官网体验的冲突，折射出游戏产业对外部形象的重视。",
+          "verifiedAt": "2026.12.28",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/final-fantasy/doja-cat-has-spoken-square-enix-your-website-is-so-garbage/"
+          ]
+        },
+        {
+          "id": "20261228-game-02",
+          "category": "game",
+          "title": "VRChat 破纪录峰值在线人数",
+          "originalTitle": "VRChat hits a new all-time concurrent player count peak on Steam for the holidays, nearly a decade after release",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.28",
+          "url": "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/",
+          "tags": [
+            "VR 社交",
+            "Steam 数据"
+          ],
+          "summary": "VRChat 在假日期间的 Steam 并发玩家峰值创新高，持续保持增长势头，距发布近十年。",
+          "highlights": [
+            "假日峰值",
+            "近十年纪录"
+          ],
+          "readingNote": "虚拟社交平台的持久生命力，见证了元宇宙概念的实际活跃度。",
+          "verifiedAt": "2026.12.28",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/"
+          ]
+        },
+        {
+          "id": "20261228-game-03",
+          "category": "game",
+          "title": "Onimusha 完美boss战超越 Sekiro",
+          "originalTitle": "I always thought Sekiro would keep the crown, but Onimusha: Way of the Sword's perfect final boss fight will stay with me forever",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.27",
+          "url": "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026",
+          "tags": [
+            "游戏评测",
+            "2026 年回顾"
+          ],
+          "summary": "Eurogamer 回顾 2026 年佳作，点评 Onimusha: Way of the Sword 的最终Boss战令人印象深刻，超越了 Sekiro 的巅峰。",
+          "highlights": [
+            "完美Boss战",
+            "超越 Sekiro"
+          ],
+          "readingNote": "Boss 设计的艺术性与玩家记忆的关联，值得每位动作游戏爱好者细细品味。",
+          "verifiedAt": "2026.12.28",
+          "verificationUrls": [
+            "https://www.eurogamer.net/onimusha-way-of-the-sword-best-of-2026"
+          ]
+        }
+      ]
+    },
     {
       "edition": {
         "date": "2026.12.27",
