@@ -1,234 +1,237 @@
 {
   "edition": {
-    "date": "2026.12.29",
-    "weekday": "周二",
+    "date": "2026.12.30",
+    "weekday": "周三",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261229-ai-01",
+      "id": "20261230-ai-01",
       "category": "ai",
-      "title": "去 Claude 网站卸载 Claude Desktop",
-      "originalTitle": "Time to DeClaude",
-      "source": "de-claude.net",
-      "sourceOrg": "de-claude.net",
-      "sourceDate": "2026.12.29",
-      "url": "https://de-claude.net/",
-      "tags": [
-        "AI",
-        "软件安全",
-        "Claude"
-      ],
-      "summary": "提供一个工具，帮助用户检查并卸载 Claude Desktop 中可能存在的隐藏设备检查组件，保护用户隐私与安全。",
-      "highlights": [
-        "一键检测隐藏组件",
-        "卸载相关设备记录"
-      ],
-      "readingNote": "关注 AI 客户端的安全细节，保护个人隐私。",
-      "verifiedAt": "2026.12.29",
-      "verificationUrls": [
-        "https://de-claude.net/"
-      ]
-    },
-    {
-      "id": "20261229-ai-02",
-      "category": "ai",
-      "title": "美国对古巴发动空袭",
-      "originalTitle": "US launches airstrikes on Cuba",
-      "source": "apnews.com",
-      "sourceOrg": "apnews.com",
-      "sourceDate": "2026.12.28",
-      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-      "tags": [
-        "国际",
-        "军事",
-        "美古关系"
-      ],
-      "summary": "美国对古巴发动军事空袭，引发国际关注。具体目标与后果尚需进一步确认，建议关注官方后续通报。",
-      "highlights": [
-        "美军空袭古巴",
-        "国际局势紧张"
-      ],
-      "readingNote": "此类军事行动影响深远，需保持关注。",
-      "verifiedAt": "2026.12.29",
-      "verificationUrls": [
-        "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1"
-      ]
-    },
-    {
-      "id": "20261229-ai-03",
-      "category": "ai",
-      "title": "检查 Claude Desktop 隐藏设备检查是否运行",
-      "originalTitle": "Check if Claude Desktop's hidden device check ran on your computer",
+      "title": "Marlin-4B 模型以 115T/s 速度超越 Mistral 24B 与 ",
+      "originalTitle": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
       "source": "github.com",
       "sourceOrg": "github.com",
       "sourceDate": "2026.12.29",
-      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "url": "https://github.com/simeronAI/marlin",
       "tags": [
-        "AI",
-        "电脑安全",
-        "GitHub"
+        "AI模型",
+        "推理速度",
+        "模型压缩"
       ],
-      "summary": "GitHub 上的项目提供脚本，帮助用户检查自己的电脑是否运行了 Claude Desktop 隐藏的设备检查功能。",
+      "summary": "Marlin-4B 是一个仅 2.6 GB 的小型模型，在推理速度上以 115T/s 的吞吐量显著超越了体积更大的 Mistral 24B 与 Gemma 12B，展现了高效的模型压缩与优化技术。",
       "highlights": [
-        "查电脑是否受影响",
-        "GitHub 开源工具"
+        "2.6GB小模型实现高速推理",
+        "超越24B与12B级大模型",
+        "展现模型压缩新可能"
       ],
-      "readingNote": "提醒用户检查本地软件行为，维护个人安全。",
-      "verifiedAt": "2026.12.29",
+      "readingNote": "小模型大能量，效率才是降本增效的关键。",
+      "verifiedAt": "2026.12.30",
       "verificationUrls": [
-        "https://github.com/LayoutXML/Umber-Finch-check"
+        "https://github.com/simeronAI/marlin"
       ]
     },
     {
-      "id": "20261229-hero-01",
+      "id": "20261230-ai-02",
+      "category": "ai",
+      "title": "从零开始构建语言模型的那些事儿",
+      "originalTitle": "Small, quirky, needy: building language models from scratch [video]",
+      "source": "media.ccc.de",
+      "sourceOrg": "media.ccc.de",
+      "sourceDate": "2026.12.30",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "tags": [
+        "语言模型",
+        "AI训练",
+        "技术分享"
+      ],
+      "summary": "这是一段 CCC 40C3 会议的视频内容，探讨了如何从零开始训练语言模型，涉及数据收集、模型架构选择以及训练过程中的各种奇思妙想和实际挑战。",
+      "highlights": [
+        "从零训练语言模型",
+        "涉及数据与架构挑战",
+        "分享实际建设经验"
+      ],
+      "readingNote": "零基础构建模型之路充满了坑与创意。",
+      "verifiedAt": "2026.12.30",
+      "verificationUrls": [
+        "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch"
+      ]
+    },
+    {
+      "id": "20261230-ai-03",
+      "category": "ai",
+      "title": "ChatGPT：不再是你的朋友",
+      "originalTitle": "ChatGPT is not your friend",
+      "source": "schwitzsplinters.blogspot.com",
+      "sourceOrg": "schwitzsplinters.blogspot.com",
+      "sourceDate": "2026.12.30",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "tags": [
+        "ChatGPT",
+        "AI伦理",
+        "技术心理"
+      ],
+      "summary": "一篇博客 guest post，文章从哲学与实用角度出发，论述了 ChatGPT 等大型语言模型与用户之间并非真正的情感连接或友谊，提醒人们保持理性使用态度。",
+      "highlights": [
+        "探讨ChatGPT与用户关系",
+        "提醒理性使用AI",
+        "哲学与实用的思考"
+      ],
+      "readingNote": "AI工具是助手，非知己，保持清醒很重要。",
+      "verifiedAt": "2026.12.30",
+      "verificationUrls": [
+        "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html"
+      ]
+    },
+    {
+      "id": "20261230-hero-01",
       "category": "hero",
-      "title": "《复仇者联盟：秘密战争》导演透露将回答洛基疑问",
-      "originalTitle": "Avengers: Secret Wars Directors Tease The Doomsday Questions The Sequel Will Answer",
+      "title": "漫威电影宇宙中：Doctor Doom 是真正的反派变体吗？",
+      "originalTitle": "Avengers: Doomsday Theory: Doctor Doom Is A Variant Of The Real Fantastic Four Villain",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.29",
-      "url": "https://www.slashfilm.com/2357421/avengers-secret-wars-directors-doomsday-questions-sequel-answer/",
+      "sourceDate": "2026.12.30",
+      "url": "https://www.slashfilm.com/2357267/avengers-doomsday-theory-doctor-doom-variant-real-fantastic-four-villain/",
       "tags": [
         "漫威",
-        "电影",
-        "秘密战争"
+        "复仇者联盟",
+        "Doctor Doo"
       ],
-      "summary": "罗素兄弟表示，该片将解答关于美国队长与 Doom 博士的重大疑问，引发粉丝对剧情走向的期待。",
+      "summary": "探讨《复仇者联盟：末日》中德古拉多的设定。分析其是否为真正的反派变体，以及未来是否可能引入原作中的真实角色。文章提供了正反双方的论点供读者参考。",
       "highlights": [
-        "罗素兄弟确认剧情关键",
-        "涉及美国队长与 Doom 博士"
+        "Doctor Doom 或为变体设定",
+        "或将引入真实反派"
       ],
-      "readingNote": "期待这部大片如何串联起多元宇宙的核心谜题。",
-      "verifiedAt": "2026.12.29",
+      "readingNote": "设定上的‘变体’与‘正史’博弈，是对角色传承的重新诠释。",
+      "verifiedAt": "2026.12.30",
       "verificationUrls": [
-        "https://www.slashfilm.com/2357421/avengers-secret-wars-directors-doomsday-questions-sequel-answer/"
+        "https://www.slashfilm.com/2357267/avengers-doomsday-theory-doctor-doom-variant-real-fantastic-four-villain/"
       ]
     },
     {
-      "id": "20261229-hero-02",
+      "id": "20261230-hero-02",
       "category": "hero",
-      "title": "阿尔弗雷德·莫利纳谈饰演博士奥克塔斯前景",
-      "originalTitle": "Spider-Man's Doctor Octopus Actor Alfred Molina Gives Update On His Marvel Future",
+      "title": "导演解释：Jean Grey 与 Storm 为何缺席《复仇者联盟：末日》",
+      "originalTitle": "Jean Grey And Storm's Absence From Avengers: Doomsday, Explained By The Directors",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.29",
-      "url": "https://www.slashfilm.com/2358244/spider-man-doctor-octopus-actor-alfred-molina-marvel-future/",
+      "sourceDate": "2026.12.30",
+      "url": "https://www.slashfilm.com/2357055/jean-grey-storm-avengers-doomsday-absence-explained-directors/",
       "tags": [
         "漫威",
-        "电影",
-        "博士奥克塔斯"
+        "X-Men",
+        "Jean Grey"
       ],
-      "summary": "该资深演员对回归饰演该角色持保留态度，但其他迹象显示可能性存在，粉丝热议中。",
+      "summary": "《复仇者联盟：末日》中未包括 Fox 时代的 X-Men 成员 Jean Grey 与 Storm。导演给出的解释让人感到不尽如人意，文章详细记录了这一决定背后的原因。",
       "highlights": [
-        "莫利纳持保留态度",
-        "或有回归可能性"
+        "X-Men 成员缺席",
+        "导演解释不满意"
       ],
-      "readingNote": "看好角色在其他形式下的延续与演变。",
-      "verifiedAt": "2026.12.29",
+      "readingNote": "跨公司角色引进的现实限制，令粉丝感到遗憾。",
+      "verifiedAt": "2026.12.30",
       "verificationUrls": [
-        "https://www.slashfilm.com/2358244/spider-man-doctor-octopus-actor-alfred-molina-marvel-future/"
+        "https://www.slashfilm.com/2357055/jean-grey-storm-avengers-doomsday-absence-explained-directors/"
       ]
     },
     {
-      "id": "20261229-hero-03",
+      "id": "20261230-hero-03",
       "category": "hero",
-      "title": "PlatinumGames暂停《项目G.G》开发",
-      "originalTitle": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
-      "source": "eurogamer.net",
-      "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.23",
-      "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
+      "title": "《复仇者联盟：末日》意外让漫威漫画获益",
+      "originalTitle": "Avengers: Doomsday Is Giving Marvel Comics A Rather Unexpected Win",
+      "source": "denofgeek.com",
+      "sourceOrg": "denofgeek.com",
+      "sourceDate": "2026.12.30",
+      "url": "https://www.denofgeek.com/comics/avengers-doomsday-giving-marvel-comics-unexpected-win/",
       "tags": [
-        "游戏",
-        "PlatinumGa",
-        "项目G.G"
+        "漫威漫画",
+        "复仇者联盟",
+        "评价"
       ],
-      "summary": "工作室对游戏制作模式进行根本反思后，悬置该超级英雄游戏的开发，状态备受关注。",
+      "summary": "尽管《复仇者联盟：末日》的评价不如前作，但其上映却给漫威漫画带来了意外的胜利。文章揭示了电影与漫画之间的奇妙互动。",
       "highlights": [
-        "暂停开发状态",
-        "工作室进行反思"
+        "评价低于前作",
+        "却带来漫画意外胜利"
       ],
-      "readingNote": "工作室的转型决定或将影响未来超级英雄游戏格局。",
-      "verifiedAt": "2026.12.29",
+      "readingNote": "口碑与商业效应的反向关系，值得关注。",
+      "verifiedAt": "2026.12.30",
       "verificationUrls": [
-        "https://www.eurogamer.net/platinum-games-project-gg-suspended-development"
+        "https://www.denofgeek.com/comics/avengers-doomsday-giving-marvel-comics-unexpected-win/"
       ]
     },
     {
-      "id": "20261229-game-01",
+      "id": "20261230-game-01",
       "category": "game",
-      "title": "桌面模拟器开发者使用 AI 辅助编程 否认使用 AI 生成艺术",
-      "originalTitle": "Tabletop Simulator dev uses 'AI-assisted programming' but denies use of AI-generated art following community suspicions",
+      "title": "《007：第一道光》主角吉布森谈扮演詹姆斯·邦德感受",
+      "originalTitle": "Playing James Bond in a videogame 'felt the closest thing to theater,' says 007: First Light lead Patrick Gibson",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.29",
-      "url": "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/",
+      "sourceDate": "2026.12.30",
+      "url": "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/",
       "tags": [
-        "游戏开发",
+        "007",
+        "詹姆斯·邦德",
+        "游戏访谈"
+      ],
+      "summary": "《007：第一道光》主创吉布森接受访谈，分享在游戏中饰演詹姆斯·邦德的体验，称这让他感受到最接近舞台剧的表演感受。",
+      "highlights": [
+        "吉布森化身007",
+        "形容游戏体验如舞台剧"
+      ],
+      "readingNote": "吉布森的表演细节值得玩家细品，游戏或将带来独特的戏剧张力。",
+      "verifiedAt": "2026.12.30",
+      "verificationUrls": [
+        "https://www.pcgamer.com/games/action/playing-james-bond-in-a-videogame-felt-the-closest-thing-to-theater-says-007-first-light-lead-patrick-gibson/"
+      ]
+    },
+    {
+      "id": "20261230-game-02",
+      "category": "game",
+      "title": "Steam今年已发布超3.5万款游戏，监管之路任重道远",
+      "originalTitle": "Steam slop is a problem, but stricter Valve curation is a fraught solution",
+      "source": "pcgamer.com",
+      "sourceOrg": "pcgamer.com",
+      "sourceDate": "2026.12.30",
+      "url": "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/",
+      "tags": [
+        "Steam",
+        "游戏市场",
+        "行业监管"
+      ],
+      "summary": "PC游戏平台Steam今年已发布超过3.5万款游戏，其中大多数玩家仅接触了少数几款。文章探讨了面对海量‘垃圾游戏’时，Valve公司该如何进行有效的内容筛选与监管。",
+      "highlights": [
+        "超3.5万款新游",
+        "Steam监管难题"
+      ],
+      "readingNote": "海量低质游戏冲淡了优质内容，玩家筛选成本提高。",
+      "verifiedAt": "2026.12.30",
+      "verificationUrls": [
+        "https://www.pcgamer.com/games/over-35-000-games-released-on-steam-this-year-but-most-people-only-played-a-few-where-do-we-go-from-here/"
+      ]
+    },
+    {
+      "id": "20261230-game-03",
+      "category": "game",
+      "title": "《Marbles on Stream》CEO回应AI工具争议称不会弃用",
+      "originalTitle": "Marbles on Stream developer says it won't \"abandon\" AI tools after Twitch boycott and Steam review backlash",
+      "source": "eurogamer.net",
+      "sourceOrg": "eurogamer.net",
+      "sourceDate": "2026.12.29",
+      "url": "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds",
+      "tags": [
+        "Marbles on",
         "AI",
-        "社区争议"
+        "开发争议"
       ],
-      "summary": "Berserk Games 发布声明回应社区疑虑，澄清使用了 AI 辅助编程但未使用 AI 生成艺术，旨在解决最大的争议点。",
+      "summary": "《Marbles on Stream》的开发商Pixel by Pixel StudiosCEO表示，尽管玩家和主播因游戏使用生成式AI而进行抵制和差评，但工作室将继续使用AI工具进行游戏开发。",
       "highlights": [
-        "明确区分编程与艺术创作",
-        "回应社区对 AI 的主要担忧"
+        "AI工具备不可或缺地位",
+        "面对玩家抵制仍坚持"
       ],
-      "readingNote": "开发者的诚意与否仍待社区检验，透明度是化解争议的关键。",
-      "verifiedAt": "2026.12.29",
+      "readingNote": "AI在游戏开发中的应用仍是热议话题，平衡技术与玩家情绪是挑战。",
+      "verifiedAt": "2026.12.30",
       "verificationUrls": [
-        "https://www.pcgamer.com/gaming-industry/game-development/tabletop-simulator-dev-uses-ai-assisted-programming-but-denies-use-of-ai-generated-art-following-community-suspicions/"
-      ]
-    },
-    {
-      "id": "20261229-game-02",
-      "category": "game",
-      "title": "Creature Kitchen：短小精悍却充实有趣",
-      "originalTitle": "In a year of great 80+ hour games, Creature Kitchen is bite-sized but plenty fulfilling",
-      "source": "pcgamer.com",
-      "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.29",
-      "url": "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/",
-      "tags": [
-        "独立游戏",
-        "简短体验",
-        "解压游戏"
-      ],
-      "summary": "在许多游戏都追求八十小时游戏时长的当下，Creature Kitchen 提供了短小的单次游玩体验，却能在其中玩出满足感。",
-      "highlights": [
-        "提供短时段的游戏体验",
-        "在有限时间内实现充实设计"
-      ],
-      "readingNote": "有时候短小的游戏比冗长的更能抓住玩家心。",
-      "verifiedAt": "2026.12.29",
-      "verificationUrls": [
-        "https://www.pcgamer.com/games/sim/in-a-year-of-great-80-hour-games-creature-kitchen-is-bite-sized-but-plenty-fulfilling/"
-      ]
-    },
-    {
-      "id": "20261229-game-03",
-      "category": "game",
-      "title": "PlayStation UK 建议扔盒子 被自身退换货政策纠正",
-      "originalTitle": "PlayStation UK tells fans to throw away their PS5 boxes and gets corrected by its own returns policy",
-      "source": "eurogamer.net",
-      "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.28",
-      "url": "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy",
-      "tags": [
-        "PlayStatio",
-        "政策提醒",
-        "硬件保养"
-      ],
-      "summary": "PlayStation UK 曾建议粉丝可以扔掉 PS5 盒子，但随即被其自身的退换货政策反驳，提醒粉丝保留包装以便退货。",
-      "highlights": [
-        "官方建议与政策冲突",
-        "提醒玩家保留盒子以便退货"
-      ],
-      "readingNote": "官方通知需谨慎，政策细节往往比公告更可靠。",
-      "verifiedAt": "2026.12.29",
-      "verificationUrls": [
-        "https://www.eurogamer.net/playstation-uk-ps5-box-throw-away-returns-policy"
+        "https://www.eurogamer.net/marbles-on-stream-ai-backlash-ceo-responds"
       ]
     }
   ]
