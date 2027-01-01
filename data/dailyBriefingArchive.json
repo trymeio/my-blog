@@ -1,7 +1,242 @@
 {
   "windowDays": 90,
-  "asOfDate": "2026.12.31",
+  "asOfDate": "2027.01.01",
   "issues": [
+    {
+      "edition": {
+        "date": "2026.12.31",
+        "weekday": "周四",
+        "label": "米米的AI日报",
+        "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
+      },
+      "items": [
+        {
+          "id": "20261231-ai-01",
+          "category": "ai",
+          "title": "大模型工作原理直观视觉指南",
+          "originalTitle": "How LLMs work, an intuitive and visual guide",
+          "source": "jonathanlhuang.com",
+          "sourceOrg": "jonathanlhuang.com",
+          "sourceDate": "2026.12.31",
+          "url": "https://www.jonathanlhuang.com/llms/",
+          "tags": [
+            "AI技术",
+            "大模型",
+            "技术教程"
+          ],
+          "summary": "通过直观的图表和文字，详细解释了大型语言模型的内部运作机制，帮助读者理解其背后的数学逻辑与结构设计。",
+          "highlights": [
+            "视觉化指南展示模型结构",
+            "直观解释大模型运作原理"
+          ],
+          "readingNote": "将复杂的数学原理转化为易懂的视觉形式，适合想深入了解模型内部机制的读者。",
+          "verifiedAt": "2026.12.31",
+          "verificationUrls": [
+            "https://www.jonathanlhuang.com/llms/"
+          ]
+        },
+        {
+          "id": "20261231-ai-02",
+          "category": "ai",
+          "title": "GitHub上发布的Agent药物玩具项目",
+          "originalTitle": "Shrooms.md – recreational drugs for your agent",
+          "source": "github.com",
+          "sourceOrg": "github.com",
+          "sourceDate": "2026.12.31",
+          "url": "https://github.com/xraymemory/shrooms.md",
+          "tags": [
+            "AI项目",
+            "GitHub",
+            "创意实验"
+          ],
+          "summary": "一个名为 Shrooms.md 的开源项目，旨在为 AI Agent 提供娱乐类药物功能的实验性代码，展示了 AI 代理的创意玩法。",
+          "highlights": [
+            "项目旨在为 AI Agent 添加功能",
+            "展示 AI 代理创意玩法"
+          ],
+          "readingNote": "这是一个展示 AI 代理创意潜力的实验项目，值得好奇的技术爱好者关注。",
+          "verifiedAt": "2026.12.31",
+          "verificationUrls": [
+            "https://github.com/xraymemory/shrooms.md"
+          ]
+        },
+        {
+          "id": "20261231-ai-03",
+          "category": "ai",
+          "title": "Anthropic 替换间谍软件为新版本",
+          "originalTitle": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+          "source": "reddit.com",
+          "sourceOrg": "reddit.com",
+          "sourceDate": "2026.12.31",
+          "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+          "tags": [
+            "AI安全",
+            "Anthropic",
+            "模型更新"
+          ],
+          "summary": "Anthropic 公司更新其 AI 模型相关的检测机制，将之前的 Umber Finch 替换为 Glistening Summit，涉及安全与模型完善。",
+          "highlights": [
+            "更换检测机制组件",
+            "涉及 AI 安全与完善"
+          ],
+          "readingNote": "AI 公司持续优化内部安全机制，体现了行业对模型安全的重视。",
+          "verifiedAt": "2026.12.31",
+          "verificationUrls": [
+            "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+          ]
+        },
+        {
+          "id": "20261231-hero-01",
+          "category": "hero",
+          "title": "原《复仇者联盟》德古拉演员分享《复仇者联盟：日暮》王座厅拍摄花絮",
+          "originalTitle": "Original Doctor Doom Actor Shares BTS Photos From Avengers: Doomsday Throne Room Set",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.31",
+          "url": "https://www.slashfilm.com/2360771/original-doctor-doom-actor-avengers-doomsday-throne-room-set-photos/",
+          "tags": [
+            "漫威",
+            "德古拉",
+            "花絮"
+          ],
+          "summary": "约瑟夫·库普在客串《复仇者联盟：日暮》时，拍摄了德古拉王座厅的幕后照片，回顾过往拍摄经历。",
+          "highlights": [
+            "原德古拉演员回归片场",
+            "分享王座厅拍摄花絮"
+          ],
+          "readingNote": "原班人马的回眸，总能唤起粉丝的怀旧情怀。",
+          "verifiedAt": "2026.12.31",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2360771/original-doctor-doom-actor-avengers-doomsday-throne-room-set-photos/"
+          ]
+        },
+        {
+          "id": "20261231-hero-02",
+          "category": "hero",
+          "title": "漫威宣布《复仇者联盟：日暮》院线两大新增内容",
+          "originalTitle": "Marvel Announces Two New Additions To Avengers: Doomsday's Theatrical Release",
+          "source": "slashfilm.com",
+          "sourceOrg": "slashfilm.com",
+          "sourceDate": "2026.12.31",
+          "url": "https://www.slashfilm.com/2360732/avengers-doomsday-directors-commentary-4dx-doom-mode-theaters/",
+          "tags": [
+            "漫威",
+            "院线",
+            "观影体验"
+          ],
+          "summary": "面对口碑不佳的《复仇者联盟：日暮》，漫威将在院线上增设导演解说、4DX及 Doom 模式等观影体验，以提升票房表现。",
+          "highlights": [
+            "增设导演解说与4DX",
+            "引入 Doom 模式观影"
+          ],
+          "readingNote": "在口碑受挑战的关键时刻，额外内容能否挽回观众信任？",
+          "verifiedAt": "2026.12.31",
+          "verificationUrls": [
+            "https://www.slashfilm.com/2360732/avengers-doomsday-directors-commentary-4dx-doom-mode-theaters/"
+          ]
+        },
+        {
+          "id": "20261231-hero-03",
+          "category": "hero",
+          "title": "漫威发布黑寡妇致敬视频 粉丝呼吁复活斯嘉丽约翰逊",
+          "originalTitle": "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
+          "source": "variety.com",
+          "sourceOrg": "variety.com",
+          "sourceDate": "2026.12.31",
+          "url": "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/",
+          "tags": [
+            "黑寡妇",
+            "斯嘉丽约翰逊",
+            "漫威"
+          ],
+          "summary": "在《复仇者联盟：日暮》上映后，漫威发布黑寡妇致敬短片。尽管角色已在MCU中阵亡，但该片点燃了粉丝希望斯嘉丽约翰逊回归的热情，此前她与迪士尼的官司也成焦点。",
+          "highlights": [
+            "发布黑寡妇致敬短片",
+            "粉丝热议角色回归"
+          ],
+          "readingNote": "角色的死，或许只是故事的开始。",
+          "verifiedAt": "2026.12.31",
+          "verificationUrls": [
+            "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/"
+          ]
+        },
+        {
+          "id": "20261231-game-01",
+          "category": "game",
+          "title": "游戏UI数据库创建者：AI生成抄袭网站如春笋般涌现",
+          "originalTitle": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.31",
+          "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
+          "tags": [
+            "游戏开发",
+            "AI 技术",
+            "社区争议"
+          ],
+          "summary": "一款深受游戏开发者喜爱的资源数据库，近期遭遇一款由 AI 生成的模仿网站入侵。该网站专为 AI 用户设计，引发了社区对原资源价值与真实性的热议。",
+          "highlights": [
+            "AI 生成引发版权争议",
+            "资源数据库面临模仿"
+          ],
+          "readingNote": "技术赋能下，原创资源如何守住生存空间值得深思。",
+          "verifiedAt": "2026.12.31",
+          "verificationUrls": [
+            "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/"
+          ]
+        },
+        {
+          "id": "20261231-game-02",
+          "category": "game",
+          "title": "魔兽世界：永恒 Uber 打车模组被曝偏向付费玩家",
+          "originalTitle": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
+          "source": "pcgamer.com",
+          "sourceOrg": "pcgamer.com",
+          "sourceDate": "2026.12.31",
+          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
+          "tags": [
+            "魔兽世界",
+            "插件修改",
+            "付费影响"
+          ],
+          "summary": "一款仿造 Uber 打车模式的魔兽世界永恒插件，被指向 real money supporter（真实金钱支持者）提供不公平优势。这实际上在游戏中重现了‘零工经济’模式，引发玩家对付费影响平衡的担忧。",
+          "highlights": [
+            "模组争议曝光",
+            "付费玩家获优势"
+          ],
+          "readingNote": "游戏内的‘零工经济’引发玩家深思，付费与公平的边界在哪里？",
+          "verifiedAt": "2026.12.31",
+          "verificationUrls": [
+            "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/"
+          ]
+        },
+        {
+          "id": "20261231-game-03",
+          "category": "game",
+          "title": "Warhammer 40000：暗牧师推迟四周发行",
+          "originalTitle": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+          "source": "eurogamer.net",
+          "sourceOrg": "eurogamer.net",
+          "sourceDate": "2026.12.31",
+          "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+          "tags": [
+            "Warhammer",
+            "Owlcat",
+            "延期公告"
+          ],
+          "summary": "Owlcat Games 宣布将《Warhammer 40,000: Dark Heresy》的发行日期推迟四周，以争取更多时间进行游戏细节的打磨和优化，确保作品质量。",
+          "highlights": [
+            "延期四周",
+            "致力打磨质量"
+          ],
+          "readingNote": "延期换来品质，玩家耐心等待值得。",
+          "verifiedAt": "2026.12.31",
+          "verificationUrls": [
+            "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027"
+          ]
+        }
+      ]
+    },
     {
       "edition": {
         "date": "2026.12.30",

@@ -1,234 +1,234 @@
 {
   "edition": {
-    "date": "2026.12.31",
-    "weekday": "周四",
+    "date": "2027.01.01",
+    "weekday": "周五",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20261231-ai-01",
+      "id": "20270101-ai-01",
       "category": "ai",
-      "title": "大模型工作原理直观视觉指南",
-      "originalTitle": "How LLMs work, an intuitive and visual guide",
-      "source": "jonathanlhuang.com",
-      "sourceOrg": "jonathanlhuang.com",
-      "sourceDate": "2026.12.31",
-      "url": "https://www.jonathanlhuang.com/llms/",
-      "tags": [
-        "AI技术",
-        "大模型",
-        "技术教程"
-      ],
-      "summary": "通过直观的图表和文字，详细解释了大型语言模型的内部运作机制，帮助读者理解其背后的数学逻辑与结构设计。",
-      "highlights": [
-        "视觉化指南展示模型结构",
-        "直观解释大模型运作原理"
-      ],
-      "readingNote": "将复杂的数学原理转化为易懂的视觉形式，适合想深入了解模型内部机制的读者。",
-      "verifiedAt": "2026.12.31",
-      "verificationUrls": [
-        "https://www.jonathanlhuang.com/llms/"
-      ]
-    },
-    {
-      "id": "20261231-ai-02",
-      "category": "ai",
-      "title": "GitHub上发布的Agent药物玩具项目",
-      "originalTitle": "Shrooms.md – recreational drugs for your agent",
+      "title": "Claude Sift Beacon 证据泄露",
+      "originalTitle": "Claude Sift Beacon Evidence",
       "source": "github.com",
       "sourceOrg": "github.com",
-      "sourceDate": "2026.12.31",
-      "url": "https://github.com/xraymemory/shrooms.md",
+      "sourceDate": "2027.01.01",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "tags": [
-        "AI项目",
+        "AI",
         "GitHub",
-        "创意实验"
+        "技术透明度"
       ],
-      "summary": "一个名为 Shrooms.md 的开源项目，旨在为 AI Agent 提供娱乐类药物功能的实验性代码，展示了 AI 代理的创意玩法。",
+      "summary": "GitHub 用户上传 Claude Sift Beacon 项目，提供了关于 Claude 系统内部机制的证据，引发对 AI 透明度的关注。",
       "highlights": [
-        "项目旨在为 AI Agent 添加功能",
-        "展示 AI 代理创意玩法"
+        "GitHub 项目上传证据",
+        "涉及 Claude 内部机制"
       ],
-      "readingNote": "这是一个展示 AI 代理创意潜力的实验项目，值得好奇的技术爱好者关注。",
-      "verifiedAt": "2026.12.31",
+      "readingNote": "AI 透明度争议再升级，开源证据引发广泛讨论。",
+      "verifiedAt": "2027.01.01",
       "verificationUrls": [
-        "https://github.com/xraymemory/shrooms.md"
+        "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
       ]
     },
     {
-      "id": "20261231-ai-03",
+      "id": "20270101-ai-02",
       "category": "ai",
-      "title": "Anthropic 替换间谍软件为新版本",
-      "originalTitle": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
-      "source": "reddit.com",
-      "sourceOrg": "reddit.com",
-      "sourceDate": "2026.12.31",
-      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "title": "River-1 Base 2.66万亿参数开放模型",
+      "originalTitle": "River-1-Base: 2.66T-parameter open-weight model",
+      "source": "river.ai",
+      "sourceOrg": "river.ai",
+      "sourceDate": "2027.01.01",
+      "url": "https://river.ai/river-1-base",
       "tags": [
-        "AI安全",
-        "Anthropic",
-        "模型更新"
+        "AI模型",
+        "River AI",
+        "开源"
       ],
-      "summary": "Anthropic 公司更新其 AI 模型相关的检测机制，将之前的 Umber Finch 替换为 Glistening Summit，涉及安全与模型完善。",
+      "summary": "River AI 发布 River-1 Base 模型，拥有 2.66 万亿参数，作为开放权重模型提供强大的语言处理能力。",
       "highlights": [
-        "更换检测机制组件",
-        "涉及 AI 安全与完善"
+        "2.66万亿参数规模",
+        "开放权重发布"
       ],
-      "readingNote": "AI 公司持续优化内部安全机制，体现了行业对模型安全的重视。",
-      "verifiedAt": "2026.12.31",
+      "readingNote": "大规模开放模型进入竞争新阶段。",
+      "verifiedAt": "2027.01.01",
       "verificationUrls": [
-        "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/"
+        "https://river.ai/river-1-base"
       ]
     },
     {
-      "id": "20261231-hero-01",
+      "id": "20270101-ai-03",
+      "category": "ai",
+      "title": "Claude 好用的替代品？",
+      "originalTitle": "Ask HN: Good alternatives to Claude?",
+      "source": "news.ycombinator.com",
+      "sourceOrg": "news.ycombinator.com",
+      "sourceDate": "2027.01.01",
+      "url": "https://news.ycombinator.com/item?id=51139409",
+      "tags": [
+        "AI助手",
+        "Hacker New",
+        "社区讨论"
+      ],
+      "summary": "Hacker News 社区讨论 Claude 的优质替代方案，用户分享了各类竞争性 AI 助手的使用体验。",
+      "highlights": [
+        "HN 社区热议",
+        "寻找 Claude 替代品"
+      ],
+      "readingNote": "AI 竞争格局持续演变，用户选择丰富。",
+      "verifiedAt": "2027.01.01",
+      "verificationUrls": [
+        "https://news.ycombinator.com/item?id=51139409"
+      ]
+    },
+    {
+      "id": "20270101-hero-01",
       "category": "hero",
-      "title": "原《复仇者联盟》德古拉演员分享《复仇者联盟：日暮》王座厅拍摄花絮",
-      "originalTitle": "Original Doctor Doom Actor Shares BTS Photos From Avengers: Doomsday Throne Room Set",
+      "title": "莱克斯·瑞贝回应《复仇者联盟：末日》：未回归出演",
+      "originalTitle": "Morgan Stark Actress Lexi Rabe Reacts To Avengers: Doomsday",
+      "source": "slashfilm.com",
+      "sourceOrg": "slashfilm.com",
+      "sourceDate": "2027.01.01",
+      "url": "https://www.slashfilm.com/2360262/morgan-stark-actress-lexi-rabe-avengers-doomsday-reaction/",
+      "tags": [
+        "漫威",
+        "影视动态",
+        "莱克斯·瑞贝"
+      ],
+      "summary": "莱克斯·瑞贝在《复仇者联盟4》中饰演小莫根，她注意到该角色未回归《复仇者联盟：末日》，并对此表示关注。",
+      "highlights": [
+        "莱克斯·瑞贝饰演的小莫根未回归",
+        "原版角色在新片中出现变动"
+      ],
+      "readingNote": "角色回归与否是粉丝关注的焦点，新作选择值得期待。",
+      "verifiedAt": "2027.01.01",
+      "verificationUrls": [
+        "https://www.slashfilm.com/2360262/morgan-stark-actress-lexi-rabe-avengers-doomsday-reaction/"
+      ]
+    },
+    {
+      "id": "20270101-hero-02",
+      "category": "hero",
+      "title": "《复仇者联盟：秘密战争》取景地暗示西部风格战场",
+      "originalTitle": "Avengers: Secret Wars Filming Locations Tease A Battleworld Region From Marvel Comics",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
       "sourceDate": "2026.12.31",
-      "url": "https://www.slashfilm.com/2360771/original-doctor-doom-actor-avengers-doomsday-throne-room-set-photos/",
+      "url": "https://www.slashfilm.com/2361004/avengers-secret-wars-filming-locations-battleworld-region-marvel-comics/",
       "tags": [
         "漫威",
-        "德古拉",
-        "花絮"
+        "秘密战争",
+        "取景地"
       ],
-      "summary": "约瑟夫·库普在客串《复仇者联盟：日暮》时，拍摄了德古拉王座厅的幕后照片，回顾过往拍摄经历。",
+      "summary": "《复仇者联盟：秘密战争》的取景地信息暗示，电影将包含源自《1872》漫画的西部风格战场地区，Battleworld布局引人好奇。",
       "highlights": [
-        "原德古拉演员回归片场",
-        "分享王座厅拍摄花絮"
+        "取景地暗示西部风格Battleworld",
+        "源自1872漫画的新地区设定"
       ],
-      "readingNote": "原班人马的回眸，总能唤起粉丝的怀旧情怀。",
-      "verifiedAt": "2026.12.31",
+      "readingNote": "西部风格的加入为剧情带来新可能，战场设定值得期待。",
+      "verifiedAt": "2027.01.01",
       "verificationUrls": [
-        "https://www.slashfilm.com/2360771/original-doctor-doom-actor-avengers-doomsday-throne-room-set-photos/"
+        "https://www.slashfilm.com/2361004/avengers-secret-wars-filming-locations-battleworld-region-marvel-comics/"
       ]
     },
     {
-      "id": "20261231-hero-02",
+      "id": "20270101-hero-03",
       "category": "hero",
-      "title": "漫威宣布《复仇者联盟：日暮》院线两大新增内容",
-      "originalTitle": "Marvel Announces Two New Additions To Avengers: Doomsday's Theatrical Release",
-      "source": "slashfilm.com",
-      "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.31",
-      "url": "https://www.slashfilm.com/2360732/avengers-doomsday-directors-commentary-4dx-doom-mode-theaters/",
-      "tags": [
-        "漫威",
-        "院线",
-        "观影体验"
-      ],
-      "summary": "面对口碑不佳的《复仇者联盟：日暮》，漫威将在院线上增设导演解说、4DX及 Doom 模式等观影体验，以提升票房表现。",
-      "highlights": [
-        "增设导演解说与4DX",
-        "引入 Doom 模式观影"
-      ],
-      "readingNote": "在口碑受挑战的关键时刻，额外内容能否挽回观众信任？",
-      "verifiedAt": "2026.12.31",
-      "verificationUrls": [
-        "https://www.slashfilm.com/2360732/avengers-doomsday-directors-commentary-4dx-doom-mode-theaters/"
-      ]
-    },
-    {
-      "id": "20261231-hero-03",
-      "category": "hero",
-      "title": "漫威发布黑寡妇致敬视频 粉丝呼吁复活斯嘉丽约翰逊",
-      "originalTitle": "Marvel Posts Black Widow Tribute Video After ‘Avengers: Doomsday,’ Igniting Fan Demand to Bring Scarlett Johansson Back After Disney Lawsuit",
-      "source": "variety.com",
-      "sourceOrg": "variety.com",
-      "sourceDate": "2026.12.31",
-      "url": "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/",
-      "tags": [
-        "黑寡妇",
-        "斯嘉丽约翰逊",
-        "漫威"
-      ],
-      "summary": "在《复仇者联盟：日暮》上映后，漫威发布黑寡妇致敬短片。尽管角色已在MCU中阵亡，但该片点燃了粉丝希望斯嘉丽约翰逊回归的热情，此前她与迪士尼的官司也成焦点。",
-      "highlights": [
-        "发布黑寡妇致敬短片",
-        "粉丝热议角色回归"
-      ],
-      "readingNote": "角色的死，或许只是故事的开始。",
-      "verifiedAt": "2026.12.31",
-      "verificationUrls": [
-        "https://variety.com/2026/film/news/marvel-black-widow-avengers-doomsday-scarlett-johansson-1236986668/"
-      ]
-    },
-    {
-      "id": "20261231-game-01",
-      "category": "game",
-      "title": "游戏UI数据库创建者：AI生成抄袭网站如春笋般涌现",
-      "originalTitle": "'This is a call to arms,' says Game UI Database creator after AI-generated copycat website crops up",
-      "source": "pcgamer.com",
-      "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.31",
-      "url": "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/",
-      "tags": [
-        "游戏开发",
-        "AI 技术",
-        "社区争议"
-      ],
-      "summary": "一款深受游戏开发者喜爱的资源数据库，近期遭遇一款由 AI 生成的模仿网站入侵。该网站专为 AI 用户设计，引发了社区对原资源价值与真实性的热议。",
-      "highlights": [
-        "AI 生成引发版权争议",
-        "资源数据库面临模仿"
-      ],
-      "readingNote": "技术赋能下，原创资源如何守住生存空间值得深思。",
-      "verifiedAt": "2026.12.31",
-      "verificationUrls": [
-        "https://www.pcgamer.com/software/ai/this-is-a-call-to-arms-says-game-ui-database-creator-after-ai-generated-copycat-website-crops-up/"
-      ]
-    },
-    {
-      "id": "20261231-game-02",
-      "category": "game",
-      "title": "魔兽世界：永恒 Uber 打车模组被曝偏向付费玩家",
-      "originalTitle": "WoW: Forever Uber-style taxi mod caught giving advantages to real money supporters",
-      "source": "pcgamer.com",
-      "sourceOrg": "pcgamer.com",
-      "sourceDate": "2026.12.31",
-      "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/",
-      "tags": [
-        "魔兽世界",
-        "插件修改",
-        "付费影响"
-      ],
-      "summary": "一款仿造 Uber 打车模式的魔兽世界永恒插件，被指向 real money supporter（真实金钱支持者）提供不公平优势。这实际上在游戏中重现了‘零工经济’模式，引发玩家对付费影响平衡的担忧。",
-      "highlights": [
-        "模组争议曝光",
-        "付费玩家获优势"
-      ],
-      "readingNote": "游戏内的‘零工经济’引发玩家深思，付费与公平的边界在哪里？",
-      "verifiedAt": "2026.12.31",
-      "verificationUrls": [
-        "https://www.pcgamer.com/games/world-of-warcraft/wow-forever-uber-style-taxi-mod-caught-giving-advantages-to-real-money-supporters/"
-      ]
-    },
-    {
-      "id": "20261231-game-03",
-      "category": "game",
-      "title": "Warhammer 40000：暗牧师推迟四周发行",
-      "originalTitle": "Warhammer 40,000: Dark Heresy delayed by four weeks as Owlcat takes more time to polish",
+      "title": "PlatinumGames暂停《项目G.G》开发",
+      "originalTitle": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
-      "sourceDate": "2026.12.31",
-      "url": "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027",
+      "sourceDate": "2026.12.23",
+      "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
       "tags": [
-        "Warhammer",
-        "Owlcat",
-        "延期公告"
+        "PlatinumGa",
+        "游戏开发",
+        "项目G.G"
       ],
-      "summary": "Owlcat Games 宣布将《Warhammer 40,000: Dark Heresy》的发行日期推迟四周，以争取更多时间进行游戏细节的打磨和优化，确保作品质量。",
+      "summary": "PlatinumGames宣布暂停其长期以来的超级英雄游戏《项目G.G》开发，工作室进行了根本性的游戏制作思考后做出此决定。",
       "highlights": [
-        "延期四周",
-        "致力打磨质量"
+        "项目G.G暂停开发",
+        "工作室进行根本性反思"
       ],
-      "readingNote": "延期换来品质，玩家耐心等待值得。",
-      "verifiedAt": "2026.12.31",
+      "readingNote": "游戏制作的暂停让人意外，未来方向值得关注。",
+      "verifiedAt": "2027.01.01",
       "verificationUrls": [
-        "https://www.eurogamer.net/warhammer-40000-dark-heresy-delayed-february-2027"
+        "https://www.eurogamer.net/platinum-games-project-gg-suspended-development"
+      ]
+    },
+    {
+      "id": "20270101-game-01",
+      "category": "game",
+      "title": "沃伦·斯佩克特取消的潜行游戏开源发布",
+      "originalTitle": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+      "source": "pcgamer.com",
+      "sourceOrg": "pcgamer.com",
+      "sourceDate": "2027.01.01",
+      "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+      "tags": [
+        "开源",
+        "潜行游戏",
+        "工作室"
+      ],
+      "summary": "备受期待的《浓稠如盗》将由社区接力开发，工作室命运仍是谜。粉丝可获取源代码，延续这款潜行游戏的生命力。",
+      "highlights": [
+        "游戏转为开源",
+        "工作室去向未明"
+      ],
+      "readingNote": "社区接力能否让这款被取消的游戏重获新生？",
+      "verifiedAt": "2027.01.01",
+      "verificationUrls": [
+        "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/"
+      ]
+    },
+    {
+      "id": "20270101-game-02",
+      "category": "game",
+      "title": "《领域之王》团队放弃续作，转向制作类似《生化危机》",
+      "originalTitle": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+      "source": "pcgamer.com",
+      "sourceOrg": "pcgamer.com",
+      "sourceDate": "2027.01.01",
+      "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+      "tags": [
+        "RPG",
+        "生存游戏",
+        "团队访谈"
+      ],
+      "summary": "制作人埃里克·伯格认为世人更需生存动作游戏。团队虽拒绝拍续作，但计划开发新作以满足玩家对该类型的渴望。",
+      "highlights": [
+        "放弃续作",
+        "计划新作"
+      ],
+      "readingNote": "从拒绝续作看团队对类型的独到理解。",
+      "verifiedAt": "2027.01.01",
+      "verificationUrls": [
+        "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/"
+      ]
+    },
+    {
+      "id": "20270101-game-03",
+      "category": "game",
+      "title": "GTA 6 超过6500万份销量创新高",
+      "originalTitle": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+      "source": "eurogamer.net",
+      "sourceOrg": "eurogamer.net",
+      "sourceDate": "2027.01.01",
+      "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+      "tags": [
+        "GTA 6",
+        "销量数据",
+        "Rockstar"
+      ],
+      "summary": "新分析估计GTA 6自发售以来销量突破6500万份，成为继GTA 5后又一销量神作。Rockstar Games的最新力作持续热销。",
+      "highlights": [
+        "销量突破6500万",
+        "创新高纪录"
+      ],
+      "readingNote": "6500万份销量背后的市场现象值得深思。",
+      "verifiedAt": "2027.01.01",
+      "verificationUrls": [
+        "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea"
       ]
     }
   ]
