@@ -1,40 +1,15 @@
 {
   "edition": {
-    "date": "2027.01.01",
-    "weekday": "周五",
+    "date": "2027.01.02",
+    "weekday": "周六",
     "label": "米米的AI日报",
     "notice": "本期由 AI 整理自公开资讯，共 9 则（AI科技 3 / 超英 3 / 游戏 3）。"
   },
   "items": [
     {
-      "id": "20270101-ai-01",
+      "id": "20270102-ai-01",
       "category": "ai",
-      "title": "Claude Sift Beacon 证据泄露",
-      "originalTitle": "Claude Sift Beacon Evidence",
-      "source": "github.com",
-      "sourceOrg": "github.com",
-      "sourceDate": "2027.01.01",
-      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-      "tags": [
-        "AI",
-        "GitHub",
-        "技术透明度"
-      ],
-      "summary": "GitHub 用户上传 Claude Sift Beacon 项目，提供了关于 Claude 系统内部机制的证据，引发对 AI 透明度的关注。",
-      "highlights": [
-        "GitHub 项目上传证据",
-        "涉及 Claude 内部机制"
-      ],
-      "readingNote": "AI 透明度争议再升级，开源证据引发广泛讨论。",
-      "verifiedAt": "2027.01.01",
-      "verificationUrls": [
-        "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
-      ]
-    },
-    {
-      "id": "20270101-ai-02",
-      "category": "ai",
-      "title": "River-1 Base 2.66万亿参数开放模型",
+      "title": "River.ai发布2.66万亿参数开源模型",
       "originalTitle": "River-1-Base: 2.66T-parameter open-weight model",
       "source": "river.ai",
       "sourceOrg": "river.ai",
@@ -42,193 +17,221 @@
       "url": "https://river.ai/river-1-base",
       "tags": [
         "AI模型",
-        "River AI",
-        "开源"
+        "开源",
+        "大模型"
       ],
-      "summary": "River AI 发布 River-1 Base 模型，拥有 2.66 万亿参数，作为开放权重模型提供强大的语言处理能力。",
+      "summary": "River.ai开源了名为River-1-Base的大型语言模型，参数规模达2.66万亿，属于开放权重模型，标志着大模型开源生态的持续扩展。",
       "highlights": [
-        "2.66万亿参数规模",
-        "开放权重发布"
+        "2.66万亿参数开源模型",
+        "支持开源与商业使用"
       ],
-      "readingNote": "大规模开放模型进入竞争新阶段。",
-      "verifiedAt": "2027.01.01",
+      "readingNote": "开源大模型竞争日益白热化，关注其在实际应用中的表现和生态发展。",
+      "verifiedAt": "2027.01.02",
       "verificationUrls": [
         "https://river.ai/river-1-base"
       ]
     },
     {
-      "id": "20270101-ai-03",
+      "id": "20270102-ai-02",
       "category": "ai",
-      "title": "Claude 好用的替代品？",
-      "originalTitle": "Ask HN: Good alternatives to Claude?",
+      "title": "AI替代程序员后职业何去何从",
+      "originalTitle": "Ask HN: What career will you switch to when AI replaces developers?",
       "source": "news.ycombinator.com",
       "sourceOrg": "news.ycombinator.com",
       "sourceDate": "2027.01.01",
-      "url": "https://news.ycombinator.com/item?id=51139409",
+      "url": "https://news.ycombinator.com/item?id=51146328",
       "tags": [
-        "AI助手",
-        "Hacker New",
-        "社区讨论"
+        "AI",
+        "职业发展",
+        "技术趋势"
       ],
-      "summary": "Hacker News 社区讨论 Claude 的优质替代方案，用户分享了各类竞争性 AI 助手的使用体验。",
+      "summary": "Hacker News上讨论了当AI能够取代开发者角色时，程序员应如何规划职业生涯，引发了对技能转型和行业前景的深思。",
       "highlights": [
-        "HN 社区热议",
-        "寻找 Claude 替代品"
+        "AI冲击程序员职业",
+        "技能转型与规划"
       ],
-      "readingNote": "AI 竞争格局持续演变，用户选择丰富。",
-      "verifiedAt": "2027.01.01",
+      "readingNote": "AI对职场的冲击已是大趋势，关注如何通过转型保持竞争力。",
+      "verifiedAt": "2027.01.02",
       "verificationUrls": [
-        "https://news.ycombinator.com/item?id=51139409"
+        "https://news.ycombinator.com/item?id=51146328"
       ]
     },
     {
-      "id": "20270101-hero-01",
+      "id": "20270102-ai-03",
+      "category": "ai",
+      "title": "避免AI锁定使用什么工具",
+      "originalTitle": "Ask HN: What tools are you using to avoid AI lock in?",
+      "source": "news.ycombinator.com",
+      "sourceOrg": "news.ycombinator.com",
+      "sourceDate": "2027.01.01",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "tags": [
+        "AI",
+        "工具",
+        "生态"
+      ],
+      "summary": "Hacker News上展开讨论，用户分享了各类策略和工具，旨在防止在AI服务和平台上陷入供应商锁定，保持灵活性和选择权。",
+      "highlights": [
+        "防止AI供应商锁定",
+        "工具与策略分享"
+      ],
+      "readingNote": "技术生态的开放性直接影响用户的长期利益，值得持续关注。",
+      "verifiedAt": "2027.01.02",
+      "verificationUrls": [
+        "https://news.ycombinator.com/item?id=51147014"
+      ]
+    },
+    {
+      "id": "20270102-hero-01",
       "category": "hero",
-      "title": "莱克斯·瑞贝回应《复仇者联盟：末日》：未回归出演",
-      "originalTitle": "Morgan Stark Actress Lexi Rabe Reacts To Avengers: Doomsday",
+      "title": "细节揭秘：雷神被雷神博士魔法捕获计划失效",
+      "originalTitle": "Avengers: Doomsday Detail Suggests Doctor Doom's Original Plan For Thor Failed",
+      "source": "slashfilm.com",
+      "sourceOrg": "slashfilm.com",
+      "sourceDate": "2027.01.02",
+      "url": "https://www.slashfilm.com/2361710/avengers-doomsday-detail-doctor-doom-plan-thor-fail/",
+      "tags": [
+        "漫威",
+        "电影",
+        "复仇者联盟"
+      ],
+      "summary": "在《复仇者联盟：博士 Doom》中，博士 Doom 试图用魔法捕获雷神，但在最终战中计划失败。文章通过镜头细节分析了这一失效原因。",
+      "highlights": [
+        "魔法捕获计划失效",
+        "最终战关键转折",
+        "博士 Doom战术败绩"
+      ],
+      "readingNote": "博士 Doom 的魔法手段被雷神化解，体现角色实力与剧情反转。",
+      "verifiedAt": "2027.01.02",
+      "verificationUrls": [
+        "https://www.slashfilm.com/2361710/avengers-doomsday-detail-doctor-doom-plan-thor-fail/"
+      ]
+    },
+    {
+      "id": "20270102-hero-02",
+      "category": "hero",
+      "title": "Jean Grey MCU 年龄获确认：将登场年轻一代 X 战警",
+      "originalTitle": "Jean Grey's MCU Age Officially Confirmed By Spider-Man: Brand New Day Screenplay",
       "source": "slashfilm.com",
       "sourceOrg": "slashfilm.com",
       "sourceDate": "2027.01.01",
-      "url": "https://www.slashfilm.com/2360262/morgan-stark-actress-lexi-rabe-avengers-doomsday-reaction/",
+      "url": "https://www.slashfilm.com/2361405/jean-grey-mcu-age-spider-man-brand-new-day-screenplay/",
       "tags": [
         "漫威",
-        "影视动态",
-        "莱克斯·瑞贝"
+        "X战警",
+        "电影"
       ],
-      "summary": "莱克斯·瑞贝在《复仇者联盟4》中饰演小莫根，她注意到该角色未回归《复仇者联盟：末日》，并对此表示关注。",
+      "summary": "《蜘蛛侠：全新日》剧本正式确认了 Jean Grey 的 MCU 年龄，这意味着即将登场的 X-Men 团队成员将是年轻一代。",
       "highlights": [
-        "莱克斯·瑞贝饰演的小莫根未回归",
-        "原版角色在新片中出现变动"
+        "年龄正式定案",
+        "X-Men 新阵容年轻化",
+        "影响 MCU 电影规划"
       ],
-      "readingNote": "角色回归与否是粉丝关注的焦点，新作选择值得期待。",
-      "verifiedAt": "2027.01.01",
+      "readingNote": "确认年龄后，MCU 的 X 战警电影将更有生机与活力。",
+      "verifiedAt": "2027.01.02",
       "verificationUrls": [
-        "https://www.slashfilm.com/2360262/morgan-stark-actress-lexi-rabe-avengers-doomsday-reaction/"
+        "https://www.slashfilm.com/2361405/jean-grey-mcu-age-spider-man-brand-new-day-screenplay/"
       ]
     },
     {
-      "id": "20270101-hero-02",
+      "id": "20270102-hero-03",
       "category": "hero",
-      "title": "《复仇者联盟：秘密战争》取景地暗示西部风格战场",
-      "originalTitle": "Avengers: Secret Wars Filming Locations Tease A Battleworld Region From Marvel Comics",
-      "source": "slashfilm.com",
-      "sourceOrg": "slashfilm.com",
-      "sourceDate": "2026.12.31",
-      "url": "https://www.slashfilm.com/2361004/avengers-secret-wars-filming-locations-battleworld-region-marvel-comics/",
-      "tags": [
-        "漫威",
-        "秘密战争",
-        "取景地"
-      ],
-      "summary": "《复仇者联盟：秘密战争》的取景地信息暗示，电影将包含源自《1872》漫画的西部风格战场地区，Battleworld布局引人好奇。",
-      "highlights": [
-        "取景地暗示西部风格Battleworld",
-        "源自1872漫画的新地区设定"
-      ],
-      "readingNote": "西部风格的加入为剧情带来新可能，战场设定值得期待。",
-      "verifiedAt": "2027.01.01",
-      "verificationUrls": [
-        "https://www.slashfilm.com/2361004/avengers-secret-wars-filming-locations-battleworld-region-marvel-comics/"
-      ]
-    },
-    {
-      "id": "20270101-hero-03",
-      "category": "hero",
-      "title": "PlatinumGames暂停《项目G.G》开发",
+      "title": "PlatinumGames 暂停项目 G.G，进行工作模式反思",
       "originalTitle": "PlatinumGames suspends MIA superhero game Project G.G, after a \"fundamental rethink\" about how the studio makes games",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
       "sourceDate": "2026.12.23",
       "url": "https://www.eurogamer.net/platinum-games-project-gg-suspended-development",
       "tags": [
+        "游戏",
         "PlatinumGa",
-        "游戏开发",
-        "项目G.G"
+        "项目暂停"
       ],
-      "summary": "PlatinumGames宣布暂停其长期以来的超级英雄游戏《项目G.G》开发，工作室进行了根本性的游戏制作思考后做出此决定。",
+      "summary": "PlatinumGames 宣布暂停开发超级英雄游戏项目 G.G，原因是对工作模式进行‘根本性思考’。该游戏自 2020 年公布后便长期未有消息。",
       "highlights": [
-        "项目G.G暂停开发",
-        "工作室进行根本性反思"
+        "项目暂停",
+        "工作模式反思",
+        "自 2020 年以来未更新"
       ],
-      "readingNote": "游戏制作的暂停让人意外，未来方向值得关注。",
-      "verifiedAt": "2027.01.01",
+      "readingNote": "工作模式的反思或许能带来更好的未来规划，粉丝或需耐心等待。",
+      "verifiedAt": "2027.01.02",
       "verificationUrls": [
         "https://www.eurogamer.net/platinum-games-project-gg-suspended-development"
       ]
     },
     {
-      "id": "20270101-game-01",
+      "id": "20270102-game-01",
       "category": "game",
-      "title": "沃伦·斯佩克特取消的潜行游戏开源发布",
-      "originalTitle": "Warren Spector's cancelled stealth game goes open source as fate of studio remains unknown",
+      "title": "2027年CES预告：新一代Intel和AMD处理器、OLED游戏显示器",
+      "originalTitle": "What we expect to see at CES 2027 – from next-gen Intel and AMD CPUs to stunning new OLED gaming monitors, I'm off to Vegas to cover the lot",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2027.01.01",
-      "url": "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/",
+      "sourceDate": "2027.01.02",
+      "url": "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/",
       "tags": [
-        "开源",
-        "潜行游戏",
-        "工作室"
+        "硬件",
+        "CES",
+        "游戏显示器"
       ],
-      "summary": "备受期待的《浓稠如盗》将由社区接力开发，工作室命运仍是谜。粉丝可获取源代码，延续这款潜行游戏的生命力。",
+      "summary": "pcgamer编辑前往拉斯维加斯，报道即将亮相的CES 2027，重点涵盖下一代CPU和震撼的新款OLED游戏显示器。",
       "highlights": [
-        "游戏转为开源",
-        "工作室去向未明"
+        "PC硬件新品发布盛会",
+        "聚焦Intel与AMD新品发布"
       ],
-      "readingNote": "社区接力能否让这款被取消的游戏重获新生？",
-      "verifiedAt": "2027.01.01",
+      "readingNote": "科技发布会的风向标，值得期待的行业新趋势。",
+      "verifiedAt": "2027.01.02",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/sim/warren-spectors-cancelled-stealth-game-goes-open-source-as-fate-of-studio-remains-unknown/"
+        "https://www.pcgamer.com/hardware/what-we-expect-to-see-at-ces-2027-from-next-gen-intel-and-amd-cpus-to-stunning-new-oled-gaming-monitors-im-off-to-vegas-to-cover-the-lot/"
       ]
     },
     {
-      "id": "20270101-game-02",
+      "id": "20270102-game-02",
       "category": "game",
-      "title": "《领域之王》团队放弃续作，转向制作类似《生化危机》",
-      "originalTitle": "Queen's Domain devs agreed on no sequels, but want to make a Resident Evil-style game next",
+      "title": "天际黎明正式公布发售日期",
+      "originalTitle": "It's happening! Skyblivion finally has a release date",
       "source": "pcgamer.com",
       "sourceOrg": "pcgamer.com",
-      "sourceDate": "2027.01.01",
-      "url": "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/",
+      "sourceDate": "2027.01.02",
+      "url": "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/",
       "tags": [
-        "RPG",
-        "生存游戏",
-        "团队访谈"
+        "游戏",
+        "同人项目",
+        "天际"
       ],
-      "summary": "制作人埃里克·伯格认为世人更需生存动作游戏。团队虽拒绝拍续作，但计划开发新作以满足玩家对该类型的渴望。",
+      "summary": "pcgamer带来超过30分钟的新实机画面，这款《天际》与《奥布利维恩》的同人项目终于确定发布时间。",
       "highlights": [
-        "放弃续作",
-        "计划新作"
+        "Skyblivion项目进度",
+        "实机画面公开"
       ],
-      "readingNote": "从拒绝续作看团队对类型的独到理解。",
-      "verifiedAt": "2027.01.01",
+      "readingNote": "粉丝期待已久的跨世代整合项目，值得关注实机表现。",
+      "verifiedAt": "2027.01.02",
       "verificationUrls": [
-        "https://www.pcgamer.com/games/rpg/queens-domain-devs-agreed-on-no-sequels-but-want-to-make-a-resident-evil-style-game-next/"
+        "https://www.pcgamer.com/games/the-elder-scrolls/its-happening-skyblivion-finally-has-a-release-date/"
       ]
     },
     {
-      "id": "20270101-game-03",
+      "id": "20270102-game-03",
       "category": "game",
-      "title": "GTA 6 超过6500万份销量创新高",
-      "originalTitle": "GTA 6 has sold over 65 million copies, according to new analyst estimates",
+      "title": "Eurogamer读者票选2026年度前50名游戏",
+      "originalTitle": "Eurogamer readers' top 50 games of 2026 - \"I really didn't want to be this basic\"",
       "source": "eurogamer.net",
       "sourceOrg": "eurogamer.net",
       "sourceDate": "2027.01.01",
-      "url": "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea",
+      "url": "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026",
       "tags": [
-        "GTA 6",
-        "销量数据",
-        "Rockstar"
+        "游戏榜单",
+        "Eurogamer",
+        "2026"
       ],
-      "summary": "新分析估计GTA 6自发售以来销量突破6500万份，成为继GTA 5后又一销量神作。Rockstar Games的最新力作持续热销。",
+      "summary": "Eurogamer公布年度最佳游戏榜单，祝读者新年快乐，并展望2027年可能的惊喜与清理游戏积压的时间。",
       "highlights": [
-        "销量突破6500万",
-        "创新高纪录"
+        "读者票选榜单",
+        "年度游戏回顾"
       ],
-      "readingNote": "6500万份销量背后的市场现象值得深思。",
-      "verifiedAt": "2027.01.01",
+      "readingNote": "玩家口碑的年度之作回顾，新的一年开始了。",
+      "verifiedAt": "2027.01.02",
       "verificationUrls": [
-        "https://www.eurogamer.net/gta-6-sales-estimate-65-million-alinea"
+        "https://www.eurogamer.net/eurogamer-readers-top-50-best-games-of-2026"
       ]
     }
   ]
